@@ -15,9 +15,10 @@
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css" crossorigin="anonymous" data-n-g=""> 
   <link rel="stylesheet" href="/assets/css/other-units-converter.css">
-  <!--ogtags-->
-  <!--schema--><style>
-/* Scoped Gas Mileage Calculator. All IDs/classes are tool-specific. */
+  <title>Gas Mileage Calculator: Find MPG, L/100 km, and Fuel Cost</title><meta name="title" content="Gas Mileage Calculator: Find MPG, L/100 km, and Fuel Cost"><meta name="description" content="Calculate gas mileage from two odometer readings and fuel added. Learn MPG and L/100 km formulas, fill-up accuracy, and practical fuel-saving tips."><link rel="canonical" href="https://calpro.com/gas-mileage-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://calpro.com/gas-mileage-calculator/"><meta property="og:title" content="Gas Mileage Calculator: Find MPG, L/100 km, and Fuel Cost"><meta property="og:description" content="Calculate gas mileage from two odometer readings and fuel added. Learn MPG and L/100 km formulas, fill-up accuracy, and practical fuel-saving tips."><meta property="og:site_name" content="Gas Mileage Calculator: Find MPG, L/100 km, and Fuel Cost"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://calpro.com/gas-mileage-calculator/"><meta name="twitter:title" content="Gas Mileage Calculator: Find MPG, L/100 km, and Fuel Cost"><meta name="twitter:description" content="Calculate gas mileage from two odometer readings and fuel added. Learn MPG and L/100 km formulas, fill-up accuracy, and practical fuel-saving tips.">
+
+  <!--schema-->
+<style>
 .calcpro-gas-mileage{max-width:100%;font:16px/1.45 Arial,Helvetica,sans-serif;color:#151515}
 .calcpro-gas-mileage *{box-sizing:border-box}
 .calcpro-gas-mileage [hidden]{display:none!important}
@@ -35,24 +36,18 @@
 .calcpro-gas-mileage-result-note{color:#495057;font-size:12px;margin:8px 0}
 .calcpro-gas-mileage-feedback{max-width:490px;background:#fff2eb;border:1px solid #b74323;border-left:4px solid #b74323;color:#762b17;padding:9px 12px;margin:0 0 14px;font-size:14px}
 .calcpro-gas-mileage-tabs{display:flex;flex-wrap:wrap;align-items:end;gap:4px;margin:8px 0 0;max-width:100%}
-.calcpro-gas-mileage-tab{appearance:none;border:1px solid #336699;background:#336699;color:#fff;border-radius:0;min-height:37px;padding:7px 12px;cursor:pointer;font-weight:700;font-size:14px!important;line-height:1.2}
-.calcpro-gas-mileage-tab:hover{background:#245481}
-.calcpro-gas-mileage-tab[aria-selected="true"]{color:#082e59;background:#f1f1f1;border-color:#b7b7b7;border-bottom-color:#f1f1f1;position:relative;z-index:1}
-.calcpro-gas-mileage-form{width:min(100%,490px);background:#f1f1f1;border:1px solid #b7b7b7;padding:13px 14px 15px;margin-top:-1px}
+.calcpro-gas-mileage-tab{appearance:none;border:1px solid #125217;background:#125217;color:#fff;border-radius:0;min-height:37px;padding:7px 12px;cursor:pointer;font-weight:700!important;font-size:16px!important;line-height:1.2}
+.calcpro-gas-mileage-tab:hover{background:#eee;color:#125217;border-color:#125217}
+.calcpro-gas-mileage-tab[aria-selected="true"]{color:#125217;background:#f1f1f1;border-color:#b7b7b7;border-bottom-color:#f1f1f1;position:relative;z-index:1}
+.calcpro-gas-mileage-form{width:fit-content;background:#f1f1f1;border:1px solid #b7b7b7;padding:13px 6px 15px;margin-top:-1px}
 .calcpro-gas-mileage-row{display:grid;grid-template-columns:minmax(175px,210px) minmax(0,1fr);gap:7px 10px;align-items:center;margin:0 0 10px}
-.calcpro-gas-mileage-row>label{text-align:right;font-size:14px;line-height:1.3}
+.calcpro-gas-mileage-row>label{text-align:right;font-size:16px;line-height:1.3}
 .calcpro-gas-mileage-field{display:flex;align-items:center;gap:7px;min-width:0}
-.calcpro-gas-mileage-field>input{width:132px;max-width:100%;min-width:0;border:1px solid #738d9e;box-shadow:inset 0 1px 2px #ddd;border-radius:2px;background:#fff;height:34px;padding:5px 7px;color:#111}
+.calcpro-gas-mileage-field>input{width:120px;max-width:100%;min-width:0;border:1px solid #738d9e;box-shadow: 1px 1px 2px #666;border-radius:2px;background:#fff;height:34px;padding:5px 7px;color:#111}
 .calcpro-gas-mileage-field>input[aria-invalid="true"]{border-color:#b32a22;background:#fffafa}
-.calcpro-gas-mileage-unit{font-size:13px;color:#222;min-width:0;line-height:1.25}
-.calcpro-gas-mileage-other{border-top:1px solid #c9c9c9;margin:12px 0 8px;padding-top:12px}
-.calcpro-gas-mileage-other-heading{font-size:13px;color:#3b5367;margin:0 0 10px;font-weight:700}
-.calcpro-gas-mileage-other .calcpro-gas-mileage-row{grid-template-columns:minmax(175px,210px) minmax(0,1fr)}
-.calcpro-gas-mileage-other select,.calcpro-gas-mileage-other input{height:34px;background:#fff;border:1px solid #738d9e;border-radius:2px;padding:5px 7px;max-width:100%;width:180px}
-.calcpro-gas-mileage-other input{width:96px}
-.calcpro-gas-mileage-other-note{font-size:12px;color:#526170;margin:5px 2px 0}
+.calcpro-gas-mileage-unit{font-size:16px;color:#222;min-width:0;line-height:1.25}
 .calcpro-gas-mileage-buttons{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;padding-top:3px}
-.calcpro-gas-mileage-calculate{appearance:none;background:#4d802b;border:1px solid #3b6b20;color:#fff;padding:9px 16px;min-width:127px;min-height:38px;font-size:14px!important;font-weight:700;cursor:pointer}
+.calcpro-gas-mileage-calculate{appearance:none;background:#4d802b;border:1px solid #3b6b20;color:#fff;padding:9px 16px;min-width:127px;min-height:40px;font-size:16px!important;font-weight:700!important;cursor:pointer}
 .calcpro-gas-mileage-calculate:hover{background:#3f7022}
 .calcpro-gas-mileage-calculate:after{content:'›';display:inline-flex;width:18px;height:18px;border-radius:50%;background:#8cb87a;margin-left:9px;justify-content:center;align-items:center;font-size:20px;font-weight:700;line-height:1;vertical-align:middle}
 .calcpro-gas-mileage-clear{appearance:none;background:#a1a1a1;border:1px solid #939393;color:#fff;padding:9px 12px;min-height:38px;cursor:pointer;font-size:14px!important}
@@ -61,7 +56,7 @@
 @media(max-width:560px){
  .calcpro-gas-mileage-tab{flex:1 1 auto;min-width:90px;padding:9px 6px;font-size:13px!important}
  .calcpro-gas-mileage-form{padding:13px 11px}
- .calcpro-gas-mileage-row,.calcpro-gas-mileage-other .calcpro-gas-mileage-row{grid-template-columns:minmax(0,1fr);gap:4px;margin-bottom:11px}
+ .calcpro-gas-mileage-row{grid-template-columns:minmax(0,1fr);gap:4px;margin-bottom:11px}
  .calcpro-gas-mileage-row>label{text-align:left}
  .calcpro-gas-mileage-field>input{width:170px}
  .calcpro-gas-mileage-result-main{font-size:18px}
@@ -71,15 +66,16 @@
  .calcpro-gas-mileage-result-actions,.calcpro-gas-mileage-tabs,.calcpro-gas-mileage-form,.calcpro-gas-mileage-help,.calcpro-gas-mileage-feedback{display:none!important}
  .calcpro-gas-mileage-result{display:block!important}
  .calcpro-gas-mileage-result-header{print-color-adjust:exact;-webkit-print-color-adjust:exact}
-}
+}.info-bar{margin-bottom:5px!important;}
 </style>
-</head><body><div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / Other Calculators / Gas Mileage Calculator</nav><h1 class="cp-page-title">Gas Mileage Calculator</h1><p class="cp-intro">Measure real-world fuel efficiency using two odometer readings and the fuel added at your latest fill-up. Calculate miles per gallon (mpg), kilometers per liter (km/L), liters per 100 km (L/100 km), and optional fuel cost.</p><section aria-label="Calculator" class="cp-tool-area"><div class="calcpro-gas-mileage" id="calcpro-gas-mileage-root">
+</head>
+<body>
+<div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / Other Calculators / Gas Mileage Calculator</nav><h1 class="cp-page-title">Gas Mileage Calculator</h1><p class="cp-intro">Gas mileage tells you how far a vehicle travels on a given amount of fuel. To calculate it from real driving, subtract your previous odometer reading from your current reading, then divide by the fuel added at the next comparable full fill-up. In US units, the result is miles per US gallon (mpg); in metric units, fuel consumption is commonly shown as liters per 100 kilometers (L/100 km).</p><section aria-label="Calculator" class="cp-tool-area"><div class="calcpro-gas-mileage" id="calcpro-gas-mileage-root">
   <section class="calcpro-gas-mileage-result" id="calcpro-gas-mileage-result" aria-label="Calculated gas mileage result" aria-live="polite" hidden>
     <div class="calcpro-gas-mileage-result-header">
       <strong>Result</strong>
       <div class="calcpro-gas-mileage-result-actions">
         <button type="button" id="calcpro-gas-mileage-save" class="calcpro-gas-mileage-result-action" title="Save result as a text file">Save</button>
-        <button type="button" id="calcpro-gas-mileage-print" class="calcpro-gas-mileage-result-action" title="Print the result">Print</button>
       </div>
     </div>
     <p class="calcpro-gas-mileage-result-main">Gas mileage: <strong id="calcpro-gas-mileage-efficiency"></strong> <span id="calcpro-gas-mileage-secondary"></span></p>
@@ -113,67 +109,14 @@
       <label for="calcpro-gas-mileage-price">Gas Price (Optional)</label>
       <div class="calcpro-gas-mileage-field"><input type="text" id="calcpro-gas-mileage-price" inputmode="decimal" value="$3" autocomplete="off" /><span id="calcpro-gas-mileage-price-unit" class="calcpro-gas-mileage-unit">per gallon</span></div>
     </div>
-    <div class="calcpro-gas-mileage-other" id="calcpro-gas-mileage-other-options" hidden>
-      <p class="calcpro-gas-mileage-other-heading">Choose custom distance and fuel units</p>
-      <div class="calcpro-gas-mileage-row"><label for="calcpro-gas-mileage-distance-unit">Odometer Unit</label>
-        <div><select id="calcpro-gas-mileage-distance-unit"><option value="km">Kilometers (km)</option><option value="mi">Miles (mi)</option><option value="m">Meters (m)</option><option value="nmi">Nautical miles (nmi)</option></select></div></div>
-      <div class="calcpro-gas-mileage-row"><label for="calcpro-gas-mileage-volume-unit">Fuel Volume Unit</label>
-        <div><select id="calcpro-gas-mileage-volume-unit"><option value="l">Liters (L)</option><option value="usgal">US gallons (gal)</option><option value="impgal">Imperial gallons (UK gal)</option><option value="usqt">US quarts (qt)</option></select></div></div>
-      <div class="calcpro-gas-mileage-row"><label for="calcpro-gas-mileage-currency">Currency Symbol</label>
-        <div><input type="text" id="calcpro-gas-mileage-currency" maxlength="8" value="$" aria-label="Currency symbol used for gas price and results" /></div></div>
-      <p class="calcpro-gas-mileage-other-note">Changing a unit converts the existing values and fuel price to the selected unit.</p>
-    </div>
     <div class="calcpro-gas-mileage-buttons">
       <button type="submit" class="calcpro-gas-mileage-calculate">Calculate</button>
       <button type="button" id="calcpro-gas-mileage-clear" class="calcpro-gas-mileage-clear">Clear</button>
     </div>
   </form>
   <p class="calcpro-gas-mileage-help">For the most reliable result, fill the tank completely at both odometer readings. Gas price is optional.</p>
-</div></section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article">
-<h2>How to Use the Gas Mileage Calculator</h2>
-<ol>
-  <li>Fill your tank completely and record the <strong>previous odometer reading</strong> (or reset your trip meter).</li>
-  <li>Drive normally. At your next full fill-up, record the <strong>current odometer reading</strong>.</li>
-  <li>Enter the fuel added during that second fill-up, using the same volume unit shown in the calculator.</li>
-  <li>Optionally enter the price per gallon, liter, or other selected fuel unit. Choose US, Metric, or Other Units and click <strong>Calculate</strong>.</li>
-</ol>
-<p>For a reliable fill-to-fill measurement, both fill-ups should reach approximately the same level. Measuring several tanks and combining total distance with total fuel reduces the effect of small variations in fill levels.</p>
-<h2>Gas Mileage Formulas</h2>
-<p><strong>Distance traveled</strong> = current odometer − previous odometer.</p>
-<p><strong>US miles per gallon (mpg)</strong> = miles traveled ÷ US gallons used.</p>
-<p><strong>Kilometers per liter (km/L)</strong> = kilometers traveled ÷ liters used.</p>
-<p><strong>Liters per 100 km (L/100 km)</strong> = (liters used ÷ kilometers traveled) × 100. A lower L/100 km figure means less fuel consumed for the same distance, while a higher mpg or km/L figure means better fuel economy.</p>
-<p>If you provide fuel price: <strong>fill-up expense</strong> = fuel volume × price per volume unit; <strong>cost per distance unit</strong> = fill-up expense ÷ distance traveled; <strong>distance per currency unit</strong> = distance traveled ÷ fill-up expense (when expense is greater than zero).</p>
-<h3>Worked Example: Metric Units</h3>
-<p>Suppose the current odometer reads 18,900 km, the previous reading was 18,300 km, and you added 50 liters at $1 per liter. The distance is 600 km, so fuel efficiency is <strong>12 km/L</strong>, equivalent to <strong>8.33 L/100 km</strong> or approximately <strong>28.23 US mpg</strong>. The fill expense is $50 and the average fuel cost is about $0.0833 per km.</p>
-<h3>Worked Example: US Units</h3>
-<p>With odometer readings of 12,360 and 12,000 miles, and 15 US gallons added, you traveled 360 miles at <strong>24 mpg</strong>. At $3 per gallon, you spent $45 on the fill-up, or <strong>$0.125 per mile</strong>.</p>
-<h2>Fuel Economy Units and Conversions</h2>
-<div class="cp-table-scroll"><table class="cp-content-table"><thead><tr><th>Measurement</th><th>Calculation / conversion</th></tr></thead><tbody>
-<tr><td>Miles to kilometers</td><td>1 international mile = 1.609344 km</td></tr>
-<tr><td>US gallons to liters</td><td>1 US liquid gallon = 3.785411784 L</td></tr>
-<tr><td>Imperial gallons to liters</td><td>1 imperial gallon = 4.54609 L</td></tr>
-<tr><td>mpg (US) to L/100 km</td><td>Approximately 235.215 ÷ mpg</td></tr>
-<tr><td>km/L to L/100 km</td><td>100 ÷ (km/L)</td></tr>
-</tbody></table></div>
-<p>The calculator uses <strong>US gallons</strong> for its standard mpg result, not UK imperial gallons. Under <strong>Other Units</strong>, you can select imperial gallons, US quarts, meters, or nautical miles; the entered quantities and unit price convert when you change the corresponding unit selector.</p>
-<h2>How to Improve Your Fuel Mileage</h2>
-<ul><li>Keep tires inflated according to the vehicle manufacturer's recommendation.</li><li>Accelerate and brake smoothly and avoid unnecessary idling.</li><li>Remove unneeded weight and roof accessories that add aerodynamic drag.</li><li>Keep up with vehicle maintenance and use the recommended motor oil.</li><li>Compare full-tank averages under similar road and weather conditions.</li></ul>
-<h2>Frequently Asked Questions</h2>
-<h3>What if I do not know my gas price?</h3>
-<p>Leave the optional gas-price input blank. Fuel economy and distance results still calculate; the expense and unit-cost lines are omitted.</p>
-<h3>Why is a lower L/100 km better?</h3>
-<p>L/100 km measures fuel <em>consumption</em> for a fixed distance. Using 6 L/100 km is more efficient than using 9 L/100 km. mpg and km/L measure distance per unit of fuel, so higher values are better.</p>
-<h3>Do the current and previous odometer readings need to be whole numbers?</h3>
-<p>No. Decimal readings and decimal fuel quantities are supported. The current reading must be greater than the previous reading, and fuel added must be positive.</p>
-<h3>Is US mpg the same as UK mpg?</h3>
-<p>No. A UK (imperial) gallon is larger than a US gallon. The same trip and fuel consumption therefore give a larger number when expressed as miles per imperial gallon than when expressed as US mpg.</p>
-<h3>Why does my dashboard fuel economy differ?</h3>
-<p>Dashboard estimates may use different measurement intervals and sensor data. This calculation uses actual odometer distance and the amount dispensed at a fill-up; variation in tank filling and pump readings can affect any individual result.</p>
-<h2>References</h2>
-<p>Conversion factors: <a href="https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8" target="_blank" rel="noopener noreferrer">NIST Guide to the SI, Appendix B</a>. Calculator layout and methodology reference: <a href="https://www.calculator.net/gas-mileage-calculator.html" target="_blank" rel="noopener noreferrer">Calculator.net Gas Mileage Calculator</a>.</p>
-<p class="cp-page-footer">CalcPro — results are estimates for informational use; actual fuel economy varies with how and when the tank is filled.</p>
-</article></main></div><script>
+</div></section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article"><h2><strong>How to Use the Gas Mileage Calculator</strong></h2><p>The visible US-unit form asks for Current Odometer Reading (miles), Previous Odometer Reading (miles), Gas Added to the Tank (gallons), and optional Gas Price (per gallon). Enter the readings in the displayed order. The difference between them is the distance driven; the fuel volume is the amount dispensed during the later refill, not the vehicle’s total tank capacity.</p><p>The metric form uses odometer readings in kilometers, fuel added in liters, and optional price per liter. The competitor also displays an “other units” selector; check the on-screen unit labels when using it, especially whether a gallon means US or Imperial. Do not mix miles with kilometers or liters with gallons unless you explicitly convert them.</p><p>A fuel price is optional because fuel economy can be calculated from distance and volume alone. A price allows an illustrative fueling-cost calculation; a money result should not be interpreted as including maintenance, depreciation, insurance, or other vehicle costs. The exact set of rendered result labels and behavior in less-visible unit modes should be verified against the deployed tool before publication.</p><h3><strong>Measure Fuel Use With the Full-Tank Method</strong></h3><p>1. At your first stop, fill the tank completely and record the odometer (or reset the trip odometer).</p><p>2. Drive normally. At the next stop, refill to a comparable level, preferably using the same fueling procedure.</p><p>3. Record the new odometer reading and the actual gallons or liters shown on the pump. Enter those numbers in the calculator.</p><p>4. For a more stable average, repeat over several tanks and use total distance divided by total fuel. This reduces distortions from differences in pump shutoff level, driving conditions, and unusually short intervals.</p><figure class="cp-doc-figure"><img alt="Measure Fuel Use With the Full-Tank Method" class="cp-doc-image" decoding="async" loading="lazy" src="/assets/images/measure-fuel-use-with-the-full-tank-method.png" /><figcaption><em>Figure 1. Illustrative full-tank measurement: 25,600 − 25,300 = 300 miles; 300 ÷ 10 US gallons = 30 US mpg.</em></figcaption></figure><h2><strong>Gas Mileage and Fuel Consumption Formulas</strong></h2><h3><strong>US Miles per Gallon (mpg)</strong></h3><p class="formula">Distance driven (miles) = current odometer − previous odometer.</p><p class="formula">US mpg = distance driven (miles) ÷ fuel used (US gallons).</p><p><strong>“US mpg” is a distance-per-fuel measure:</strong> a larger result means fewer gallons are required to travel the same number of miles. For a meaningful result, the distance must be greater than zero and the amount of fuel must be greater than zero.</p><h3><strong>Metric Liters per 100 Kilometers (L/100 km)</strong></h3><p class="formula">L/100 km = [fuel used (liters) ÷ distance driven (kilometers)] × 100.</p><p><strong>This is a fuel-per-distance measure:</strong> a smaller result is more efficient. Kilometers per liter (km/L) = distance (km) ÷ fuel (L) expresses the same trip in the opposite direction, where higher is better. Always read the unit label before deciding which vehicle or trip is more efficient.</p><h3><strong>Converting Between Common Units</strong></h3><p>To convert US mpg to L/100 km, divide approximately 235.215 by US mpg. To convert L/100 km to US mpg, divide approximately 235.215 by the L/100 km value. Also, km/L ≈ US mpg × 0.425144. NIST’s conversion factors distinguish US gallons (about 3.785412 L) from Imperial gallons (4.54609 L); an Imperial mpg figure is therefore not interchangeable with US mpg.</p><p><strong>Example:</strong> 30 US mpg corresponds to approximately 7.84 L/100 km and 12.75 km/L. An equivalent Imperial-mileage figure is approximately 36.03 mpg (Imperial). These are different ways to describe the same fuel usage, not improvements to the vehicle.</p><h2><strong>Worked Examples</strong></h2><h3><strong>Example 1: US Odometer Readings and Gas Price</strong></h3><p>Suppose the previous odometer reading is 25,300 miles, the current reading is 25,600 miles, and the next full refill takes 10 US gallons. Distance = 25,600 − 25,300 = 300 miles. Gas mileage = 300 ÷ 10 = 30 US mpg. If gasoline costs a hypothetical $3.60 per US gallon, the 10-gallon refill costs 10 × $3.60 = $36; the fuel cost for this measured interval is $36 ÷ 300 = $0.12 per mile. This is the cost of the fuel recorded, not the total cost of owning the car.</p><h3><strong>Example 2: Metric Fuel Consumption</strong></h3><p>A driver records 84,200 km before a fill-up and 84,800 km at the next comparable fill-up. The pump reports 42 L. Distance = 84,800 − 84,200 = 600 km. Fuel consumption = (42 ÷ 600) × 100 = 7.00 L/100 km; distance efficiency = 600 ÷ 42 ≈ 14.29 km/L. The same calculation works for gasoline or diesel so long as the units and refill measurements are consistent.</p><h2><strong>How to Interpret a Gas Mileage Result</strong></h2><p>A high mpg result generally means less fuel used for a fixed distance; a low L/100 km result means the same thing. Results are averages over the measured interval, not a promise that every future trip will match. Highway and city driving, temperature, terrain, traffic, tire condition, roof cargo, and accessory use can change actual fuel economy.</p><p>For fuel planning, estimate gallons needed as planned miles ÷ expected US mpg. Multiply that volume by the assumed price per gallon to estimate fuel spending. For metric trips, liters needed = planned kilometers × expected L/100 km ÷ 100. Fuel price and economy should use corresponding units.</p><h3><strong>A 300-Mile Trip at Different Gas Mileage Levels</strong></h3><p>The table below uses the same 300-mile distance and an illustrative gasoline price of $3.60 per US gallon. Its figures are independently calculated examples, not live pump prices or results from your personal vehicle.</p><div aria-label="APR comparison table 1" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>US mpg</strong></p></th><th scope="col"><p><strong>US gal used</strong></p></th><th scope="col"><p><strong>Fuel cost ($)</strong></p></th><th scope="col"><p><strong>L/100 km</strong></p></th></tr><tr><td><p>20</p></td><td><p>15.00</p></td><td><p>54.00</p></td><td><p>11.76</p></td></tr><tr><td><p>30</p></td><td><p>10.00</p></td><td><p>36.00</p></td><td><p>7.84</p></td></tr><tr><td><p>40</p></td><td><p>7.50</p></td><td><p>27.00</p></td><td><p>5.88</p></td></tr></tbody></table></div><p>A rise from 20 to 30 mpg cuts fuel consumption for that same trip from 15 to 10 gallons, a one-third reduction. The relationship is not linear: an extra 10 mpg saves fewer gallons at already-high MPG levels. For fair comparisons, calculate fuel used for the same distance rather than comparing MPG differences alone.</p><h2><strong>How to Improve Gas Mileage</strong></h2><h3><strong>Choose a Vehicle That Fits the Trip</strong></h3><p>Vehicle mass, engine and powertrain design, tires, and aerodynamics all influence efficiency. Compare official fuel-economy ratings for vehicles that meet your passenger, cargo, and road-condition needs. All-wheel-drive or four-wheel-drive systems may add weight and mechanical losses, but actual results depend on model and design; avoid treating a single drivetrain layout as a universal rule.</p><h3><strong>Accelerate Smoothly and Anticipate Braking</strong></h3><p>Hard acceleration, high speeds, and repeated heavy braking waste energy. Increase speed progressively, leave room to react to traffic, and avoid unnecessary bursts of acceleration. The US EPA identifies aggressive driving as one of the larger controllable causes of poor fuel economy. Never sacrifice following distance or safe braking for a fuel-saving target.</p><h3><strong>Moderate Speed and Reduce Unnecessary Drag</strong></h3><p>The most efficient cruising speed differs by vehicle. Aerodynamic drag grows with speed, and the US Department of Energy notes that fuel economy often drops noticeably at higher highway speeds. The competitor cites 55 mph as a general optimum, but there is no universal best speed for every car. Obey posted limits and adjust speed for traffic and weather; cruise control can help on suitable, steady highways but may be less useful on steep or slippery roads.</p><p>Take off unused roof racks, roof boxes, and bike carriers when practical. Open windows can increase drag at highway speed; air conditioning also consumes energy. The better choice depends on vehicle, speed, temperature, and comfort requirements, so no single window-versus-AC rule applies everywhere.</p><h3><strong>Check Tires and Vehicle Maintenance</strong></h3><p>Maintain cold tire pressure at the vehicle manufacturer’s recommended setting, usually on the driver-side doorjamb placard or in the owner’s manual. The maximum pressure molded on a tire sidewall is not the vehicle’s normal inflation recommendation. Proper inflation improves safety and can reduce rolling resistance; wheel alignment problems, dragging brakes, and mechanical faults may also increase consumption.</p><p>Use the motor-oil grade and service specification recommended for your engine. Address warning lights, misfires, or failed emissions inspections promptly. A clogged air filter can impair performance, but replacing one on many modern computer-controlled, fuel-injected engines does not necessarily improve MPG; older carbureted engines can behave differently. Follow the maintenance schedule rather than buying unproven fuel-saving products.</p><h3><strong>Reduce Idling, Excess Weight, and Short Trips</strong></h3><p>A car that burns fuel while stationary covers zero miles, so idling lowers trip-average mpg. Turn the engine off when parked where safe and appropriate, following vehicle and local requirements. Remove heavy items you do not need. Combine nearby errands to reduce repeated cold starts and consider walking, cycling, public transit, or sharing rides when practical; reducing vehicle miles cuts total fuel consumption even if the vehicle’s mpg stays the same.</p><h2><strong>Common Measurement Errors and Limitations</strong></h2><p><strong>Unequal fill levels:</strong> a partial first or second refill makes pump volume an unreliable proxy for fuel burned between odometer readings. Use comparable full-tank stops when possible.</p><p><strong>Wrong distance:</strong> current odometer readings must exceed previous readings for a forward trip, unless an odometer rollover is known and correctly handled. Check transposed digits and whether the trip counter was reset.</p><p><strong>Zero or mismatched fuel units: </strong>division by zero is undefined. A positive fuel amount is required; do not enter tank capacity or an estimate of remaining fuel. Keep miles with gallons and kilometers with liters in the appropriate mode.</p><p><strong>Single-trip noise:</strong> wind, hills, stop-and-go traffic, towing, winter weather, and pump shutoff variation can make one tank atypical. A distance-weighted result over multiple fill-ups, total miles ÷ total gallons, not the simple average of individual mpg figures, is the correct combined US mpg.</p><p><strong>Dashboard versus pump:</strong> a vehicle computer may use sensor-based estimates and rounding; pump calculations measure the dispensed refill volume. Neither method is perfectly immune to measurement error, so compare trends across similar driving conditions.</p><section class="cp-accordion-section cp-accordion-faq" aria-labelledby="cp-apr-faq-section-title"><h2 class="cp-doc-faq-heading" id="cp-apr-faq-section-title"><strong>Frequently Asked Questions</strong></h2><div class="cp-accordion-list"><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-1-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-1-panel"><h3 class="cp-accordion-question-text">Can I use the calculator for diesel or a hybrid?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-1-panel" role="region" aria-labelledby="cp-apr-faq-1-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">Yes, the distance-divided-by-fuel method applies to liquid fuel used by diesel and conventional hybrid vehicles as well as gasoline vehicles. Plug-in hybrid trips that also use grid electricity require separate electricity accounting for a full energy-cost comparison; a gasoline-only mpg number does not capture all energy input.</p></div></div></div></div><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-2-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-2-panel"><h3 class="cp-accordion-question-text">Should I average my individual MPG numbers?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-2-panel" role="region" aria-labelledby="cp-apr-faq-2-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">For an overall result, add the distance from every measurement interval and divide by the combined gallons. A simple average gives an unusually short tank the same weight as a much longer interval and can misrepresent actual total fuel use.</p></div></div></div></div></div></section><section class="cp-accordion-section cp-accordion-sources" aria-label="Sources and methodology"><div class="cp-accordion-list"><div class="cp-accordion-item" data-open="false"><h2 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-sources-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-sources-panel"><h2 class="cp-accordion-question-text">Sources</h2><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h2><div class="cp-accordion-panel" id="cp-apr-sources-panel" role="region" aria-labelledby="cp-apr-sources-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-source"><a href="https://www.epa.gov/greenvehicles/your-mileage-may-vary">US Environmental Protection Agency: Your Mileage May Vary</a></p><p class="cp-doc-source"><a href="https://www.energy.gov/articles/tips-your-tank-summer-driving-season">US Department of Energy: Tips for Your Tank</a></p><p class="cp-doc-source"><a href="https://afdc.energy.gov/conserve/driving-behavior">US Department of Energy: Efficient Driving to Conserve Fuel</a></p><p class="cp-doc-source"><a href="https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8">National Institute of Standards and Technology: SI Conversion Factors</a></p><p>Editorial source review: October 31, 2026. All worked values are illustrative calculations; neither fuel prices nor vehicle performance are represented as guaranteed or current quotes.</p></div></div></div></div></div></section></article>
+</main></div><script>
 (function () {
   'use strict';
   const root = document.getElementById('calcpro-gas-mileage-root');
@@ -181,32 +124,26 @@
   const el = (suffix) => document.getElementById('calcpro-gas-mileage-' + suffix);
   const fields = {
     current: el('current'), previous: el('previous'), fuel: el('fuel'), price: el('price'),
-    distanceUnit: el('distance-unit'), volumeUnit: el('volume-unit'), currency: el('currency'),
-    form: el('form'), other: el('other-options'), error: el('error'), result: el('result')
+    form: el('form'), error: el('error'), result: el('result')
   };
   const distanceUnits = {
-    mi: {meters: 1609.344, input: 'miles', singular: 'mile', plural: 'miles', short: 'mi'},
-    km: {meters: 1000, input: 'kilometer', singular: 'kilometer', plural: 'kilometers', short: 'km'},
-    m: {meters: 1, input: 'meters', singular: 'meter', plural: 'meters', short: 'm'},
-    nmi: {meters: 1852, input: 'nautical miles', singular: 'nautical mile', plural: 'nautical miles', short: 'nmi'}
+    mi: {meters: 1609.344, input: 'miles', singular: 'mile', plural: 'miles'},
+    km: {meters: 1000, input: 'kilometer', singular: 'kilometer', plural: 'kilometers'}
   };
   const fuelUnits = {
-    usgal: {liters: 3.785411784, input: 'gallons', singular: 'gallon', short: 'US gal'},
-    l: {liters: 1, input: 'liter', singular: 'liter', short: 'L'},
-    impgal: {liters: 4.54609, input: 'imperial gallons', singular: 'imperial gallon', short: 'imp gal'},
-    usqt: {liters: 3.785411784 / 4, input: 'US quarts', singular: 'US quart', short: 'US qt'}
+    usgal: {liters: 3.785411784, input: 'gallons', singular: 'gallon'},
+    l: {liters: 1, input: 'liter', singular: 'liter'}
   };
   const initial = () => ({
-    us: {current: '12360', previous: '12000', fuel: '15', price: '$3', distance: 'mi', volume: 'usgal', currency: '$'},
-    metric: {current: '18900', previous: '18300', fuel: '50', price: '$1', distance: 'km', volume: 'l', currency: '$'},
-    other: {current: '18900', previous: '18300', fuel: '50', price: '$1', distance: 'km', volume: 'l', currency: '$'}
+    us: {current: '12360', previous: '12000', fuel: '15', price: '$3', distance: 'mi', volume: 'usgal'},
+    metric: {current: '18900', previous: '18300', fuel: '50', price: '$1', distance: 'km', volume: 'l'},
+    other: {current: '18900', previous: '18300', fuel: '50', price: '$1', distance: 'km', volume: 'l'}
   });
   let values = initial();
   let mode = 'us';
   let lastResultText = '';
   const fmt = (number, decimals = 2) => new Intl.NumberFormat('en-US', {maximumFractionDigits: decimals}).format(number);
-  const toInput = (number) => Number.isFinite(number) ? Number(number.toPrecision(12)).toString() : '';
-  const symbol = () => (values[mode].currency || '$').trim() || '$';
+  const symbol = () => '$';
   const money = (amount, decimals = 2) => {
     const mark = symbol();
     return mark + (/^[\p{L}]/u.test(mark) ? ' ' : '') + fmt(amount, decimals);
@@ -214,8 +151,6 @@
   function decimal(raw, optionalCurrency) {
     let str = String(raw).trim();
     if (optionalCurrency) {
-      const configured = (fields.currency.value || '$').trim();
-      if (configured && str.startsWith(configured)) str = str.slice(configured.length).trim();
       str = str.replace(/^(?:\$|€|£|₹|₨|Rs\.?)(?:\s*)/i, '');
     }
     const standard = /^(?:\d{1,3}(?:,\d{3})+|\d+)?(?:\.\d+)?$/;
@@ -229,11 +164,6 @@
     v.previous = fields.previous.value;
     v.fuel = fields.fuel.value;
     v.price = fields.price.value;
-    if (mode === 'other') {
-      v.distance = fields.distanceUnit.value;
-      v.volume = fields.volumeUnit.value;
-      v.currency = fields.currency.value.trim() || '$';
-    }
   }
   function hideResult() {
     fields.result.hidden = true;
@@ -248,16 +178,12 @@
   function renderMode() {
     const v = values[mode];
     for (const k of ['current','previous','fuel','price']) fields[k].value = v[k];
-    fields.distanceUnit.value = v.distance;
-    fields.volumeUnit.value = v.volume;
-    fields.currency.value = v.currency;
     const unit = distanceUnits[v.distance];
     const vol = fuelUnits[v.volume];
     el('current-unit').textContent = unit.input;
     el('previous-unit').textContent = unit.input;
     el('fuel-unit').textContent = vol.input;
     el('price-unit').textContent = 'per ' + vol.singular;
-    fields.other.hidden = mode !== 'other';
     for (const tab of root.querySelectorAll('[data-calcpro-gas-mileage-tab]')) {
       const selected = tab.dataset.calcproGasMileageTab === mode;
       tab.setAttribute('aria-selected', selected ? 'true' : 'false');
@@ -288,38 +214,6 @@
       selectMode(tabs[i].dataset.calcproGasMileageTab);
     });
   });
-  function convertDistance() {
-    const oldUnit = values.other.distance;
-    const newUnit = fields.distanceUnit.value;
-    if (oldUnit === newUnit) return;
-    const multiple = distanceUnits[oldUnit].meters / distanceUnits[newUnit].meters;
-    for (const k of ['current','previous']) {
-      const n = decimal(fields[k].value, false);
-      if (Number.isFinite(n)) fields[k].value = toInput(n * multiple);
-    }
-    values.other.distance = newUnit;
-    capture(); renderMode(); hideResult(); hideError();
-  }
-  function convertVolume() {
-    const oldUnit = values.other.volume;
-    const newUnit = fields.volumeUnit.value;
-    if (oldUnit === newUnit) return;
-    const factor = fuelUnits[oldUnit].liters / fuelUnits[newUnit].liters;
-    const gas = decimal(fields.fuel.value, false);
-    if (Number.isFinite(gas)) fields.fuel.value = toInput(gas * factor);
-    const originalPrice = fields.price.value;
-    const price = originalPrice.trim() ? decimal(originalPrice, true) : NaN;
-    if (Number.isFinite(price)) fields.price.value = moneyInput(price / factor);
-    values.other.volume = newUnit;
-    capture(); renderMode(); hideResult(); hideError();
-  }
-  function moneyInput(value) {
-    const mark = (fields.currency.value || '$').trim() || '$';
-    return mark + (/^[\p{L}]/u.test(mark) ? ' ' : '') + toInput(value);
-  }
-  fields.distanceUnit.addEventListener('change', convertDistance);
-  fields.volumeUnit.addEventListener('change', convertVolume);
-  fields.currency.addEventListener('change', () => { capture(); hideResult(); hideError(); });
   function fail(message, field) {
     fields.error.textContent = message;
     fields.error.hidden = false;
@@ -346,22 +240,15 @@
     const kmPerL = km / liters;
     const litersPer100 = 100 * liters / km;
     const mpgUS = (km / 1.609344) / (liters / 3.785411784);
-    const distancePerFuel = driven / gas;
-    if (![km,liters,kmPerL,litersPer100,mpgUS,distancePerFuel].every(Number.isFinite))
+    if (![km,liters,kmPerL,litersPer100,mpgUS].every(Number.isFinite))
       return fail('The values are too large to calculate. Please enter smaller numbers.');
     let primary, secondary;
     if (mode === 'us') {
       primary = fmt(mpgUS) + ' mpg or ' + fmt(litersPer100) + ' L/100 km';
       secondary = '(' + fmt(kmPerL) + ' km/L)';
-    } else if (mode === 'metric' || (v.distance === 'km' && v.volume === 'l')) {
+    } else {
       primary = fmt(kmPerL) + ' km/L or ' + fmt(litersPer100) + ' L/100 km';
       secondary = '(' + fmt(mpgUS) + ' mpg)';
-    } else if (v.distance === 'mi' && v.volume === 'usgal') {
-      primary = fmt(mpgUS) + ' mpg or ' + fmt(litersPer100) + ' L/100 km';
-      secondary = '(' + fmt(kmPerL) + ' km/L)';
-    } else {
-      primary = fmt(distancePerFuel) + ' ' + distanceUnits[v.distance].short + '/' + fuelUnits[v.volume].short + ' or ' + fmt(litersPer100) + ' L/100 km';
-      secondary = '(' + fmt(mpgUS) + ' mpg US)';
     }
     const distanceDescription = 'Distance traveled since last time is ' + fmt(driven, 6) + ' ' + (driven === 1 ? distanceUnits[v.distance].singular : distanceUnits[v.distance].plural) + '.';
     el('efficiency').textContent = primary;

@@ -8,7 +8,7 @@ html{scroll-behavior:smooth}
 body{margin:0;padding:0;background:#fff}
 .cp-site{font:16px Arial,Helvetica,sans-serif;color:var(--cp-text);line-height:1.45;min-height:100vh}
 .cp-site a{color:var(--cp-link)}
-.cp-site a:focus-visible,.cp-site button:focus-visible{outline:2px solid #275f98;outline-offset:3px}
+.cp-site a:focus-visible,.cp-site button:focus-visible{outline:2px solid #125217;outline-offset:-3px}
 
 /* Header */
 .cp-header{height:60px;background:var(--cp-navy);display:flex;align-items:center}
@@ -17,7 +17,7 @@ body{margin:0;padding:0;background:#fff}
 .cp-site .cp-brand:hover{text-decoration:underline}
 
 /* Main two-column desktop layout. Keep the guide in the left column. */
-.cp-layout{width:min(calc(100% - 28px),1100px);margin:20px auto 54px;display:grid;grid-template-columns:minmax(0,728px) minmax(260px,336px);grid-template-areas:'primary rail' 'guide rail';gap:22px 34px;align-items:start}
+.cp-layout{width:min(calc(100% - 28px),1100px);margin:0px auto 54px;display:grid;grid-template-columns:minmax(0,728px) minmax(260px,336px);grid-template-areas:'primary rail' 'guide rail';gap:22px 34px;align-items:start}
 .cp-main{grid-area:primary;min-width:0;text-align:left}
 .cp-breadcrumbs{font-size:13px;margin-bottom:11px;color:#555}
 .cp-breadcrumbs a{font-size:13px;text-decoration:none}
@@ -121,7 +121,7 @@ body{margin:0;padding:0;background:#fff}
   cursor:pointer;font:600 15px/1.25 Arial,Helvetica,sans-serif;text-align:left
 }
 .cp-save-dialog-options button:hover{background:#0d4512}
-.cp-save-dialog-options button:focus-visible,.cp-save-dialog-close:focus-visible{outline:2px solid #275f98;outline-offset:3px}
+.cp-save-dialog-options button:focus-visible,.cp-save-dialog-close:focus-visible{outline:2px solid #125217;outline-offset:-3px}
 .cp-save-dialog-note,.cp-save-dialog-status{margin:14px 0 0;color:#4b5a50;font-size:13px}
 .cp-save-dialog-status:empty{display:none}
 .cp-save-export-staging{position:fixed;left:-100000px;top:0;width:800px;max-width:none;pointer-events:none}

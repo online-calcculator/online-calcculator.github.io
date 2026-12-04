@@ -97,7 +97,7 @@
 }
 
 .calcpro-shared-units__field select {
-  height: 122px;
+  height: auto !important;
   padding: 0 3px;
 }
 

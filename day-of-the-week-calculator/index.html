@@ -14,10 +14,11 @@
   <link rel="stylesheet" href="/assets/css/style.css?v=20261117-2" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css" crossorigin="anonymous" data-n-g=""> 
-  <!--ogtags-->
-  <!--schema--><style>
-/* Self-contained Day of the Week calculator: all tool selectors are prefixed. */
-.calcpro-dow{--calcpro-dow-blue:#376a99;--calcpro-dow-green:#518624;--calcpro-dow-dark:#125217;--calcpro-dow-border:#bfc7cd;font:14px Arial,Helvetica,sans-serif;color:#111;line-height:1.35;max-width:650px;margin:0 0 22px}
+  <title>Day of the Week Calculator – Find the Weekday for Any Date</title><meta name="title" content="Day of the Week Calculator – Find the Weekday for Any Date"><meta name="description" content="Find the weekday for a date, understand month calendars and ISO weekday numbers, and learn how leap years and historical calendars affect results."><link rel="canonical" href="https://calpro.com/day-of-the-week-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://calpro.com/day-of-the-week-calculator/"><meta property="og:title" content="Day of the Week Calculator – Find the Weekday for Any Date"><meta property="og:description" content="Find the weekday for a date, understand month calendars and ISO weekday numbers, and learn how leap years and historical calendars affect results."><meta property="og:site_name" content="Day of the Week Calculator"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://calpro.com/day-of-the-week-calculator/"><meta name="twitter:title" content="Day of the Week Calculator – Find the Weekday for Any Date"><meta name="twitter:description" content="Find the weekday for a date, understand month calendars and ISO weekday numbers, and learn how leap years and historical calendars affect results.">
+
+  <!--schema-->
+<style>
+.calcpro-dow{--calcpro-dow-blue:#125217;--calcpro-dow-green:#518624;--calcpro-dow-dark:#125217;--calcpro-dow-border:#bfc7cd;font:16px Arial,Helvetica,sans-serif;color:#111;line-height:1.35;max-width:auto;margin:0 0 22px}
 .calcpro-dow *{box-sizing:border-box}
 .calcpro-dow [hidden]{display:none!important}
 .calcpro-dow button,.calcpro-dow select,.calcpro-dow input{font-family:inherit}
@@ -31,10 +32,10 @@
 .calcpro-dow-save:hover{background:#3f701c}
 .calcpro-dow-save svg{width:15px;height:15px;display:block}
 .calcpro-dow-summary{font-size:17px;line-height:1.4;margin:4px 0 5px;font-weight:400}
-.calcpro-dow-facts{font-size:13px;line-height:1.3;margin:6px 0 14px}
-.calcpro-dow-calendar-title{font-size:15px;font-weight:normal;margin:14px 0 12px}
+.calcpro-dow-facts{font-size:16px;line-height:1.3;margin:6px 0 14px}
+.calcpro-dow-calendar-title{font-size:15px;font-weight:normal;margin:14px 0 12px;padding:5px}
 .calcpro-dow-month-table{border-collapse:collapse;table-layout:fixed;width:210px;max-width:100%;font-size:12px;line-height:1.2;margin:0 0 15px;border:1px solid #bbc2c9}
-.calcpro-dow-month-table th{padding:4px 0;background:#376a99;color:#fff;border:1px solid #d3d8dd;text-align:center;font-size:12px;font-weight:700}
+.calcpro-dow-month-table th{padding:4px 0;background:#125217;color:#fff;border:1px solid #d3d8dd;text-align:center;font-size:12px;font-weight:700}
 .calcpro-dow-month-table td{padding:0;width:14.285%;height:22px;border:1px solid #c9cfd4;text-align:center;vertical-align:middle;background:#fff}
 .calcpro-dow-month-table td.calcpro-dow-empty{background:#eceeef}
 .calcpro-dow-month-table button{border:0;background:transparent;color:#111;display:block;width:100%;height:100%;min-height:21px;font-size:12px;line-height:1.1;padding:2px 0;text-align:center;border-radius:0}
@@ -43,20 +44,31 @@
 .calcpro-dow-form-panel{background:#f0f0f0;border:1px solid #bcbcbc;padding:10px 12px 11px;position:relative}
 .calcpro-dow-form{margin:0}
 .calcpro-dow-field-row{display:flex;align-items:center;justify-content:center;gap:5px;flex-wrap:wrap}
-.calcpro-dow-form-label{font-size:13px;margin-right:1px}
-.calcpro-dow-month,.calcpro-dow-day,.calcpro-dow-year{border:1px solid #376a99;border-bottom:2px solid #376a99;border-radius:0;background:#fff;color:#111;height:29px;padding:3px 4px;box-shadow:inset 0 0 0 1px #e5edf5}
+.calcpro-dow-form-label{font-size:16px;margin-right:1px}
+.calcpro-dow-month,.calcpro-dow-day,.calcpro-dow-year{border:1px solid #125217;border-bottom:2px solid #125217;border-radius:0;background:#fff;color:#111;height:29px;padding:3px 4px;box-shadow: 1px 1px 2px #666;font-size:16px}
 .calcpro-dow-month{width:91px}
 .calcpro-dow-day{width:55px}
 .calcpro-dow-year{width:83px}
+.calcpro-dow-day-picker{position:relative;display:inline-flex;flex:0 0 55px;width:55px}
+.calcpro-dow-day-native{position:absolute!important;width:1px!important;height:1px!important;min-width:0!important;padding:0!important;border:0!important;opacity:0!important;pointer-events:none!important}
+.calcpro-dow-day-trigger{width:100%;height:29px;border:1px solid #125217;border-bottom:2px solid #125217;border-radius:0;background:#fff;padding:3px 4px;color:#111;box-shadow:1px 1px 2px #666;font-size:16px;display:flex;align-items:center;justify-content:space-between;cursor:pointer}
+.calcpro-dow-day-trigger::after{content:'';width:7px;height:7px;border-right:1.5px solid #334958;border-bottom:1.5px solid #334958;transform:rotate(45deg);margin:0 2px 4px 5px;flex:none}
+.calcpro-dow-day-trigger:hover{background:#f0f6fb}
+.calcpro-dow-day-trigger:focus-visible{outline:2px solid #145d99;outline-offset:2px}
+.calcpro-dow-day-options{position:absolute;top:calc(100% + 5px);left:0;z-index:60;width:224px;padding:8px;background:#fff;border:1px solid #bfc7cd;border-radius:5px;box-shadow:0 8px 20px #0003;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.calcpro-dow-day-options button{height:30px;padding:0;border:1px solid transparent;border-radius:4px;background:#fff;color:#20384e;font-size:14px;cursor:pointer}
+.calcpro-dow-day-options button:hover,.calcpro-dow-day-options button:focus-visible{background:#e8f2f8;border-color:#9bbbd3;outline:none}
+.calcpro-dow-day-options button[aria-pressed=true]{background:#125217;border-color:#125217;color:#fff;font-weight:700}
+.calcpro-dow-day-options button[aria-pressed=true]:focus-visible{outline:2px solid #145d99;outline-offset:1px}
 .calcpro-dow-picker-wrapper{position:relative;display:inline-flex;align-items:center}
-.calcpro-dow-picker-toggle{width:29px;height:29px;display:inline-flex;align-items:center;justify-content:center;background:transparent;border:0;padding:0;vertical-align:middle;color:#376a99}
+.calcpro-dow-picker-toggle{width:29px;height:29px;display:inline-flex;align-items:center;justify-content:center;background:transparent;border:0;padding:0;vertical-align:middle;color:#125217}
 .calcpro-dow-picker-toggle svg{display:block;width:21px;height:23px}
 .calcpro-dow-picker-toggle:hover{background:#e1e9f1}
 .calcpro-dow-actions{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px}
-.calcpro-dow-calculate{min-width:104px;min-height:31px;padding:5px 11px 5px 13px;border:0;background:var(--calcpro-dow-green);color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;gap:10px}
+.calcpro-dow-calculate{min-width:104px;min-height:45px;padding:5px 11px 5px 13px;border:0;background:var(--calcpro-dow-green);color:#fff;font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center;gap:2px}
 .calcpro-dow-calculate:hover{background:#3e701a}
 .calcpro-dow-play{width:17px;height:17px;background:#86b67c;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:13px}
-.calcpro-dow-reset{border:1px solid #aab7bf;background:#fafafa;color:#334958;min-height:31px;padding:5px 10px;font-size:12px}
+.calcpro-dow-reset{border:1px solid #aab7bf;background:#fafafa;color:#334958;min-height:31px;padding:5px 10px;font-size:16px}
 .calcpro-dow-reset:hover{background:#e2eaf1}
 .calcpro-dow-error{font-size:13px;color:#a62020;margin:8px auto 0;text-align:center;max-width:440px}
 .calcpro-dow-picker{position:absolute;top:calc(100% + 8px);right:-4px;width:265px;z-index:50;background:#fff;box-shadow:0 8px 26px #0003;border:1px solid #8fa7b9;padding:11px;border-radius:4px;color:#132d45}
@@ -70,16 +82,18 @@
 .calcpro-dow-picker-blank{height:29px}
 .calcpro-dow-picker-date{width:100%;height:29px;border:0;border-radius:3px;background:#f0f5f9;color:#153d5d;padding:0;font-size:12px}
 .calcpro-dow-picker-date:hover{background:#d0e9fb}
-.calcpro-dow-picker-date.calcpro-dow-picker-current{color:#fff;background:#376a99;font-weight:bold}
+.calcpro-dow-picker-date.calcpro-dow-picker-current{color:#fff;background:#125217;font-weight:bold}
 .calcpro-dow-picker-bottom{margin-top:9px;display:flex;justify-content:space-between;gap:12px}
 .calcpro-dow-picker-bottom button{background:none;border:0;color:#225a8c;text-decoration:underline;padding:3px;font-size:12px}
 .calcpro-dow-picker-bottom button:hover{text-decoration:none}
 .calcpro-dow-footnote{color:#666;font-size:11px;margin:9px 0 0;text-align:center}
-@media(max-width:380px){.calcpro-dow-form-panel{padding:10px 6px}.calcpro-dow-field-row{gap:3px}.calcpro-dow-month{width:79px}.calcpro-dow-day{width:48px}.calcpro-dow-year{width:65px}.calcpro-dow-picker{right:-3px;width:260px}.calcpro-dow-prompt{font-size:12px}}
-@media print{.calcpro-dow-prompt,.calcpro-dow-form-panel,.calcpro-dow-save{display:none!important}.calcpro-dow-result{display:block!important}.calcpro-dow-result-heading{print-color-adjust:exact;-webkit-print-color-adjust:exact}.calcpro-dow-month-table th,.calcpro-dow-month-table button.calcpro-dow-selected{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+@media(max-width:380px){.calcpro-dow-form-panel{padding:10px 6px}.calcpro-dow-field-row{gap:3px}.calcpro-dow-month{width:79px}.calcpro-dow-day{width:48px}.calcpro-dow-day-picker{flex-basis:48px;width:48px}.calcpro-dow-year{width:65px}.calcpro-dow-picker{right:-3px;width:260px}.calcpro-dow-prompt{font-size:12px}}
+@media print{.calcpro-dow-prompt,.calcpro-dow-form-panel,.calcpro-dow-save{display:none!important}.calcpro-dow-result{display:block!important}.calcpro-dow-result-heading{print-color-adjust:exact;-webkit-print-color-adjust:exact}.calcpro-dow-month-table th,.calcpro-dow-month-table button.calcpro-dow-selected{print-color-adjust:exact;-webkit-print-color-adjust:exact}}.info-bar{margin-bottom:5px!important;}
 </style>
-</head><body><div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / Other Calculators / Day of the Week Calculator</nav><h1 class="cp-page-title">Day of the Week Calculator</h1><p class="cp-intro">Find the day of the week for any date, see helpful yearly facts, and view the corresponding monthly calendar.</p><section aria-label="Calculator" class="cp-tool-area"><div class="calcpro-dow" id="calcpro-dow-root">
-  <div class="calcpro-dow-prompt" id="calcpro-dow-prompt"><span class="calcpro-dow-prompt-symbol" aria-hidden="true">▼</span><span>Modify the values and click the Calculate button to use</span></div>
+</head>
+<body>
+<div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / Other Calculators / Day of the Week Calculator</nav><h1 class="cp-page-title">Day of the Week Calculator</h1><p class="cp-intro">Which day of the week did a date fall on or will it fall on? A day of the week calculator matches a calendar date to Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, or Sunday. It is useful for checking birthdays, anniversaries, historical events, and future plans.</p><section aria-label="Calculator" class="cp-tool-area"><div class="calcpro-dow" id="calcpro-dow-root">
+  <div id="calcpro-dow-prompt"></div>
   <section class="calcpro-dow-result" id="calcpro-dow-result" aria-label="Calculated day of the week" aria-live="polite" hidden>
     <div class="calcpro-dow-result-heading"><span>Result</span><button class="calcpro-dow-save" id="calcpro-dow-save" type="button" title="Save a text report" aria-label="Save the result as a text file"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2h13l5 5v15H2V4a2 2 0 0 1 2-2zm2 2v7h11V4h-2v5H8V4H6zm6 10a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><span>SAVE</span></button></div>
     <div class="calcpro-dow-summary" id="calcpro-dow-summary"></div>
@@ -94,7 +108,7 @@
         <select class="calcpro-dow-month" id="calcpro-dow-month" aria-label="Month"></select>
         <select class="calcpro-dow-day" id="calcpro-dow-day" aria-label="Day"></select>
         <input class="calcpro-dow-year" id="calcpro-dow-year" aria-label="Year, between 1 and 9999" inputmode="numeric" type="text" autocomplete="off" maxlength="6" spellcheck="false" />
-        <div class="calcpro-dow-picker-wrapper"><button class="calcpro-dow-picker-toggle" type="button" id="calcpro-dow-picker-toggle" aria-expanded="false" aria-label="Choose date from calendar" title="Choose date from calendar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="19" rx="1" fill="#fff" stroke="#336699" stroke-width="1.6"/><path d="M2 8h20" stroke="#336699" stroke-width="2"/><path d="M7 1v5M17 1v5" stroke="#336699" stroke-width="2"/><rect x="5" y="11" width="4" height="4" fill="#ffb654"/><rect x="11" y="11" width="4" height="4" fill="#86b4d1"/><rect x="17" y="11" width="3" height="4" fill="#86b4d1"/><rect x="5" y="17" width="4" height="3" fill="#86b4d1"/><rect x="11" y="17" width="4" height="3" fill="#86b4d1"/></svg></button>
+        <div class="calcpro-dow-picker-wrapper"><button class="calcpro-dow-picker-toggle" type="button" id="calcpro-dow-picker-toggle" aria-expanded="false" aria-label="Choose date from calendar" title="Choose date from calendar"><img src="/assets/images/calendar.svg" alt="calendar"></button>
           <div class="calcpro-dow-picker" id="calcpro-dow-picker" hidden role="dialog" aria-label="Select a date">
             <div class="calcpro-dow-picker-toolbar"><button class="calcpro-dow-picker-nav" id="calcpro-dow-picker-prev" type="button" aria-label="Previous month">‹</button><strong id="calcpro-dow-picker-heading"></strong><button class="calcpro-dow-picker-nav" id="calcpro-dow-picker-next" type="button" aria-label="Next month">›</button></div>
             <div class="calcpro-dow-picker-grid" id="calcpro-dow-picker-grid"></div>
@@ -105,29 +119,7 @@
       <p class="calcpro-dow-error" id="calcpro-dow-error" role="alert" hidden></p>
     </form>
   </div>
-</div></section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article"><h2>How to Use the Day of the Week Calculator</h2>
-<p>Select a month and day, enter a year from 1 through 9999, and click <strong>Calculate</strong>. You can also use the calendar icon to choose a date visually. The result appears <strong>above the date form</strong> without navigating to another page. Click a date in the displayed month calendar to recalculate for that day, use <strong>Save</strong> to download a text report, or choose <strong>Reset</strong> to return to today's date.</p>
-<h2>What Does the Calculator Show?</h2>
-<p>For the selected date, the calculator reports its weekday (Monday through Sunday), its ordinal position within the year, the number of days remaining in the year, and the selected weekday's occurrence number and total count during that calendar year. A Sunday-first calendar of the selected month highlights the chosen date.</p>
-<h2>How the Weekday Is Calculated</h2>
-<p>The calculator uses the <strong>Gregorian calendar</strong> and exact integer day counts rather than milliseconds. A year is a leap year when it is divisible by 4, except for years divisible by 100 unless they are also divisible by 400. Thus 2000 and 2024 are leap years, while 1900 and 2100 are not.</p>
-<p>Let <em>Y</em> be the selected year, and let <em>N</em> be the day number within that year. First count the days before January 1 of year <em>Y</em>:</p>
-<div class="cp-note"><strong>Days before year Y</strong> = 365 × (Y − 1) + ⌊(Y − 1) / 4⌋ − ⌊(Y − 1) / 100⌋ + ⌊(Y − 1) / 400⌋.<br><strong>Weekday index</strong> = (days before year Y + N) mod 7, where 0 = Sunday, 1 = Monday, …, 6 = Saturday.</div>
-<p>For a particular weekday, locate its first occurrence in January, then count forward in seven-day increments. This yields the weekday's occurrence number and the total number of times that weekday appears in the year.</p>
-<h2>Worked Example: November 4, 2026</h2>
-<p>November 4, 2026 falls on a <strong>Wednesday</strong>. It is day <strong>308</strong> of a 365-day year, leaving <strong>57</strong> days after that date. It is the <strong>44th Wednesday</strong> of the year; 2026 contains 52 Wednesdays, so <strong>8 Wednesdays</strong> remain afterward.</p>
-<h2>Frequently Asked Questions</h2>
-<h3>Can I find the weekday for a historical or future date?</h3>
-<p>Yes. Enter any year from 1 through 9999. For historical dates, the calculator applies the <em>proleptic Gregorian calendar</em> (extending today's Gregorian rules backward). Historical countries adopted the Gregorian calendar at different times, so results may differ from dates recorded under older calendar systems.</p>
-<h3>Are leap years handled automatically?</h3>
-<p>Yes. February has 29 days in a Gregorian leap year and 28 otherwise. The day dropdown adjusts when you change the month or year, and invalid years are rejected.</p>
-<h3>Does the calendar start on Sunday or Monday?</h3>
-<p>The visual calendar starts on <strong>Sunday</strong> to match the reference layout. ISO 8601 uses Monday as the first weekday, but that does not change the weekday of any particular date.</p>
-<h3>Does the calculation depend on my time zone?</h3>
-<p>No. Once you choose a date, the result is based only on its calendar year, month, and day. Your device's local date is used solely to prefill the form and for the Reset and Today controls.</p>
-<h2>References</h2>
-<p>Gregorian leap-year rules: <a href="https://aa.usno.navy.mil/faq/leap_years" target="_blank" rel="noopener noreferrer">U.S. Naval Observatory</a>. Weekday numbering and calendar conventions: <a href="https://www.iso.org/iso-8601-date-and-time-format.html" target="_blank" rel="noopener noreferrer">ISO 8601</a>.</p>
-<p class="cp-page-footer">CalcPro — results use Gregorian calendar arithmetic and are provided for informational purposes.</p></article></main></div><script>
+</div></section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article"><h2><strong>How to Use the Day of the Week Calculator</strong></h2><ol><li>Enter the date you want to check in the Date field, then calculate. Read the weekday shown for that date. If the result includes a calendar for the selected month, look for your date under its weekday column; any additional date facts should be read as supplemental information, not as a different weekday result.</li><li><strong>💡 Tip: </strong>Use an unambiguous date, such as October 31, 2026 or 2026-10-31. A date like 04/05/2026 is ambiguous across countries: it can mean April 5 or May 4. Make sure the month, day, and year are correct, especially for dates near the beginning or end of a month.</li></ol><h2><strong>What the Weekday Result Tells You</strong></h2><p>The answer is the weekday associated with the selected civil-calendar date. For example, October 31, 2026 is a Saturday. The seven-day cycle repeats without a break: seven days before or after a Saturday is another Saturday. A month-view calendar helps locate the date visually, but a displayed weekday name is the direct answer.</p><h2><strong>Weekday Numbers and English Names</strong></h2><p>ISO 8601 uses Monday as day 1 and Sunday as day 7 for its week-date convention. Some familiar wall calendars begin on Sunday instead, so a leftmost column labeled Sunday is not evidence that ISO numbers have changed. ISO 8601 standardizes date and time representations; it does not require a particular weekday-calculation algorithm.</p><p>The table pairs ISO weekday numbers with the everyday English names and their historical name origins.</p><div aria-label="APR comparison table 1" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>ISO day</strong></p></th><th scope="col"><p><strong>Weekday</strong></p></th><th scope="col"><p><strong>English name origin</strong></p></th></tr><tr><td><p>1</p></td><td><p>Monday</p></td><td><p>Moon</p></td></tr><tr><td><p>2</p></td><td><p>Tuesday</p></td><td><p>Tiw / Týr</p></td></tr><tr><td><p>3</p></td><td><p>Wednesday</p></td><td><p>Woden / Odin</p></td></tr><tr><td><p>4</p></td><td><p>Thursday</p></td><td><p>Thor</p></td></tr><tr><td><p>5</p></td><td><p>Friday</p></td><td><p>Frigg / Frige</p></td></tr><tr><td><p>6</p></td><td><p>Saturday</p></td><td><p>Saturn (Roman)</p></td></tr><tr><td><p>7</p></td><td><p>Sunday</p></td><td><p>Sun</p></td></tr></tbody></table></div><p>English weekday names reflect both Roman and Germanic traditions. Sunday and Monday refer to the Sun and Moon. Tuesday through Friday mostly preserve the names of Germanic deities associated with corresponding Roman deities; Saturday retains Saturn's Roman name. Those name histories do not determine the weekday of a modern calendar date.</p><h2><strong>How the Day of the Week Is Calculated</strong></h2><p>Weekdays form a cycle of seven, so the central operation is a remainder after division by 7, also called modulo 7. A known reference date can be moved forward or backward by counting days. More direct algorithms calculate the same result from the year, month, and day, including Zeller's congruence.</p><h3><strong>Zeller's Congruence for Gregorian Dates</strong></h3><p>For a Gregorian date, one common form is h = (q + ⌊13(m + 1)/5⌋ + K + ⌊K/4⌋ + ⌊J/4⌋ + 5J) mod 7. Here q is the day of the month, m is the adjusted month number, K is the adjusted year's last two digits, and J is the adjusted year's century number. The floor brackets ⌊ ⌋ mean round down to an integer. The result h uses 0 = Saturday, 1 = Sunday, 2 = Monday, 3 = Tuesday, 4 = Wednesday, 5 = Thursday, and 6 = Friday.</p><p>For this calculation, March is month 3 through December month 12. January and February are treated as months 13 and 14 of the preceding year. This places leap day at the end of the adjusted year and makes the arithmetic consistent.</p><h3><strong>Worked Example: October 31, 2026</strong></h3><p>For October 31, 2026, q = 31, m = 10, K = 26, and J = 20. Substitute: h = (31 + ⌊13 × 11 / 5⌋ + 26 + ⌊26/4⌋ + ⌊20/4⌋ + 5 × 20) mod 7. The terms become 31 + 28 + 26 + 6 + 5 + 100 = 196. Because 196 is divisible by 7, h = 0, which means Saturday. In ISO weekday numbering, Saturday is day 6; the two numbering systems should not be confused.</p><h2><strong>Why Leap Years Shift the Weekday</strong></h2><p>A common year has 365 days, or 52 complete weeks plus one day, so the same calendar date typically advances by one weekday in the following year. A leap year has 366 days, or 52 weeks plus two days. When the interval includes February 29, the same calendar date shifts by two weekdays. For example, January 1 was Sunday in 2023, Monday in 2024, and Wednesday in 2025 because 2024 contained an extra day.</p><figure class="cp-doc-figure"><img alt="Why Leap Years Shift the Weekday" class="cp-doc-image" decoding="async" loading="lazy" src="/assets/images/why-leap-years-shift-the-weekday.png" /><figcaption><em>Figure 1. The weekday shift from one January 1 to the next: one day after a common year and two after a leap year. Dates and shifts independently checked.</em></figcaption></figure><p>This rule explains why a birthday may fall on different weekdays in consecutive years. The two-day effect depends on whether February 29 lies within the interval being compared, not merely whether one of the years is labeled a leap year.</p><h3><strong>Which Years Have February 29?</strong></h3><p>Under the Gregorian calendar, a year is a leap year if it is divisible by 4, except a year divisible by 100 is not a leap year unless it is also divisible by 400. Thus, 2024 and 2000 are leap years, while 1900 and 2100 are not. Entering February 29 for a non-leap year is an invalid date, not a request for an alternative weekday.</p><h2><strong>Gregorian Dates and Historical Calendar Records</strong></h2><p>The Gregorian calendar is a solar civil calendar designed to track the seasonal year, not a calendar based on one lunar revolution per month. It was introduced in 1582 and gradually adopted by different countries. The Julian calendar has a different leap-year rule, so an old written date can point to a different weekday depending on which calendar the historical source used.</p><p>During the original 1582 reform, October 4 in the Julian calendar was followed by October 15 in the Gregorian calendar in adopting regions. Britain and its colonies changed in 1752, when September 2 was followed by September 14. Historical records may also use different conventions for the beginning of a new year. Do not assume that every date written before a country's adoption date was Gregorian.</p><p>Many modern date algorithms can extend Gregorian rules backward in time (the proleptic Gregorian calendar). This is mathematically consistent but may not match the calendar used in the place and year of a historical event. If a calculator does not expressly offer a Julian/Gregorian choice, verify its historical-calendar assumptions before treating a pre-adoption result as definitive.</p><h2><strong>Practical Cases That Need Extra Care</strong></h2><p><strong>Birthdays and anniversaries:</strong> enter the original local calendar date, not a date converted to a different time zone without a reason. A birth recorded just after midnight in one location may have a different local date from its UTC timestamp.</p><p><strong>Future appointments:</strong> the weekday belongs to the date you actually plan to use. Daylight saving time changes a clock offset; by itself, it does not reorder Monday through Sunday. For international events, confirm the local date at the event location.</p><p><strong>Special date patterns:</strong> if the first day of a month is Sunday, its 13th day is Friday, because those dates are 12 days apart. A Friday the 13th is a calendar pattern, not evidence for predictions about luck or behavior.</p><p><strong>Invalid and ambiguous inputs:</strong> dates such as April 31 or February 29, 2025 do not exist in the Gregorian calendar. Confirm the year and month rather than interpreting an unexpected weekday as a calendar anomaly.</p><section class="cp-accordion-section cp-accordion-sources" aria-label="Sources and methodology"><div class="cp-accordion-list"><div class="cp-accordion-item" data-open="false"><h2 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-sources-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-sources-panel"><h2 class="cp-accordion-question-text">Sources and Further Reading</h2><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h2><div class="cp-accordion-panel" id="cp-apr-sources-panel" role="region" aria-labelledby="cp-apr-sources-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-source"><a href="https://www.iso.org/iso-8601-date-and-time-format.html">ISO: ISO 8601 date and time format</a></p><p class="cp-doc-source"><a href="https://aa.usno.navy.mil/faq/leap_years">U.S. Naval Observatory: Leap years and the Gregorian rule</a></p><p class="cp-doc-source"><a href="https://aa.usno.navy.mil/faq/JulianDate">U.S. Naval Observatory: Gregorian and Julian calendar dates</a></p><p class="cp-doc-source"><a href="https://xlinux.nist.gov/dads/HTML/zellersCongruence.html">NIST Dictionary of Algorithms and Data Structures: Zeller's congruence</a></p><p class="cp-doc-source"><a href="https://www.vikingeskibsmuseet.dk/en/professions/education/viking-age-people/the-names-of-the-weekdays">Viking Ship Museum: Origins of weekday names</a></p><p class="cp-doc-source"><a href="https://bl.iro.bl.uk/entities/publication/25914733-26b2-45cc-b4f0-bdb0c1e47b76">British Library: The 1752 calendar change in Britain</a></p></div></div></div></div></div></section></article></main></div><script>
 (function () {
   'use strict';
   const root = document.getElementById('calcpro-dow-root');
@@ -175,6 +167,106 @@
   };
   const displayError = (message) => { error.textContent=message; error.hidden=!message; };
   const clearError = () => displayError('');
+  function closeDayDropdown(returnFocus){
+    const wrapper=daySelect.parentElement;
+    const options=wrapper.querySelector('.calcpro-dow-day-options');
+    const trigger=wrapper.querySelector('.calcpro-dow-day-trigger');
+    options.hidden=true;
+    trigger.setAttribute('aria-expanded','false');
+    if(returnFocus)trigger.focus();
+  }
+  function renderDayDropdown(){
+    const wrapper=daySelect.parentElement;
+    if(!wrapper.classList.contains('calcpro-dow-day-picker'))return;
+    const trigger=wrapper.querySelector('.calcpro-dow-day-trigger');
+    const options=wrapper.querySelector('.calcpro-dow-day-options');
+    trigger.querySelector('.calcpro-dow-day-value').textContent=daySelect.value;
+    trigger.setAttribute('aria-label',`Choose day, ${daySelect.value}`);
+    options.replaceChildren();
+    for(const option of daySelect.options){
+      const button=document.createElement('button');
+      button.type='button';
+      button.textContent=option.value;
+      button.setAttribute('aria-label',`Day ${option.value}`);
+      button.setAttribute('aria-pressed',String(option.value===daySelect.value));
+      button.tabIndex=option.value===daySelect.value?0:-1;
+      button.addEventListener('click',()=>{
+        daySelect.value=option.value;
+        daySelect.dispatchEvent(new Event('change',{bubbles:true}));
+        closeDayDropdown(true);
+      });
+      options.appendChild(button);
+    }
+  }
+  function openDayDropdown(){
+    const wrapper=daySelect.parentElement;
+    closePicker();
+    renderDayDropdown();
+    const options=wrapper.querySelector('.calcpro-dow-day-options');
+    options.hidden=false;
+    wrapper.querySelector('.calcpro-dow-day-trigger').setAttribute('aria-expanded','true');
+    const selectedDay=options.querySelector('[aria-pressed="true"]');
+    if(selectedDay)selectedDay.focus();
+  }
+  function initDayDropdown(){
+    const wrapper=document.createElement('span');
+    wrapper.className='calcpro-dow-day-picker';
+    const trigger=document.createElement('button');
+    trigger.type='button';
+    trigger.className='calcpro-dow-day-trigger';
+    trigger.setAttribute('aria-label','Choose day');
+    trigger.setAttribute('aria-haspopup','dialog');
+    trigger.setAttribute('aria-expanded','false');
+    const value=document.createElement('span');
+    value.className='calcpro-dow-day-value';
+    trigger.appendChild(value);
+    const options=document.createElement('div');
+    options.className='calcpro-dow-day-options';
+    options.id='calcpro-dow-day-options';
+    options.setAttribute('role','dialog');
+    options.setAttribute('aria-label','Choose a day');
+    options.hidden=true;
+    trigger.setAttribute('aria-controls',options.id);
+    daySelect.classList.add('calcpro-dow-day-native');
+    daySelect.tabIndex=-1;
+    daySelect.setAttribute('aria-hidden','true');
+    daySelect.parentNode.insertBefore(wrapper,daySelect);
+    wrapper.append(trigger,options,daySelect);
+    trigger.addEventListener('click',()=>{
+      if(options.hidden)openDayDropdown();
+      else closeDayDropdown(false);
+    });
+    trigger.addEventListener('keydown',event=>{
+      if((event.key==='ArrowDown'||event.key==='ArrowUp')&&options.hidden){
+        event.preventDefault();
+        openDayDropdown();
+      }else if(event.key==='Escape'&&!options.hidden){
+        event.preventDefault();
+        closeDayDropdown(true);
+      }
+    });
+    options.addEventListener('keydown',event=>{
+      const buttons=Array.from(options.querySelectorAll('button'));
+      const current=buttons.indexOf(document.activeElement);
+      let next=current;
+      if(event.key==='ArrowRight')next=current+1;
+      else if(event.key==='ArrowLeft')next=current-1;
+      else if(event.key==='ArrowDown')next=current+7;
+      else if(event.key==='ArrowUp')next=current-7;
+      else if(event.key==='Home')next=0;
+      else if(event.key==='End')next=buttons.length-1;
+      else if(event.key==='Escape'){
+        event.preventDefault();
+        closeDayDropdown(true);
+        return;
+      }else return;
+      event.preventDefault();
+      buttons[Math.max(0,Math.min(buttons.length-1,next))].focus();
+    });
+    wrapper.addEventListener('focusout',event=>{
+      if(!wrapper.contains(event.relatedTarget))closeDayDropdown(false);
+    });
+  }
   function setDayOptions(y,m,desired) {
     // Keep a complete 1–31 day list until the year becomes valid.
     const cap=validYear(y)?daysInMonth(y,m):31;
@@ -184,6 +276,7 @@
       daySelect.appendChild(option);
     }
     daySelect.value=String(Math.max(1,Math.min(cap,desired)));
+    renderDayDropdown();
   }
   function readYear() {
     const val=yearInput.value.trim();
@@ -291,17 +384,19 @@
   for(let m=1;m<=12;m++){
     const option=document.createElement('option');option.value=m;option.textContent=shortMonths[m-1];monthSelect.appendChild(option);
   }
+  initDayDropdown();
   monthSelect.addEventListener('change',()=>{setDayOptions(readYear(),Number(monthSelect.value),Number(daySelect.value));clearError();closePicker();});
   yearInput.addEventListener('change',()=>{setDayOptions(readYear(),Number(monthSelect.value),Number(daySelect.value));clearError();closePicker();});
-  daySelect.addEventListener('change',()=>{clearError();closePicker();});
-  form.addEventListener('submit',(event)=>{event.preventDefault();closePicker();calculate();});
-  $('calcpro-dow-reset').addEventListener('click',()=>{setDate(nowLocal());closePicker();result.hidden=true;prompt.hidden=false;selected=null;report='';});
+  daySelect.addEventListener('change',()=>{renderDayDropdown();clearError();closePicker();});
+  form.addEventListener('submit',(event)=>{event.preventDefault();closePicker();closeDayDropdown(false);calculate();});
+  $('calcpro-dow-reset').addEventListener('click',()=>{setDate(nowLocal());closePicker();closeDayDropdown(false);result.hidden=true;prompt.hidden=false;selected=null;report='';});
   pickerToggle.addEventListener('click',()=>{if(picker.hidden)openPicker();else closePicker();});
   $('calcpro-dow-picker-prev').addEventListener('click',()=>moveMonth(-1));
   $('calcpro-dow-picker-next').addEventListener('click',()=>moveMonth(1));
   $('calcpro-dow-picker-close').addEventListener('click',()=>{closePicker();pickerToggle.focus();});
   $('calcpro-dow-picker-today').addEventListener('click',()=>{setDate(nowLocal());closePicker();});
   document.addEventListener('pointerdown',(event)=>{if(!picker.hidden&&!event.target.closest('.calcpro-dow-picker-wrapper'))closePicker();});
+  document.addEventListener('pointerdown',(event)=>{if(!event.target.closest('.calcpro-dow-day-picker'))closeDayDropdown(false);});
   root.addEventListener('keydown',(event)=>{if(event.key==='Escape'&&!picker.hidden){closePicker();pickerToggle.focus();}});
   $('calcpro-dow-save').addEventListener('click',()=>{
     if(!selected||!report)return;

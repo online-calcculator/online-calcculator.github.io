@@ -14,25 +14,26 @@
   <link rel="stylesheet" href="/assets/css/style.css?v=20261117-2" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css" crossorigin="anonymous" data-n-g=""> 
-  <!--ogtags-->
-  <!--schema--><style>
-/* All tool styles are isolated from the CalcPro site classes. */
+  <title>Bond Calculator: Price, Yield to Maturity, Clean &amp; Dirty Price</title><meta name="title" content="Bond Calculator: Price, Yield to Maturity, Clean &amp; Dirty Price"><meta name="description" content="Calculate bond price or yield, learn fixed-coupon bond valuation, and understand clean price, dirty price, accrued interest, and day-count methods."><link rel="canonical" href="https://calpro.com/bond-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://calpro.com/bond-calculator/"><meta property="og:title" content="Bond Calculator: Price, Yield to Maturity, Clean &amp; Dirty Price"><meta property="og:description" content="Calculate bond price or yield, learn fixed-coupon bond valuation, and understand clean price, dirty price, accrued interest, and day-count methods."><meta property="og:site_name" content="Bond Calculator: Price, Yield to Maturity, Clean &amp; Dirty Price"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://calpro.com/bond-calculator/"><meta name="twitter:title" content="Bond Calculator: Price, Yield to Maturity, Clean &amp; Dirty Price"><meta name="twitter:description" content="Calculate bond price or yield, learn fixed-coupon bond valuation, and understand clean price, dirty price, accrued interest, and day-count methods.">
+
+  <!--schema-->
+<style>
 .calcpro-bond-tool {color:#182638;font:14px/1.45 Arial,Helvetica,sans-serif;max-width:100%;}
 .calcpro-bond-tool *, .calcpro-bond-tool *::before,.calcpro-bond-tool *::after {box-sizing:border-box;}
 .calcpro-bond-tool .calcpro-bond-section {margin:0 0 26px;}
 .calcpro-bond-tool .calcpro-bond-section-title {margin:0 0 4px;font-size:19px;line-height:1.3;color:#125217;font-weight:700;}
-.calcpro-bond-tool .calcpro-bond-section-intro {margin:0 0 12px;font-size:13px;line-height:1.45;}
+.calcpro-bond-tool .calcpro-bond-section-intro {margin:0 0 12px;font-size:15px;line-height:1.45;}
 .calcpro-bond-tool .calcpro-bond-two-col {display:grid;grid-template-columns:minmax(285px, 330px) minmax(0, 1fr);gap:20px;align-items:start;}
 .calcpro-bond-tool .calcpro-bond-panel {background:#eeeeee;border:1px solid #d2d2d2;padding:11px 11px 10px;min-width:0;}
 .calcpro-bond-tool .calcpro-bond-field {display:grid;grid-template-columns:minmax(115px, 43%) minmax(0, 1fr);align-items:center;gap:7px;margin:0 0 8px;min-width:0;}
-.calcpro-bond-tool .calcpro-bond-field>label {font-size:12px;line-height:1.25;}
+.calcpro-bond-tool .calcpro-bond-field>label {font-size:16px;line-height:1.25;}
 .calcpro-bond-tool .calcpro-bond-control {display:flex;min-width:0;align-items:stretch;}
-.calcpro-bond-tool input[type=text],.calcpro-bond-tool input[type=date],.calcpro-bond-tool select {font:14px Arial,Helvetica,sans-serif;border:1px solid #7b9cbf;box-shadow:0 0 0 1px rgba(255,255,255,.2) inset;border-radius:2px;background:#fff;color:#182638;height:29px;min-width:0;max-width:100%;}
+.calcpro-bond-tool input[type=text],.calcpro-bond-tool input[type=date],.calcpro-bond-tool select {font:16px Arial,Helvetica,sans-serif;border:1px solid #7b9cbf;box-shadow:1px 1px 2px #666;border-radius:2px;background:#fff;color:#182638;height:29px;min-width:0;max-width:100%;}
 .calcpro-bond-tool input[type=text],.calcpro-bond-tool input[type=date] {width:100%;padding:4px 7px;}
 .calcpro-bond-tool select {padding:3px 4px;cursor:pointer;}
 .calcpro-bond-tool .calcpro-bond-control>select {width:100%;}
 .calcpro-bond-tool .calcpro-bond-with-unit {position:relative;}
-.calcpro-bond-tool .calcpro-bond-with-unit>span {position:absolute;left:9px;top:50%;transform:translateY(-50%);font-size:13px;pointer-events:none;color:#5e6670;}
+.calcpro-bond-tool .calcpro-bond-with-unit>span {position:absolute;left:9px;top:50%;transform:translateY(-50%);font-size:16px;pointer-events:none;color:#5e6670;}
 .calcpro-bond-tool .calcpro-bond-with-unit input {padding-left:22px;}
 .calcpro-bond-tool .calcpro-bond-trailing input {padding-left:7px;padding-right:42px;}
 .calcpro-bond-tool .calcpro-bond-trailing>span {left:auto;right:10px;}
@@ -41,19 +42,19 @@
 .calcpro-bond-tool .calcpro-bond-paired select {flex:0 0 52px;width:52px;}
 .calcpro-bond-tool .calcpro-bond-helper {margin:5px 0 9px;font-size:11px;line-height:1.4;color:#60666d;}
 .calcpro-bond-tool .calcpro-bond-radio-field {border:0;padding:6px 0 0;margin:7px 0 11px;min-width:0;}
-.calcpro-bond-tool .calcpro-bond-radio-field legend {font-size:12px;font-weight:700;padding:0;}
+.calcpro-bond-tool .calcpro-bond-radio-field legend {font-size:15px;font-weight:700;padding:0;}
 .calcpro-bond-tool .calcpro-bond-radio-field legend span {color:#567b9c;cursor:help;}
-.calcpro-bond-tool .calcpro-bond-radio-field label {display:block;padding:2px 0 2px 14px;font-size:12px;cursor:pointer;}
+.calcpro-bond-tool .calcpro-bond-radio-field label {display:block;padding:2px 0 2px 14px;font-size:15px;cursor:pointer;}
 .calcpro-bond-tool input[type=radio] {accent-color:#336699;vertical-align:middle;margin:0 4px 0 0;}
 .calcpro-bond-tool .calcpro-bond-buttons {display:flex;justify-content:center;gap:7px;margin-top:8px;}
-.calcpro-bond-tool .calcpro-bond-btn {border:0;border-radius:2px;min-height:29px;padding:5px 11px;font:bold 12px Arial,Helvetica,sans-serif;cursor:pointer;}
+.calcpro-bond-tool .calcpro-bond-btn {border:0;border-radius:2px;min-height:50px;padding:5px 11px;font:bold 17px Arial,Helvetica,sans-serif;cursor:pointer;}
 .calcpro-bond-tool .calcpro-bond-btn-primary {background:#4c8e31;color:#fff;}
 .calcpro-bond-tool .calcpro-bond-btn-primary:hover {background:#3c7526;}
 .calcpro-bond-tool .calcpro-bond-btn-primary span {padding-left:4px;color:#f2fcf2;}
 .calcpro-bond-tool .calcpro-bond-btn-muted {background:#a1a5a9;color:#fff;}
 .calcpro-bond-tool .calcpro-bond-btn-muted:hover {background:#777f86;}
 .calcpro-bond-tool button:focus-visible,.calcpro-bond-tool input:focus-visible,.calcpro-bond-tool select:focus-visible,.calcpro-bond-tool summary:focus-visible {outline:2px solid #0069a0;outline-offset:2px;}
-.calcpro-bond-tool .calcpro-bond-field-message {color:#842d18;border-left:3px solid #b8452e;background:#fff7f3;font-size:12px;margin:9px 0;padding:7px;line-height:1.45;}
+.calcpro-bond-tool .calcpro-bond-field-message {color:#842d18;border-left:3px solid #b8452e;background:#fff7f3;font-size:15px;margin:9px 0;padding:7px;line-height:1.45;}
 .calcpro-bond-tool [hidden] {display:none!important;}
 .calcpro-bond-tool .calcpro-bond-result {min-width:0;}
 .calcpro-bond-tool .calcpro-bond-result-header {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 9px;background:#448e2d;color:#fff;min-height:28px;}
@@ -62,20 +63,20 @@
 .calcpro-bond-tool .calcpro-bond-save:hover:not(:disabled) {background:rgba(255,255,255,.18);}
 .calcpro-bond-tool .calcpro-bond-save:disabled {opacity:.45;cursor:not-allowed;}
 .calcpro-bond-tool .calcpro-bond-result-body {padding:12px 2px 7px;font-size:13px;}
-.calcpro-bond-tool .calcpro-bond-result-body p {font-size:13px;line-height:1.48;margin:0 0 6px;}
+.calcpro-bond-tool .calcpro-bond-result-body p {font-size:15px;line-height:1.48;margin:0 0 6px;}
 .calcpro-bond-tool .calcpro-bond-result-body strong {color:#182638;}
-.calcpro-bond-tool .calcpro-bond-output-table {border-collapse:collapse;width:auto;max-width:100%;font-size:13px;}
+.calcpro-bond-tool .calcpro-bond-output-table {border-collapse:collapse;width:auto;max-width:100%;font-size:15px;}
 .calcpro-bond-tool .calcpro-bond-output-table td {border:1px solid #c8d1d8;padding:6px 8px;line-height:1.2;vertical-align:top;}
 .calcpro-bond-tool .calcpro-bond-output-table td:first-child {background:#f2f3f3;}
 .calcpro-bond-tool .calcpro-bond-output-table td:last-child {text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap;}
 .calcpro-bond-tool .calcpro-bond-more {border-top:1px solid #e2e9e4;margin-top:7px;padding:8px 2px 0;}
-.calcpro-bond-tool .calcpro-bond-more summary {color:#176488;font-size:12px;cursor:pointer;}
+.calcpro-bond-tool .calcpro-bond-more summary {color:#125217;font-size:15px;cursor:pointer;}
 .calcpro-bond-tool .calcpro-bond-more[open] summary {margin-bottom:12px;}
-.calcpro-bond-tool .calcpro-bond-breakdown {font-size:12px;}
+.calcpro-bond-tool .calcpro-bond-breakdown {font-size:15px;}
 .calcpro-bond-tool .calcpro-bond-breakdown p {margin:4px 0 6px;}
 .calcpro-bond-tool .calcpro-bond-bar {width:100%;height:17px;display:flex;background:#eff3f6;border:1px solid #cad7e0;overflow:hidden;border-radius:2px;}
 .calcpro-bond-tool .calcpro-bond-bar span {display:block;height:100%;}
-.calcpro-bond-tool .calcpro-bond-bar-coupon {background:#468f31;}
+.calcpro-bond-tool .calcpro-bond-bar-coupon {background:#125217;}
 .calcpro-bond-tool .calcpro-bond-bar-principal {background:#397db5;}
 .calcpro-bond-tool .calcpro-bond-legend {display:flex;gap:9px;flex-wrap:wrap;margin-top:7px;}
 .calcpro-bond-tool .calcpro-bond-legend span {font-size:11px;}
@@ -88,10 +89,10 @@
 .calcpro-bond-tool .calcpro-bond-small {color:#697783;font-size:11px;margin:7px 0;line-height:1.45;}
 .calcpro-bond-tool .calcpro-bond-fineprint {color:#6c7379;font-size:11px;margin:3px 0 0;}
 @media(max-width:690px) {.calcpro-bond-tool .calcpro-bond-two-col {grid-template-columns:minmax(0,1fr);gap:12px;}.calcpro-bond-tool .calcpro-bond-section{margin-bottom:27px;}.calcpro-bond-tool .calcpro-bond-field{grid-template-columns:minmax(100px,43%) minmax(0,1fr)}.calcpro-bond-tool .calcpro-bond-result {width:100%;}.calcpro-bond-tool .calcpro-bond-panel{padding:12px;}}
-@media(max-width:355px) {.calcpro-bond-tool .calcpro-bond-field {grid-template-columns:minmax(89px,42%) minmax(0,1fr);gap:6px;}.calcpro-bond-tool input[type=text],.calcpro-bond-tool input[type=date],.calcpro-bond-tool select{font-size:12px;}.calcpro-bond-tool .calcpro-bond-field>label{font-size:11px;}}
+@media(max-width:355px) {.calcpro-bond-tool .calcpro-bond-field {grid-template-columns:minmax(89px,42%) minmax(0,1fr);gap:6px;}.calcpro-bond-tool input[type=text],.calcpro-bond-tool input[type=date],.calcpro-bond-tool select{font-size:15px;}.calcpro-bond-tool .calcpro-bond-field>label{font-size:11px;}}
 @media print {.calcpro-bond-tool .calcpro-bond-form .calcpro-bond-btn,.calcpro-bond-tool .calcpro-bond-save{display:none}.calcpro-bond-tool .calcpro-bond-more:not([open]){display:none}.calcpro-bond-tool .calcpro-bond-two-col{break-inside:avoid}.calcpro-bond-tool .calcpro-bond-panel{border:1px solid #bbb;}}
 </style>
-</head><body><div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / <a href="https://calpro.com/financial-calculator/">Financial</a> / Bond Calculator</nav><h1 class="cp-page-title">Bond Calculator</h1><p class="cp-intro">Calculate a bond’s price, yield, face value, maturity, or coupon — plus clean and dirty prices for bonds traded between coupon dates.</p><section aria-label="Calculator" class="cp-tool-area">
+</head><body><div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / <a href="https://calpro.com/financial-calculator/">Financial</a> / Bond Calculator</nav><h1 class="cp-page-title">Bond Calculator</h1><p class="cp-intro">A bond calculator estimates the value of a fixed-rate coupon bond from the payments it promises and the yield investors require. You can find a bond’s price, explore how yield changes that price, or account for the interest that has accrued between coupon dates. The bond’s quoted price and the amount due at settlement may be different.</p><section aria-label="Calculator" class="cp-tool-area">
 <div class="calcpro-bond-tool" id="calcpro-bond-tool">
   <section class="calcpro-bond-section" aria-label="Bond value solver">
     <p class="calcpro-bond-section-intro">Leave exactly one of the five values blank to solve for it. This calculation assumes the bond is traded on a coupon payment date.</p>
@@ -144,48 +145,7 @@
   </section>
   <p class="calcpro-bond-fineprint">Estimates assume a fixed-rate, noncallable bond with payments made on schedule. Values exclude fees, taxes, and credit risk.</p>
 </div>
-</section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article">
-<h2>How to Use the Bond Calculator</h2>
-<p>Choose the first calculator when a fixed-coupon bond is priced exactly on a coupon payment date. Enter any four of <strong>price, face value, yield to maturity, years remaining, and annual coupon</strong>, leaving the value you want to find blank. Select the payment frequency, then press <strong>Calculate</strong>. You can enter the annual coupon as a percentage of face value or an annual dollar amount.</p>
-<p>Choose the bond pricing calculator when the transaction settles between coupon dates. Supply the face value, annual yield, annual coupon, payment frequency, maturity date, settlement date, and day-count convention. The calculator returns the full invoice (dirty) price, quoted (clean) price, accrued interest, and interest-accrual days. Each calculator also has an optional present-value breakdown and future cash-flow schedule.</p>
-<h2>Bond Price Formula</h2>
-<p>The price of a fixed-rate bond equals the present value of its remaining coupon payments plus the present value of the principal due at maturity. For a trade on a coupon date, use:</p>
-<div class="cp-note"><strong>P = C × [1 − (1 + r)<sup>−N</sup>] / r + F × (1 + r)<sup>−N</sup></strong><p>Where <strong>P</strong> is bond price, <strong>F</strong> is face value, <strong>C</strong> is coupon payment per period, <strong>r</strong> is yield per period, and <strong>N</strong> is number of remaining coupon periods. The annual coupon is divided by the payment frequency to obtain C; annual yield is divided by the same frequency to obtain r.</p></div>
-<p>When the periodic yield equals zero, the formula becomes <strong>P = F + C × N</strong>. Solving instead for yield uses a numerical root-finding method. When you leave maturity blank, the calculator solves for the implied number of periods algebraically.</p>
-<h3>Worked Example: Price on a Coupon Date</h3>
-<p>A bond has $100 face value, a 5% annual coupon, a 6% annual yield, and three years until maturity. If it pays coupons annually, C = $5, r = 0.06, and N = 3. Its price is <strong>$97.3270</strong>. Because the required yield exceeds the coupon rate, the bond trades below face value (at a discount).</p>
-<div class="cp-table-scroll"><table class="cp-content-table"><thead><tr><th>Input</th><th>Example</th><th>Meaning</th></tr></thead><tbody><tr><td>Face value</td><td>$100</td><td>Principal repaid at maturity</td></tr><tr><td>Annual coupon</td><td>5%</td><td>$5 in coupon payments each year</td></tr><tr><td>Yield to maturity</td><td>6%</td><td>Annual nominal yield used for discounting</td></tr><tr><td>Term</td><td>3 years</td><td>Three remaining annual coupon payments</td></tr><tr><td>Price</td><td>$97.3270</td><td>Discounted value of coupons and principal</td></tr></tbody></table></div>
-<h2>Dirty Price, Clean Price, and Accrued Interest</h2>
-<p>When a bond settles between coupon payment dates, the seller has earned some interest since the previous payment. The buyer compensates the seller for that accrued amount, even though the next full coupon goes to the buyer. The relationship is:</p>
-<div class="cp-note"><strong>Dirty price = Clean price + Accrued interest</strong><p><strong>Accrued interest = Coupon payment per period × (Accrued days ÷ Days in coupon period)</strong>. Days are measured using the chosen day-count convention.</p></div>
-<p>The full (dirty) price is obtained by discounting each remaining coupon payment and the final principal from its scheduled payment date back to settlement. The clean price is the dirty price minus accrued interest. Financial quotations generally use the clean price, while invoice settlement uses the dirty price.</p>
-<h3>Worked Example: Settlement Between Coupon Dates</h3>
-<p>Suppose a $100 bond pays a 5% annual coupon, is discounted at 6%, matures on October 31, 2029, and settles on November 4, 2026. With annual payments and a US 30/360 day count, four days of interest have accrued since the October 31, 2026 coupon date. The model produces a dirty price of <strong>$97.3900</strong>, accrued interest of <strong>$0.0556</strong>, and a clean price of <strong>$97.3345</strong>.</p>
-<h2>Day-Count Conventions</h2>
-<p>The day-count convention determines the accrual fraction used for interest. The second calculator supports these four methods:</p>
-<ul>
-<li><strong>30/360 (US bond basis):</strong> each year has twelve 30-day months; adjustments are made for month-end dates.</li>
-<li><strong>Actual/360:</strong> counts actual elapsed days, using 360 days per year.</li>
-<li><strong>Actual/365:</strong> counts actual elapsed days, using a fixed 365-day year.</li>
-<li><strong>Actual/Actual:</strong> counts actual elapsed days in the actual coupon period.</li>
-</ul>
-<p>Changing the basis can change accrued interest, dirty price, and clean price. The calculator generates scheduled coupon dates backwards from maturity and applies the selected basis to the elapsed fraction of the current coupon period.</p>
-<h2>Frequently Asked Questions</h2>
-<h3>Why does a bond trade at a discount or a premium?</h3>
-<p>Holding other features constant, a bond usually trades below face value when its required yield is higher than its coupon rate, and above face value when its required yield is lower. At the coupon date, equal coupon and yield rates imply a price at face value.</p>
-<h3>Is yield to maturity the same as current yield?</h3>
-<p>No. Current yield divides annual coupon income by the bond's price. Yield to maturity is the discount rate that equates the present value of scheduled coupon and principal cash flows to the bond's price. These calculators use <strong>yield to maturity</strong> as their yield input.</p>
-<h3>What happens if I switch coupon units from percent to dollars?</h3>
-<p>The entered value converts using face value without changing the coupon's economic amount. For example, 5% of $1,000 becomes $50 annually. Enter a positive face value before switching units.</p>
-<h3>Can I calculate zero-coupon bonds or negative yields?</h3>
-<p>Yes. Set the annual coupon to zero for a zero-coupon bond. A negative yield is allowed as long as one plus the periodic yield remains positive. Some combinations cannot determine a unique unknown maturity—for example, a par bond whose coupon rate equals its yield.</p>
-<h3>What assumptions should I keep in mind?</h3>
-<p>The model assumes fixed coupon payments, repayment of principal at maturity, and no missed payments. It does not model default risk, callable bonds, inflation-linked coupon resets, taxes, brokerage fees, ex-coupon rules, or irregular first/last coupons. When time to maturity implies a fractional coupon count, the first calculator extends the annuity formula continuously; use the date-based calculator for an actual coupon schedule.</p>
-<h2>Further Reading</h2>
-<p>For the basic pricing and accrued-interest framework, see the <a href="https://documents1.worldbank.org/curated/en/140311468780342550/pdf/multi-page.pdf" target="_blank" rel="noopener noreferrer">World Bank's fixed-income market discussion</a> and the <a href="https://www.calculator.net/bond-calculator.html" target="_blank" rel="noopener noreferrer">bond calculator reference</a>. These resources explain coupon cash flows, dirty-versus-clean price, and day-count methods.</p>
-<p class="cp-page-footer">CalcPro — bond valuations are estimates for education and planning, not investment advice.</p>
-
-</article></main></div><script>
+</section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article"><h2><strong>Choose the right calculation</strong></h2><h3><strong>1. A bond valued on a coupon payment date</strong></h3><p>Use the first mode when the valuation date is a scheduled coupon date. Supply four of these five values and solve for the fifth: Price (the present value), Face value (principal repaid at maturity), Yield (the annual discount rate used to price future cash flows), Time to maturity (years remaining), and Annual coupon (annual interest in money or as a percentage of face value, according to the selector). Choose the coupon frequency to determine the payment interval. Keep the same currency for face value, price, and annual coupon amount.</p><p>Leave only the value you want to calculate unknown. If you enter the coupon as a percentage, for example 6%, a $1,000 face-value bond pays $60 per year in total, not $60 per coupon period. Semiannual payments would be $30 each. A whole number of remaining payment periods makes the standard fixed-coupon model easiest to interpret; not every arbitrary time or rate produces a valid bond schedule.</p><h3><strong>2. A bond settled between coupon dates</strong></h3><p>Use the date-based bond pricing mode when a trade settles after the previous coupon payment but before the next one. It requires Face value, Yield, Annual coupon, Coupon frequency, Maturity date, Settlement date, and a day-count convention. Its outputs are Dirty price, Clean price, Accrued interest, and Interest accrued days. Pick the day-count convention stated for the security, not whichever option produces the most favorable number.</p><p>Settlement date is normally the date the buyer pays and the ownership transfer settles, not necessarily the date an order is submitted. Maturity must follow settlement; the payment schedule must be valid. The calculator is a fixed-coupon valuation model, not a live bond quote or an all-in execution-cost estimate.</p><h2><strong>What makes up a bond?</strong></h2><p>A bond is a debt instrument. An issuer, such as a government, municipality, or corporation, borrows from investors and commits to specified payments. Fixed-rate coupon bonds generally pay periodic interest and repay a stated principal at maturity; zero-coupon, floating-rate, inflation-linked, amortizing, and callable instruments may have different cash-flow rules.</p><p>Face value (par value) is the amount scheduled to be repaid at maturity and the base for fixed coupon calculations. Coupon rate is the annual contractual interest rate on par; the cash coupon stays unchanged when the market price changes. Coupon frequency counts payments per year: annual means one, semiannual two, quarterly four, and monthly twelve when that frequency is supported. Time to maturity is the remaining life, while maturity date is the actual repayment date. Price is what those promised payments are worth at the selected yield, not necessarily what a dealer will offer.</p><p>A bond may trade below par (a discount), at par, or above par (a premium). Government bonds, municipal bonds, investment-grade corporate bonds, and high-yield corporate bonds have different credit, tax, liquidity, and market characteristics; there is no single safety level that applies to every bond.</p><h2><strong>How the coupon-date bond price is calculated</strong></h2><p>A conventional fixed-rate bond price is the present value of each remaining coupon plus the present value of the principal due at maturity. For level coupons and regular periods:</p><p class="formula"><strong>P = ∑[k = 1 to N] C / (1 + r)^k + F / (1 + r)^N</strong></p><p>Here P is the bond price, F is the face value, C is the coupon paid each period, N is the count of remaining coupon payments, and r is the yield per coupon period. For m equally spaced payments per year, C = F × c / m, r = y / m, and N = m × T, where c is the annual coupon rate, y is the nominal annual yield compounded at coupon frequency, and T is remaining years. Use whole payment periods for this simplified formula.</p><p>The same result can be written P = C × [1 − (1 + r)^(−N)] / r + F × (1 + r)^(−N) when r is nonzero. At r = 0, use P = N × C + F. The first term values the coupon annuity; the second discounts the principal. This is why a higher required yield ordinarily means a lower fixed-coupon bond price.</p><h3><strong>Worked example: price a five-year bond</strong></h3><p>Suppose face value is $1,000, the fixed annual coupon rate is 6%, coupons arrive once a year, five payments remain, and the required annual yield is 7%. Each annual coupon is $1,000 × 0.06 = $60; N = 5 and r = 0.07.</p><p class="formula"><strong>Coupon present value = $60 × [1 − (1.07)^(−5)] / 0.07 = $246.01</strong></p><p class="formula"><strong>Principal present value = $1,000 / (1.07)^5 = $712.99</strong></p><p class="formula"><strong>Bond price = $246.0118 + $712.9862 = $958.9980 ≈ $959.00</strong></p><p>The price is about $41 below par because the bond’s 6% coupon is less attractive than the 7% yield required in this illustration. The 7% is a yield to maturity for these promised cash flows, not the coupon rate and not current yield.</p><h3><strong>How yield changes price</strong></h3><p>Holding the principal, coupon, and maturity fixed makes the price–yield relationship easy to see. The values in the chart and table below are independently calculated for this hypothetical five-year bond; they are not live market quotes.</p><figure class="cp-doc-figure"><img alt="How the coupon-date bond price is calculated" class="cp-doc-image" decoding="async" loading="lazy" src="/assets/images/how-the-coupon-date-bond-price-is-calculated.png" /><figcaption><em>Figure 1. Original five-year fixed-coupon price–yield illustration. Prices are rounded for display; future coupons and principal are assumed to be paid as scheduled.</em></figcaption></figure><div aria-label="APR comparison table 1" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>Required YTM</strong></p></th><th scope="col"><p><strong>Price (USD)</strong></p></th><th scope="col"><p><strong>Price vs. $1,000 par</strong></p></th></tr><tr><td><p>4%</p></td><td><p>$1,089.04</p></td><td><p>Premium</p></td></tr><tr><td><p>5%</p></td><td><p>$1,043.29</p></td><td><p>Premium</p></td></tr><tr><td><p>6%</p></td><td><p>$1,000.00</p></td><td><p>At par</p></td></tr><tr><td><p>7%</p></td><td><p>$959.00</p></td><td><p>Discount</p></td></tr><tr><td><p>8%</p></td><td><p>$920.15</p></td><td><p>Discount</p></td></tr></tbody></table></div><p>When required yield equals the coupon rate, a bond valued exactly on a coupon date trades at par under the regular-payment model. When required yield is higher, price is below par; when it is lower, price is above par. For a longer time to maturity, price can be more sensitive to a given change in yield. This is interest-rate risk, often analyzed with duration and convexity; a single hypothetical curve is not a prediction.</p><h3><strong>Solving for another unknown</strong></h3><p>If price, face value, coupon, maturity, and frequency are known except for yield, the calculator must find the rate that makes the discounted payment total equal the price. This generally requires a numerical root-finding method. Solving for the annual coupon is algebraic for a specified payment schedule; solving for face value is also possible if the cash coupon amount is independently specified. Solving for time to maturity can be restricted by the number and timing of actual coupon payments.</p><p>Not every combination has a unique, economically meaningful solution. A zero or negative price, an impossible payment schedule, and some unusual combinations of coupon and redemption assumptions should be reviewed rather than treated as ordinary market results.</p><h2><strong>Understanding bond yields: four different measures</strong></h2><p>Coupon rate equals annual coupon interest divided by face value; it is set by the security’s terms. Current yield equals annual coupon interest divided by the current clean market price and measures income relative to price, but ignores the gain or loss as the bond moves toward principal repayment. Yield to maturity (YTM) is the discount rate that makes promised remaining cash flows equal the chosen purchase price under the pricing convention. Effective annual yield may differ from a nominal annual YTM if coupon payments occur more than once each year.</p><p>For the worked example, coupon rate = $60/$1,000 = 6%, current yield ≈ $60/$958.9980 = 6.26%, and nominal annual YTM = 7% with annual payments. These are deliberately different concepts. In the bond-pricing inputs, “Yield” is the discount rate in the present-value formula; interpreting it as current yield would produce the wrong bond price.</p><p>For a callable bond, yield to call substitutes an eligible call date and call redemption amount for final maturity; yield to worst considers the least favorable yield among applicable permitted redemption scenarios without default. Those alternatives can matter economically, but the two fixed-coupon pricing modes described here should not be assumed to calculate call scenarios.</p><h2><strong>Clean price, dirty price, and accrued interest</strong></h2><p>Regular coupon bonds often trade between payment dates. By then, the seller has economically earned part of the next coupon. The buyer commonly pays that accrued interest at settlement and later receives the full scheduled coupon. Quoted clean price excludes the accrued amount; dirty price (also called full or invoice price) includes it.</p><p class="formula"><strong>Dirty price = Clean price + Accrued interest</strong></p><p class="formula"><strong>Clean price = Dirty price − Accrued interest</strong></p><p>The date-based calculation discounts future cash flows to settlement to estimate the full or dirty value, then removes accrued coupon interest to obtain the clean price. Consequently, price and accrued interest must use compatible settlement, coupon-schedule, yield, compounding, redemption, and day-count conventions.</p><h3><strong>How interest accrues between coupon payments</strong></h3><p>For a simple regular coupon period, accrued interest can be written as C × (elapsed accrual fraction of the coupon period). Under an annual-rate day-count model, this is often F × c × eligible days / basis. Both presentations refer to the same economic idea, but their numeric agreement depends on the instrument’s convention, coupon frequency, and handling of irregular periods.</p><p>For example, suppose a $1,000 face-value bond pays a 6% annual coupon each February 1, and it settles March 1, 2024. Its preceding coupon date is February 1, 2024. The span contains 29 actual elapsed days because 2024 is a leap year. The next table shows how different day-count assumptions change this illustrative accrual; it does not reproduce a particular bond’s contractual methodology.</p><div aria-label="APR comparison table 2" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>Convention</strong></p></th><th scope="col"><p><strong>Accrued days</strong></p></th><th scope="col"><p><strong>Accrued interest</strong></p></th></tr><tr><td><p>30/360</p></td><td><p>30</p></td><td><p>$5.0000</p></td></tr><tr><td><p>Actual/360</p></td><td><p>29</p></td><td><p>$4.8333</p></td></tr><tr><td><p>Actual/365</p></td><td><p>29</p></td><td><p>$4.7671</p></td></tr><tr><td><p>Actual/Actual</p></td><td><p>29</p></td><td><p>$4.7541</p></td></tr></tbody></table></div><p>In this annual-coupon illustration, Actual/Actual assumes the relevant coupon year is 366 days. Some Actual/Actual variants use coupon-period fractions rather than a universal 365- or 366-day rule. The 30/360 family itself contains variants with different month-end adjustments. Actual/360 and Actual/365 count calendar days but divide by a fixed 360 or 365; the exact bond terms determine which convention is appropriate.</p><h3><strong>Read the four between-date results</strong></h3><p>Dirty price is the estimated settlement-date present value of future bond cash flows including the accrued amount. Clean price is the comparable price excluding accrued interest. Accrued interest is the coupon portion attributed to the seller through settlement under the selected day count. Interest accrued days is the number of days the selected method considers accrued, this can differ from ordinary calendar days under 30/360.</p><p>Illustration: if clean price is $980.00 and accrued interest is $4.83, the invoice or dirty price is $984.83, before any broker fees or other settlement charges. This is a relationship example, not an assertion that the calculator returns $984.83 for the February-to-March scenario.</p><h2><strong>Assumptions, risks, and important limitations</strong></h2><p>The regular-coupon formulas assume known cash flows, timely payment, a specified redemption amount, consistent compounding, and a valid schedule. They do not independently predict market demand, the issuer’s creditworthiness, downgrade or default risk, liquidity, future market rates, or an executable trade price. A floating-rate, inflation-indexed, amortizing, sinking-fund, irregular-first-coupon, callable, or puttable bond can require a specialized valuation method.</p><p>Yield to maturity is a pricing convention, not a guaranteed realized return. Selling before maturity exposes you to changes in market price; a default can interrupt payments; coupon reinvestment occurs at uncertain future rates; and taxes, accrued-interest adjustments, bid–ask spreads, dealer markups, and commissions may change net returns. For callable bonds, check the call schedule, call price, and yield-to-worst measures separately.</p><p>Bond prices sometimes appear as percentages of par (for example, 98.50 per $100 face value) rather than dollar totals. Multiply a per-$100 quote by total face value / 100 before comparing dollar prices. Check currency and quote conventions. A nominal annual yield divided by coupon frequency is not automatically equivalent to an effective annual yield; for nominal y with m compounding periods, the effective annual rate is (1 + y/m)^m − 1.</p><section class="cp-accordion-section cp-accordion-faq" aria-labelledby="cp-apr-faq-section-title"><h2 class="cp-doc-faq-heading" id="cp-apr-faq-section-title"><strong>Common questions</strong></h2><div class="cp-accordion-list"><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-1-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-1-panel"><h3 class="cp-accordion-question-text">Why does a bond sell below face value?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-1-panel" role="region" aria-labelledby="cp-apr-faq-1-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">A conventional fixed-rate bond trades below par when the yield required by investors exceeds its coupon rate, assuming equal timing and standard redemption. The discounted future coupons and principal are then worth less than par today. Credit, liquidity, and optionality can also affect the market yield.</p></div></div></div></div><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-2-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-2-panel"><h3 class="cp-accordion-question-text">Is the amount shown the price I will actually pay?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-2-panel" role="region" aria-labelledby="cp-apr-faq-2-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">Not necessarily. A clean quotation may exclude accrued interest, while the dirty price includes it; fees, spread, and settlement adjustments can still make the actual invoice different. Confirm the dealer’s firm quote and settlement convention.</p></div></div></div></div><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-3-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-3-panel"><h3 class="cp-accordion-question-text">Can I use the calculator for a zero-coupon bond or a bond with early redemption?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-3-panel" role="region" aria-labelledby="cp-apr-faq-3-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">A zero-coupon bond’s simplest mathematical value is P = F / (1 + r)^N, with no interim coupons, but a calculator’s permitted input and schedule rules may differ. Callable and amortizing issues need their own possible redemption schedules; neither is established merely by entering a coupon rate of zero.</p></div></div></div></div></div></section><section class="cp-accordion-section cp-accordion-sources" aria-label="Sources and methodology"><div class="cp-accordion-list"><div class="cp-accordion-item" data-open="false"><h2 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-sources-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-sources-panel"><h2 class="cp-accordion-question-text">Sources and methodology</h2><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h2><div class="cp-accordion-panel" id="cp-apr-sources-panel" role="region" aria-labelledby="cp-apr-sources-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p>The fixed-coupon examples and chart use the present-value formula shown above, computed without market-data feeds. Dollar prices are rounded to two decimals for interpretation; intermediate arithmetic retains additional precision. Day-count examples explicitly state their year-length assumptions. Technical and investor-education references:</p><p class="cp-doc-source"><a href="https://www.treasurydirect.gov/marketable-securities/understanding-pricing/">U.S. Treasury: Understanding Pricing and Interest Rates</a></p><p class="cp-doc-source"><a href="https://www.msrb.org/Bond-Prices-and-Yields">Municipal Securities Rulemaking Board: Bond Prices and Yields</a></p><p class="cp-doc-source"><a href="https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-33">Municipal Securities Rulemaking Board: Rule G-33 (30/360 day counting)</a></p><p class="cp-doc-source"><a href="https://accruedinterest.nga.finra.org/calculator/">FINRA: Accrued Interest Calculator guidance</a></p><p class="cp-doc-source"><a href="https://syndication.finra.org/content/bond-investing-and-due-diligence">FINRA: Bond Investing and Due Diligence</a></p></div></div></div></div></div></section></article></main></div><script>
 (() => {
   'use strict';
   const root = document.getElementById('calcpro-bond-tool');
@@ -505,91 +465,7 @@
   calculate('regular');
   calculate('dated');
 })();
-</script><script data-calcpro-latest-result>
-(function () {
-  var toolRoot = document.querySelector('.cp-tool-area') || document.querySelector('main') || document.body;
-  var forms = Array.prototype.slice.call(toolRoot.querySelectorAll('form'));
-  if (forms.length < 2) return;
-
-  var selector = '[id*="result"], [class*="result"], [id*="output"], [class*="output"], [id*="total"], [class*="total"], [id*="summary"], [class*="summary"], [data-result], [data-re-results], [data-cp-surface-result]';
-  var candidates = Array.prototype.slice.call(toolRoot.querySelectorAll(selector));
-  var panels = candidates.filter(function (node) {
-    return !candidates.some(function (other) { return other !== node && other.contains(node); });
-  });
-  var activeOwner = null;
-
-  function namesOf(node) {
-    var names = [node.id].concat(Array.prototype.slice.call(node.classList || []));
-    return names.map(function (name) {
-      return String(name).toLowerCase().replace(/[-_](form|result|results|output|outputs|total|totals|summary|summaries)([-_].*)?$/, '');
-    }).filter(Boolean);
-  }
-
-  function pairedForm(panel) {
-    var names = namesOf(panel);
-    var matches = forms.filter(function (form) {
-      return namesOf(form).some(function (name) { return names.indexOf(name) !== -1; });
-    });
-    return matches.length === 1 ? matches[0] : null;
-  }
-
-  function ownerOf(node) {
-    if (node.matches('form')) return node;
-    var form = node.closest('form') || pairedForm(node);
-    if (form) return form;
-    for (var current = node; current && current !== toolRoot; current = current.parentElement) {
-      var formCount = (current.matches('form') ? 1 : 0) + current.querySelectorAll('form').length;
-      if (formCount === 1 && panels.some(function (panel) { return current === panel || current.contains(panel); })) return current.querySelector('form') || current;
-    }
-    return node.closest('section') || node;
-  }
-
-  function keepOnly(owner, showActive) {
-    panels.forEach(function (panel) {
-      var isActive = ownerOf(panel) === owner;
-      if (!isActive) panel.hidden = true;
-      else if (showActive) panel.hidden = false;
-    });
-  }
-
-  function activate(owner) {
-    if (!owner) return;
-    activeOwner = owner;
-    keepOnly(owner, false);
-  }
-
-  toolRoot.addEventListener('submit', function (event) {
-    var form = event.target;
-    if (form instanceof HTMLFormElement) activate(ownerOf(form));
-  }, true);
-
-  toolRoot.addEventListener('input', function (event) {
-    var form = event.target.closest('form');
-    if (form) activeOwner = ownerOf(form);
-  }, true);
-
-  toolRoot.addEventListener('click', function (event) {
-    var button = event.target.closest('button');
-    var form = button && button.closest('form');
-    if (!form) return;
-    var label = [button.id, button.textContent, button.getAttribute('aria-label') || ''].join(' ').toLowerCase();
-    if (/\b(clear|reset)\b/.test(label) || button.type === 'reset') activeOwner = null;
-    else if (button.type === 'submit' || /\b(calculate|compute|roll|start|encode|decode|convert|generate|run|solve|estimate)\b/.test(label)) activate(ownerOf(form));
-  }, true);
-
-  var observer = new MutationObserver(function (records) {
-    records.forEach(function (record) {
-      var panel = panels.find(function (item) { return item === record.target || item.contains(record.target); });
-      if (!panel || !activeOwner || ownerOf(panel) !== activeOwner) return;
-      if (record.type === 'attributes' && panel.hidden) return;
-      keepOnly(activeOwner, true);
-    });
-  });
-  panels.forEach(function (panel) {
-    observer.observe(panel, {attributes: true, attributeFilter: ['hidden'], childList: true, characterData: true, subtree: true});
-  });
-})();
-</script>
+</script> 
 <script defer src="/assets/js/data.js"></script>
 <script defer src="/assets/js/style.js?v=20261117-2"></script>
 </body></html>

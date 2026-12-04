@@ -336,6 +336,10 @@
       'calcpro-protein-converter', 'calcpro-tdee-converter'].includes(button.getAttribute('aria-controls'))) {
       button.setAttribute('aria-controls', panel.id);
     }
+    if (button.dataset.calcproHeightTab &&
+      button.dataset.calcproHeightTab.endsWith(':other')) {
+      button.setAttribute('aria-controls', panel.id);
+    }
     panels.set(button, panel);
   });
 
@@ -344,6 +348,12 @@
     if (!isOtherUnitsButton(button)) return;
     const panel = panels.get(button);
     if (panel) {
+      const host = button.closest('.cp-tool-area');
+      if (host) {
+        const infoBar = host.querySelector('.info-bar');
+        if (infoBar) infoBar.insertAdjacentElement('afterend', panel);
+        else host.insertBefore(panel, host.firstElementChild);
+      }
       panel.hidden = false;
       if (button.hasAttribute('aria-expanded')) button.setAttribute('aria-expanded', 'true');
     }

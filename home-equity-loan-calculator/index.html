@@ -14,25 +14,26 @@
   <link rel="stylesheet" href="/assets/css/style.css?v=20261117-2" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css" crossorigin="anonymous" data-n-g=""> 
-  <!--ogtags-->
-  <!--schema--><style>
+  <title>Home Equity Loan Calculator: Monthly Payment, Borrowing Limit &amp; Costs</title><meta name="title" content="Home Equity Loan Calculator: Monthly Payment, Borrowing Limit &amp; Costs"><meta name="description" content="Estimate home equity loan payments, total interest, closing-cost impact, and potential borrowing capacity with clear formulas and examples."><link rel="canonical" href="https://calpro.com/home-equity-loan-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://calpro.com/home-equity-loan-calculator/"><meta property="og:title" content="Home Equity Loan Calculator: Monthly Payment, Borrowing Limit &amp; Costs"><meta property="og:description" content="Estimate home equity loan payments, total interest, closing-cost impact, and potential borrowing capacity with clear formulas and examples."><meta property="og:site_name" content="Home Equity Loan Calculator: Monthly Payment, Borrowing Limit &amp; Costs"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://calpro.com/home-equity-loan-calculator/"><meta name="twitter:title" content="Home Equity Loan Calculator: Monthly Payment, Borrowing Limit &amp; Costs"><meta name="twitter:description" content="Estimate home equity loan payments, total interest, closing-cost impact, and potential borrowing capacity with clear formulas and examples.">
 
-/* All calculator styles are isolated from CalcPro's global cp-* layout. */
-.calcpro-hel-root{--hel-navy:#0b3d66;--hel-blue:#336699;--hel-green:#4c8522;--hel-border:#cbd5de;--hel-text:#1b2935;font:14px/1.45 Arial,Helvetica,sans-serif;color:var(--hel-text);max-width:100%;min-width:0}
+  <!--schema-->
+<style>
+.calcpro-hel-root{--hel-navy:#125217;--hel-blue:#125217;--hel-green:#125217;--hel-border:#cbd5de;--hel-text:#1b2935;font:16px/1.45 Arial,Helvetica,sans-serif;color:var(--hel-text);max-width:100%;min-width:0}
 .calcpro-hel-root *, .calcpro-hel-root *::before,.calcpro-hel-root *::after{box-sizing:border-box}
 .calcpro-hel-root .calcpro-hel-hint{background:#326694;color:#fff;font-size:13px;font-weight:600;padding:7px 12px;margin:0 0 10px;border-radius:2px}
 .calcpro-hel-root .calcpro-hel-hint::before{content:'▼';display:inline-block;color:#fff;margin-right:9px;font-size:13px}
-.calcpro-hel-root .calcpro-hel-top,.calcpro-hel-root .calcpro-hel-capacity-grid{display:grid;grid-template-columns:minmax(220px,280px) minmax(0,1fr);align-items:start;gap:18px;margin-bottom:10px}
+.calcpro-hel-root .calcpro-hel-top,.calcpro-hel-root .calcpro-hel-capacity-grid{display:grid;grid-template-columns:minmax(40%,45%) minmax(0,1fr);align-items:start;gap:18px;margin-bottom:10px}
 .calcpro-hel-root .calcpro-hel-panel{background:#f3f4f5;border:1px solid #ccd0d5;border-radius:2px;padding:12px 13px}
-.calcpro-hel-root .calcpro-hel-field{display:grid;grid-template-columns:minmax(0,1fr) 170px;align-items:center;gap:8px;margin-bottom:10px}
+.calcpro-hel-root .calcpro-hel-field{display:grid;grid-template-columns:minmax(0,1fr) 198px;align-items:center;gap:8px;margin-bottom:10px}
 .calcpro-hel-root label{cursor:pointer}
-.calcpro-hel-root .calcpro-hel-field>label{font-size:13px;line-height:1.25}
-.calcpro-hel-root input[type='text'],.calcpro-hel-root select{width:100%;min-width:0;min-height:32px;padding:5px 8px;border:1px solid #7994b1;background:white;border-radius:2px;color:#142637;font:inherit}
+.calcpro-hel-root .calcpro-hel-field>label{font-size:16px;line-height:1.25}
+.calcpro-hel-root input[type='text'],.calcpro-hel-root select{width:100%;min-width:0;min-height:30px;padding:1px 3px;border:1px solid #7994b1;background:white;border-radius:2px;color:#142637;box-shadow: 1px 1px 2px #666;
+font:inherit}
 .calcpro-hel-root input[type='text']:focus,.calcpro-hel-root select:focus,.calcpro-hel-root button:focus-visible{outline:2px solid #1d68ac;outline-offset:2px}
 .calcpro-hel-root .calcpro-hel-inline-input{display:flex;align-items:stretch;position:relative}
 .calcpro-hel-root .calcpro-hel-inline-input input{padding-right:37px}
-.calcpro-hel-root .calcpro-hel-inline-unit{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-size:11px;color:#667480;pointer-events:none}
-.calcpro-hel-root .calcpro-hel-check{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:bold;margin:4px 0 8px}
+.calcpro-hel-root .calcpro-hel-inline-unit{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-size:16px;color:#667480;pointer-events:none}
+.calcpro-hel-root .calcpro-hel-check{display:flex;align-items:center;gap:7px;font-size:16px;font-weight:bold;margin:4px 0 8px}
 .calcpro-hel-root input[type='checkbox'],.calcpro-hel-root input[type='radio']{accent-color:#2f6c9e;width:15px;height:15px;margin:0;flex:none}
 .calcpro-hel-root .calcpro-hel-extra{margin:8px -3px 4px;padding:11px 8px 4px;border-top:1px solid #ccd3db;background:#e8edf2;border-radius:2px}
 .calcpro-hel-root .calcpro-hel-extra[hidden],.calcpro-hel-root [hidden]{display:none!important}
@@ -42,9 +43,9 @@
 .calcpro-hel-root .calcpro-hel-radios label{display:flex;align-items:center;gap:7px}
 .calcpro-hel-root .calcpro-hel-actions{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:12px;flex-wrap:wrap}
 .calcpro-hel-root button{font-family:inherit;cursor:pointer;border-radius:2px}
-.calcpro-hel-root .calcpro-hel-primary{background:#4c8522;border:1px solid #43771b;color:white;padding:8px 17px;font-weight:bold;font-size:13px}
+.calcpro-hel-root .calcpro-hel-primary{background:#4c8522;border:1px solid #43771b;color:white;padding:8px 17px;font-weight:bold;font-size:19px}
 .calcpro-hel-root .calcpro-hel-primary:hover{background:#386e13}
-.calcpro-hel-root .calcpro-hel-secondary{background:#7c8791;border:1px solid #6f7882;color:white;padding:8px 12px;font-size:13px}
+.calcpro-hel-root .calcpro-hel-secondary{background:#7c8791;border:1px solid #6f7882;color:white;padding:8px 12px;font-size:19px}
 .calcpro-hel-root .calcpro-hel-secondary:hover{background:#5d6770}
 .calcpro-hel-root .calcpro-hel-text-button{border:1px solid #aebcc7;background:#fff;padding:6px 8px;font-size:12px;color:#195584}
 .calcpro-hel-root .calcpro-hel-error{color:#9d2323;font-size:12px;font-weight:bold;margin:8px 0 0;line-height:1.4}
@@ -53,32 +54,32 @@
 .calcpro-hel-root .calcpro-hel-result-head strong{font-size:18px;font-weight:bold}
 .calcpro-hel-root .calcpro-hel-result-head button{border:1px solid rgba(255,255,255,.75);background:rgba(255,255,255,.14);color:white;font-size:12px;padding:3px 7px}
 .calcpro-hel-root .calcpro-hel-result-head button:hover{background:rgba(255,255,255,.28)}
-.calcpro-hel-root .calcpro-hel-metrics{margin:6px 0 10px;border-spacing:0;width:100%;font-size:13px}
+.calcpro-hel-root .calcpro-hel-metrics{margin:6px 0 10px;border-spacing:0;width:100%;font-size:16px}
 .calcpro-hel-root .calcpro-hel-metrics td{padding:3px 2px;vertical-align:top}
 .calcpro-hel-root .calcpro-hel-metrics td:last-child{text-align:right;font-weight:bold;white-space:nowrap}
 .calcpro-hel-root .calcpro-hel-metrics tr.calcpro-hel-cost-line td{border-top:1px solid #dce3e9;padding-top:6px}
 .calcpro-hel-root .calcpro-hel-donut-row{display:flex;align-items:center;justify-content:center;gap:17px;margin:10px 0}
-.calcpro-hel-root .calcpro-hel-donut{width:120px;height:120px;border-radius:50%;background:conic-gradient(#2b79d2 0 58.14%,#7bbd15 58.14% 100%);position:relative;flex:none;display:flex;align-items:center;justify-content:center}
+.calcpro-hel-root .calcpro-hel-donut{width:85px;height:85px;border-radius:50%;background:conic-gradient(#2b79d2 0 58.14%,#7bbd15 58.14% 100%);position:relative;flex:none;display:flex;align-items:center;justify-content:center}
 .calcpro-hel-root .calcpro-hel-donut::after{content:'';display:block;position:absolute;inset:35%;background:white;border-radius:50%}
 .calcpro-hel-root .calcpro-hel-donut-label{position:absolute;z-index:1;color:#fff;font-weight:bold;font-size:11px;text-shadow:0 1px 1px #666}
 .calcpro-hel-root .calcpro-hel-donut-label.calcpro-hel-principal-label{left:76%;top:46%;transform:translate(-50%,-50%)}
 .calcpro-hel-root .calcpro-hel-donut-label.calcpro-hel-interest-label{left:23%;top:46%;transform:translate(-50%,-50%)}
-.calcpro-hel-root .calcpro-hel-legend{font-size:12px;line-height:1.5}
-.calcpro-hel-root .calcpro-hel-swatch{display:inline-block;width:13px;height:10px;margin-right:6px}
+.calcpro-hel-root .calcpro-hel-legend{font-size:16px;line-height:1.5}
+.calcpro-hel-root .calcpro-hel-swatch{display:inline-block;width:17px;height:13px;margin-right:6px}
 .calcpro-hel-root .calcpro-hel-swatch.calcpro-hel-blue{background:#2b79d2}
 .calcpro-hel-root .calcpro-hel-swatch.calcpro-hel-lime{background:#7bbd15}
 .calcpro-hel-root .calcpro-hel-swatch.calcpro-hel-red{background:#b21b13}
 .calcpro-hel-root .calcpro-hel-mini-note{font-size:12px;color:#52616c;line-height:1.45;margin:7px 0}
 .calcpro-hel-root .calcpro-hel-chart-area{display:grid;grid-template-columns:minmax(0,1fr) minmax(235px,.9fr);gap:16px;align-items:start;margin:16px 0 28px}
-.calcpro-hel-root h2{font-size:20px;color:var(--hel-navy);margin:22px 0 8px;line-height:1.3}
-.calcpro-hel-root h3{font-size:16px;color:#17293a;margin:0 0 6px}
+.calcpro-hel-root h2{font-size:22px;color:var(--hel-navy);margin:22px 0 8px;line-height:1.3}
+.calcpro-hel-root h3{font-size:16px;color:#125217;margin:0 0 6px}
 .calcpro-hel-root .calcpro-hel-tabs{display:flex;gap:6px;margin:5px 0 0;flex-wrap:wrap}
-.calcpro-hel-root .calcpro-hel-tab{font-size:12px;border:0;border-bottom:3px solid transparent;background:transparent;color:#126195;padding:4px 6px;font-weight:bold;text-decoration:underline}
-.calcpro-hel-root .calcpro-hel-tab[aria-selected='true']{border-bottom-color:#336699;color:#072e4b;text-decoration:none}
+.calcpro-hel-root .calcpro-hel-tab{font-size:12px;border:0;border-bottom:3px solid transparent;background:transparent;color:#125217;padding:4px 6px;font-weight:bold;text-decoration:underline}
+.calcpro-hel-root .calcpro-hel-tab[aria-selected='true']{border-bottom-color:#125217;color:#125217;text-decoration:none}
 .calcpro-hel-root .calcpro-hel-table-scroller{overflow:auto;max-height:none;max-width:100%;border:1px solid #c4cfdb}
 .calcpro-hel-root .calcpro-hel-table-scroller.calcpro-hel-monthly-mode{max-height:420px}
-.calcpro-hel-root .calcpro-hel-table{width:100%;border-collapse:collapse;font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
-.calcpro-hel-root .calcpro-hel-table th{background:#336699;color:#fff;text-align:right;padding:7px 5px;position:sticky;top:0;z-index:1}
+.calcpro-hel-root .calcpro-hel-table{width:100%;border-collapse:collapse;font-size:16px;white-space:wrap;font-variant-numeric:tabular-nums}
+.calcpro-hel-root .calcpro-hel-table th{background:#125217;color:#fff;text-align:right;padding:7px 5px;position:sticky;top:0;z-index:1}
 .calcpro-hel-root .calcpro-hel-table th:first-child,.calcpro-hel-root .calcpro-hel-table td:first-child{text-align:center}
 .calcpro-hel-root .calcpro-hel-table td{border-bottom:1px solid #e0e6eb;text-align:right;padding:5px 5px}
 .calcpro-hel-root .calcpro-hel-table tbody tr:nth-child(even){background:#f1f5f8}
@@ -86,22 +87,26 @@
 .calcpro-hel-root .calcpro-hel-chart-frame svg{display:block;width:100%;height:auto;max-height:300px}
 .calcpro-hel-root .calcpro-hel-chart-key{display:flex;flex-wrap:wrap;gap:5px 12px;margin:6px 0 4px;font-size:11px}
 .calcpro-hel-root .calcpro-hel-chart-key span{white-space:nowrap}
-.calcpro-hel-root .calcpro-hel-capacity-intro{font-size:13px;line-height:1.5;margin:2px 0 12px}
-.calcpro-hel-root .calcpro-hel-capacity-fields label{font-size:13px;display:block;font-weight:600;margin:0 0 4px}
+.calcpro-hel-root .calcpro-hel-capacity-intro{font-size:16px;line-height:1.5;margin:2px 0 12px}
+.calcpro-hel-root .calcpro-hel-capacity-fields label{font-size:16px;display:block;font-weight:600;margin:0 0 4px}
 .calcpro-hel-root .calcpro-hel-capacity-fields .calcpro-hel-amount-input{margin-bottom:10px}
 .calcpro-hel-root .calcpro-hel-capacity-result{padding-top:3px}
-.calcpro-hel-root .calcpro-hel-borrow-highlight{font-size:15px;margin:11px 0 7px}
+.calcpro-hel-root .calcpro-hel-borrow-highlight{font-size:16px;margin:11px 0 7px}
 .calcpro-hel-root .calcpro-hel-borrow-highlight strong{color:#27821f;font-size:18px}
-.calcpro-hel-root .calcpro-hel-borrow-calc{font-size:12px;color:#435469;border-top:1px solid #dae3ec;padding-top:9px;margin-top:10px}
-.calcpro-hel-root .calcpro-hel-smallprint{font-size:12px;line-height:1.5;color:#354a5d;margin-top:12px}
-.calcpro-hel-root .calcpro-hel-related-strip{padding:8px 10px;margin-top:18px;background:#eef2f5;border-left:4px solid #336699;font-size:13px}
+.calcpro-hel-root .calcpro-hel-borrow-calc{font-size:14px;color:#435469;border-top:1px solid #dae3ec;padding-top:9px;margin-top:10px}
+.calcpro-hel-root .calcpro-hel-smallprint{font-size:14px;line-height:1.5;color:#354a5d;margin-top:12px}
+.calcpro-hel-root .calcpro-hel-related-strip{padding:8px 10px;margin-top:18px;background:#eef2f5;border-left:4px solid #125217;font-size:13px}
 .calcpro-hel-root .calcpro-hel-related-strip a{color:#075d90}
 @media(max-width:700px){.calcpro-hel-root .calcpro-hel-chart-area{grid-template-columns:1fr}.calcpro-hel-root .calcpro-hel-chart-frame{max-width:460px}.calcpro-hel-root .calcpro-hel-donut{width:105px;height:105px}}
 @media(max-width:500px){.calcpro-hel-root .calcpro-hel-top,.calcpro-hel-root .calcpro-hel-capacity-grid{grid-template-columns:1fr;gap:12px}.calcpro-hel-root .calcpro-hel-donut-row{justify-content:flex-start}.calcpro-hel-root .calcpro-hel-table-scroller.calcpro-hel-monthly-mode{max-height:365px}.calcpro-hel-root .calcpro-hel-result-head{font-size:14px}.calcpro-hel-root .calcpro-hel-result-head strong{font-size:16px}}
 @media(max-width:350px){.calcpro-hel-root .calcpro-hel-field{grid-template-columns:1fr;gap:3px}.calcpro-hel-root .calcpro-hel-panel{padding:10px}.calcpro-hel-root .calcpro-hel-result-head{flex-wrap:wrap}}
 @media print{.calcpro-hel-root .calcpro-hel-panel,.calcpro-hel-root .calcpro-hel-tabs,.calcpro-hel-root .calcpro-hel-result-head button,.calcpro-hel-root .calcpro-hel-related-strip{display:none!important}.calcpro-hel-root .calcpro-hel-table-scroller{max-height:none;overflow:visible}.calcpro-hel-root .calcpro-hel-chart-area{display:block}.calcpro-hel-root .calcpro-hel-chart-frame{max-width:440px}.calcpro-hel-root .calcpro-hel-top,.calcpro-hel-root .calcpro-hel-capacity-grid{display:block}}
+.info-bar{margin-bottom:5px!important;}
+
 </style>
-</head><body><div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / <a href="https://calpro.com/financial-calculator/">Financial</a> / Home Equity Loan Calculator</nav><h1 class="cp-page-title">Home Equity Loan Calculator</h1><p class="cp-intro">Estimate a home equity loan’s monthly payment, interest, closing costs, and borrowing limit using your home equity.</p><section aria-label="Calculator" class="cp-tool-area">
+</head>
+<body>
+<div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / <a href="https://calpro.com/financial-calculator/">Financial</a> / Home Equity Loan Calculator</nav><h1 class="cp-page-title">Home Equity Loan Calculator</h1><p class="cp-intro">A home equity loan lets you borrow a lump sum against your home and repay it over an agreed term. Use the calculator to estimate a monthly principal-and-interest payment and the total financing cost. A separate borrowing-limit calculation can estimate available loan room using your home's value, existing mortgage balance, and a lender's loan-to-value limit. Neither estimate is a credit approval or a lender quote.</p><section aria-label="Calculator" class="cp-tool-area">
 <div class="calcpro-hel-root" id="calcpro-hel-root">
   <div class="calcpro-hel-hint">Modify the values and click Calculate to update your estimate</div>
   <div class="calcpro-hel-top">
@@ -142,7 +147,7 @@
   <section aria-labelledby="calcpro-hel-borrow-title" id="calcpro-hel-borrow-section"><h2 id="calcpro-hel-borrow-title">The loan amount you can borrow</h2>
     <p class="calcpro-hel-capacity-intro">Estimate the maximum additional home equity loan you might qualify for using your property value, existing mortgage balance and the maximum combined loan-to-value ratio (CLTV) your lender allows.</p>
     <div class="calcpro-hel-capacity-grid">
-      <form class="calcpro-hel-panel calcpro-hel-capacity-fields" id="calcpro-hel-borrow-form" novalidate>
+      <form class="calcpro-hel-panel calcpro-hel-capacity-fields" id="calcpro-hel-borrow-form" data-result-target="calcpro-hel-borrow-result" novalidate>
         <div class="calcpro-hel-amount-input"><label for="calcpro-hel-value">Current value of your house</label><input type="text" id="calcpro-hel-value" inputmode="decimal" value="600,000" autocomplete="off"></div>
         <div class="calcpro-hel-amount-input"><label for="calcpro-hel-balance">Outstanding mortgage balance</label><input type="text" id="calcpro-hel-balance" inputmode="decimal" value="250,000" autocomplete="off"></div>
         <div class="calcpro-hel-amount-input"><label for="calcpro-hel-ltv">LTV ratio acceptable by the lender</label><select id="calcpro-hel-ltv"><option value="90">90%</option><option value="85">85%</option><option value="80" selected>80%</option><option value="75">75%</option><option value="70">70%</option><option value="60">60%</option></select></div>
@@ -157,40 +162,10 @@
       </section>
     </div>
   </section>
-  <div class="calcpro-hel-related-strip"><b>Related:</b> <a href="https://www.calculator.net/heloc-calculator.html" target="_blank" rel="noopener noreferrer">HELOC calculator (reference website)</a> · <a href="#calcpro-hel-formulas">Understand the formulas</a></div>
+
 </div>
-</section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article">
-<h2>How to Use the Home Equity Loan Calculator</h2>
-<p>Enter the amount you plan to borrow, the annual interest rate, and the repayment period. Select <strong>Include closing costs</strong> if you want to compare loan fees, either as a dollar amount or as a percentage of the loan. Choose whether those fees are deducted from your proceeds or paid upfront, then click <strong>Calculate</strong>. The monthly payment and loan cost summary appear beside the form, while an annual or monthly amortization table and chart appear immediately below.</p>
-<p>To check how much additional equity you might be able to borrow, enter your current estimated home value, your outstanding mortgage balance, and the combined loan-to-value limit your lender allows in the second calculator.</p>
-<h2 id="calcpro-hel-formulas">Payment Formula and Closing-Cost Calculations</h2>
-<p>For a fully amortizing, fixed-rate loan with monthly payments, the formula is <strong>M = P × r ÷ (1 − (1 + r)<sup>−n</sup>)</strong>, where <strong>M</strong> is the monthly payment, <strong>P</strong> is the original loan principal, <strong>r</strong> is the annual percentage interest rate divided by 12 and by 100, and <strong>n</strong> is the number of monthly payments. For a 0% interest rate, M = P ÷ n.</p>
-<p>Each month's interest equals the current outstanding principal multiplied by r. The rest of that payment reduces principal. The final payment is adjusted for any floating-point rounding, so the ending balance is zero.</p>
-<h3>Worked example: $150,000 at 8% for 15 years</h3>
-<p>With a $150,000 loan, an 8% annual rate, and 180 monthly payments, the monthly payment is approximately <strong>$1,433.48</strong>. Total payments are <strong>$258,026.06</strong>, including <strong>$108,026.06</strong> in interest. The initial month's interest is $1,000, leaving approximately $433.48 of that payment for principal. These are unrounded-cash-flow model estimates; actual lenders may round each monthly payment to cents.</p>
-<h3>Closing costs and estimated APR</h3>
-<p>Closing costs may include origination, appraisal, valuation, and title-related fees. When included, this calculator assumes the same nominal principal is owed whether fees are deducted from disbursement or paid separately upfront; only the net cash the borrower receives at closing changes. An estimated fee-inclusive APR is computed by finding the monthly discount rate at which the present value of all scheduled loan payments equals <em>loan principal minus closing costs</em>, then multiplying that rate by 12. This estimate is not a substitute for a lender's legally required APR disclosures, which may use different fee treatment or conventions.</p>
-<h2>How Much Home Equity Can You Borrow?</h2>
-<p><strong>Estimated additional borrowing capacity = max(0, home value × lender's maximum combined LTV − current mortgage balance).</strong> For instance, a home valued at $600,000 with a $250,000 current mortgage and an 80% allowable combined loan-to-value ratio yields <strong>$230,000</strong> of estimated additional capacity: ($600,000 × 0.80) − $250,000. Your existing mortgage alone equals 41.7% of the estimated property value.</p>
-<p>The lender may allow less than the calculated maximum, depending on appraisal, loan size limits, credit, income, other liens, debt-to-income ratio, and lending policy. A lender's combined LTV test accounts for all loans secured by the property, not only the newest equity loan.</p>
-<h2>Understanding the Results</h2>
-<ul><li><strong>Monthly pay:</strong> estimated scheduled principal-and-interest payment for the new equity loan, excluding taxes, homeowner's insurance, and other debts.</li><li><strong>Total interest:</strong> cumulative interest over the full term, assuming every payment is made on schedule.</li><li><strong>Amortization schedule:</strong> monthly or annual breakdown of interest, principal, and the declining loan balance.</li><li><strong>Payment composition chart:</strong> principal versus interest portions of the lifetime loan payments.</li><li><strong>Borrowing capacity:</strong> the remaining space within a selected combined LTV cap, not an approval or an offer.</li></ul>
-<h2>Frequently Asked Questions</h2>
-<h3>Does this include my first mortgage payment?</h3>
-<p>No. The payment estimate covers the <em>additional home equity loan only</em>. You would normally still owe any payments required on your existing first mortgage.</p>
-<h3>What is the difference between a home equity loan and a HELOC?</h3>
-<p>A home equity loan usually provides funds as one lump sum and commonly has a fixed interest rate. A home equity line of credit lets you draw money as needed up to an approved limit, and often has a variable interest rate. Both can put your home at risk if you cannot repay them.</p>
-<h3>Why can the estimated APR be higher than my loan's interest rate?</h3>
-<p>APR reflects the financing cost after certain fees are accounted for. Receiving less cash than the stated loan principal, or paying eligible fees upfront, increases your effective cost of funds. Higher closing costs and shorter terms can raise the estimated APR.</p>
-<h3>What if my mortgage balance exceeds the lender's LTV limit?</h3>
-<p>The estimator shows a maximum additional borrowing amount of $0. It does not imply your property has no equity; rather, the balance does not leave room under the selected lending limit.</p>
-<h3>Can the monthly payment change?</h3>
-<p>This model assumes a fixed annual interest rate and level monthly principal-and-interest installments. Variable-rate loans, balloon payments, delinquency fees, prepayment, and custom repayment arrangements require a different model.</p>
-<h2>Sources and Important Considerations</h2>
-<p>The <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-loan-en-106/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau's home equity loan overview</a> discusses equity, home-collateral risk, and upfront fees. Its <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-heloc-en-247/" target="_blank" rel="noopener noreferrer">comparison of home equity loans and HELOCs</a> explains the distinction between the products.</p>
-<p>All values are estimates for planning, expressed in U.S. dollars. This calculator does not solicit a loan or determine eligibility; compare actual lender disclosures, rates, and total costs before borrowing.</p>
-<p class="cp-page-footer">CalcPro — estimates are informational and do not constitute a loan offer or financial advice.</p>
-</article></main></div><script>
+</section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article"><h2><strong>How to use the two calculations</strong></h2><h3><strong>1. Estimate a loan payment</strong></h3><p>Enter the proposed loan amount in dollars, the annual interest rate as a percentage, and the loan term in years. The payment calculation assumes regular monthly payments over the selected term. To evaluate costs beyond interest, select the closing-cost option when available, enter the fee amount and the appropriate dollar/percentage basis, and specify whether the fees are deducted from the loan proceeds or paid upfront. Review the calculation's labels before <strong>comparing offers:</strong> deducting fees from the proceeds is different from adding them to principal.</p><p>The key outputs are the estimated monthly payment, total of all scheduled payments, total interest, and the amortization schedule. Where a fee-adjusted APR is displayed, read it as an additional cost-comparison measure, not as the stated interest rate. A fixed-rate example gives a constant scheduled payment; actual contracts may impose additional fees or a different payment convention.</p><h3><strong>2. Estimate a maximum loan amount</strong></h3><p>For the borrowing-limit calculation, enter the home's current value, the outstanding first-mortgage balance, and the lender's acceptable loan-to-value ratio. This estimate subtracts the existing mortgage debt from the maximum combined housing debt allowed under that assumption. It is a capacity estimate, not the amount a lender has agreed to advance. Other liens, appraised value, income, credit profile, minimum-loan rules, and lender-specific underwriting can change the real limit.</p><h2><strong>What each result tells you</strong></h2><p>Monthly payment means the amount of principal plus interest due on the modeled home equity loan each month. It is additional to any existing first-mortgage payment and generally excludes property taxes, homeowners insurance, and other homeownership expenses.</p><p>Total of payments is the sum of scheduled payments over the term. Total interest equals that sum minus the modeled beginning principal, before any separately paid fees. A quoted APR may include certain finance charges and therefore should not be confused with the nominal interest rate. If closing costs are paid upfront, add them to your overall cash cost even though they are not part of the amortizing balance.</p><p>In the amortization schedule, each monthly payment is divided into interest charged on the outstanding balance and principal repaid. Early payments commonly contain more interest; later payments pay down more principal. A monthly table shows the payment-by-payment pattern, while a yearly summary helps compare accumulated interest, principal paid, and remaining balance.</p><h2><strong>Home equity, LTV, and borrowing capacity</strong></h2><p>Home equity is the property's current market value minus mortgages and other secured balances against it. A home equity loan normally uses the property as collateral and, if you retain an existing mortgage, is typically a second lien. Because the home secures the debt, missed payments can ultimately put the property at risk. Equity is not the same as cash that can automatically be borrowed.</p><h3><strong>The borrowing-limit formula</strong></h3><p>Estimated additional borrowing capacity = (home value × allowed combined loan-to-value ratio) − existing mortgage and other relevant secured balances. This is commonly described using combined loan-to-value (CLTV) because both the current mortgage and new home equity loan count. A negative result means no borrowing room under those assumptions; it does not mean the lender will provide a negative loan.</p><p>Example: A home worth $480,000 has an existing mortgage balance of $245,000. At an assumed 80% CLTV cap, total housing debt would be limited to $480,000 × 0.80 = $384,000. Subtracting $245,000 leaves an illustrative $139,000 of additional borrowing capacity. A lender may allow a smaller or larger CLTV, and may apply separate dollar caps or credit requirements.</p><p>The table below changes only the assumed lender CLTV limit while keeping the $480,000 home value and $245,000 existing balance unchanged.</p><div aria-label="APR comparison table 1" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>Assumed CLTV cap</strong></p></th><th scope="col"><p><strong>Maximum combined debt</strong></p></th><th scope="col"><p><strong>Estimated additional loan</strong></p></th></tr><tr><td><p>70%</p></td><td><p>$336,000</p></td><td><p>$91,000</p></td></tr><tr><td><p>75%</p></td><td><p>$360,000</p></td><td><p>$115,000</p></td></tr><tr><td><p>80%</p></td><td><p>$384,000</p></td><td><p>$139,000</p></td></tr><tr><td><p>85%</p></td><td><p>$408,000</p></td><td><p>$163,000</p></td></tr></tbody></table></div><p>These percentage levels are hypothetical comparison inputs, not a statement that any lender currently offers or approves each threshold. If other secured liens exist, deduct those as well.</p><h2><strong>How the monthly payment is calculated</strong></h2><p>For a fully amortizing fixed-rate loan, the standard monthly payment formula is M = P × r ÷ [1 − (1 + r)^(−n)]. Here M is the monthly principal-and-interest payment, P is the starting loan balance, r is the monthly interest rate (annual nominal rate divided by 12), and n is the number of monthly payments (years × 12). This assumes monthly compounding, a constant rate and payment, and payments at the end of each month.</p><p>For zero interest, the formula simplifies to M = P ÷ n. With a positive rate, the denominator accounts for interest on the declining unpaid balance. Because the interest charge is calculated from the prior balance, the principal portion gradually rises as the balance falls.</p><h3><strong>Worked example: a $120,000 home equity loan</strong></h3><p>Assume a $120,000 loan, a 7.50% fixed annual nominal rate, a 10-year term, no financed fees, and 120 monthly payments. The monthly rate is 0.075 ÷ 12 = 0.00625. Substitution gives M = $120,000 × 0.00625 ÷ [1 − (1.00625)^(−120)] = approximately $1,424.42.</p><p>Using full precision before the final rounding, scheduled payments total about $170,930.55, including about $50,930.55 in interest. The first month's interest is $120,000 × 0.00625 = $750.00, so roughly $674.42 of the first payment reduces principal. The new balance after that payment is approximately $119,325.58. A lender may round each actual payment to cents and adjust the last payment slightly.</p><h3><strong>Illustrative annual amortization</strong></h3><p>The following yearly schedule is independently calculated from the worked example using unrounded monthly payments. Interest and principal totals are rounded for display; a few cents of row-to-row difference can result from rounding.</p><div aria-label="APR comparison table 2" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>Year</strong></p></th><th scope="col"><p><strong>Interest paid</strong></p></th><th scope="col"><p><strong>Principal repaid</strong></p></th><th scope="col"><p><strong>Ending balance</strong></p></th></tr><tr><td><p>1</p></td><td><p>$8,715.92</p></td><td><p>$8,377.13</p></td><td><p>$111,622.87</p></td></tr><tr><td><p>2</p></td><td><p>$8,065.58</p></td><td><p>$9,027.47</p></td><td><p>$102,595.40</p></td></tr><tr><td><p>3</p></td><td><p>$7,364.76</p></td><td><p>$9,728.30</p></td><td><p>$92,867.10</p></td></tr><tr><td><p>4</p></td><td><p>$6,609.53</p></td><td><p>$10,483.53</p></td><td><p>$82,383.57</p></td></tr><tr><td><p>5</p></td><td><p>$5,795.66</p></td><td><p>$11,297.39</p></td><td><p>$71,086.18</p></td></tr><tr><td><p>6</p></td><td><p>$4,918.62</p></td><td><p>$12,174.44</p></td><td><p>$58,911.74</p></td></tr><tr><td><p>7</p></td><td><p>$3,973.48</p></td><td><p>$13,119.57</p></td><td><p>$45,792.17</p></td></tr><tr><td><p>8</p></td><td><p>$2,954.98</p></td><td><p>$14,138.08</p></td><td><p>$31,654.09</p></td></tr><tr><td><p>9</p></td><td><p>$1,857.40</p></td><td><p>$15,235.65</p></td><td><p>$16,418.44</p></td></tr><tr><td><p>10</p></td><td><p>$674.62</p></td><td><p>$16,418.44</p></td><td><p>$0.00</p></td></tr></tbody></table></div><p>Figure 1 illustrates why a constant payment does not imply constant interest. As the outstanding balance shrinks, less of each annual payment goes to interest and more reduces the debt.</p><figure class="cp-doc-figure"><img alt="how to fixed payment shift from interset to principal" class="cp-doc-image" decoding="async" loading="lazy" src="/assets/images/how-to-fixed-payment-shift-from-interset-to-principal.png" /><figcaption><em>Figure 1. Annual principal-and-interest split for the illustrative $120,000 loan; not a lender offer.</em></figcaption></figure><h2><strong>Closing costs: cash paid, proceeds received, and APR</strong></h2><p>Origination, appraisal, title, recording, and other closing charges can change the economics of a loan without changing its advertised interest rate. Ask for a written itemization of charges and any early-payoff or recapture provisions. A 'no closing cost' offer may trade visible fees for a different rate or contract terms; it should not be assumed free.</p><h3><strong>Three fee treatments are not interchangeable</strong></h3><p>Suppose the proposed principal is $120,000 and closing costs are $2,500. If you pay the fees separately at closing, you receive the full $120,000 in proceeds but spend $2,500 of other funds upfront. If the lender deducts $2,500 from the $120,000 disbursement, you receive $117,500 but still owe the original $120,000 principal. In both cases, at the same note rate and term, the scheduled principal-and-interest payment remains about $1,424.42.</p><p>A different arrangement, financing an extra $2,500 into the principal, would increase the starting balance to $122,500 and, at the same 7.50% rate over 10 years, increase the monthly payment to about $1,454.10. This third case is an educational comparison, not a claim that the calculator includes a separate 'add fees to principal' mode. Confirm exactly how your lender treats fees.</p><h3><strong>Interest rate versus annual percentage rate</strong></h3><p>The note interest rate determines the contractual interest charge on the unpaid principal. APR is a broader standardized annualized borrowing-cost measure that may include applicable charges; the precise inclusion rules depend on the loan and disclosures. A lender's APR can be higher than its note rate, especially when upfront costs are material or the repayment term is short. Compare like-for-like loan terms and fee treatment, rather than choosing solely by the smallest monthly payment.</p><h2><strong>How the loan term changes cost</strong></h2><p>The same loan amount and interest rate can have very different lifetime costs depending on the number of payments. A shorter term generally requires a higher monthly payment but pays less cumulative interest; a longer term provides a lower scheduled payment while keeping debt outstanding longer. These are illustrative fixed-rate amortization results for $120,000 at 7.50%, excluding fees.</p><div aria-label="APR comparison table 3" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>Term (years)</strong></p></th><th scope="col"><p><strong>Monthly payment</strong></p></th><th scope="col"><p><strong>Total interest</strong></p></th></tr><tr><td><p>5</p></td><td><p>$2,404.55</p></td><td><p>$24,273.23</p></td></tr><tr><td><p>10</p></td><td><p>$1,424.42</p></td><td><p>$50,930.55</p></td></tr><tr><td><p>15</p></td><td><p>$1,112.41</p></td><td><p>$80,234.67</p></td></tr><tr><td><p>20</p></td><td><p>$966.71</p></td><td><p>$112,010.84</p></td></tr></tbody></table></div><p>Consider affordability alongside the total cost. A short loan that fits only in an optimistic budget may create greater risk than a more manageable payment. Conversely, stretching repayment to lower the monthly figure can be expensive over time. The first-mortgage payment and all other household expenses remain separate.</p><h2><strong>Home equity loan versus other borrowing options</strong></h2><h3><strong>Home equity loan</strong></h3><p>A home equity loan usually provides a single lump sum and a set repayment schedule, often at a fixed rate. It can suit an expense with a known upfront cost when a predictable payment matters. The trade-off is borrowing the full amount immediately and pledging the home as security.</p><h3><strong>Home equity line of credit (HELOC)</strong></h3><p>A HELOC permits multiple draws against an approved line and commonly carries a variable rate. It can better match phased expenses, but the payment can change as rates or balances change, and some contracts have separate draw and repayment periods. A HELOC is not equivalent to the fixed-payment formula above.</p><h3><strong>Cash-out refinance</strong></h3><p>Cash-out refinancing generally replaces the existing first mortgage with a larger loan and pays out eligible equity as cash. It may be useful when replacing the first mortgage is attractive overall. If the existing mortgage has a favorable rate, however, refinancing the entire first-mortgage balance at a higher current rate can offset the benefit of cash proceeds. Compare all closing costs and the full financing horizon.</p><h3><strong>Unsecured personal loan or other alternatives</strong></h3><p>An unsecured loan does not directly pledge the home, but rates, terms, and available amounts may differ substantially. When the goal is debt consolidation, evaluate repayment behavior and total cost rather than assuming lower monthly payments automatically reduce financial risk. For education expenses, compare any available education-specific financing first.</p><h2><strong>Qualification, risk, and practical limitations</strong></h2><p>A lender may consider appraisal, combined liens, loan-to-value or CLTV, credit history, debt-to-income ratio, current income, employment, property condition, and the property's title. There is no single nationwide credit-score threshold, universal CLTV allowance, or guaranteed maximum loan size for all home equity loans. The lender's actual underwriting and signed offer control.</p><p>Your home's value can fall, reducing equity while the contractual loan balance remains. A second mortgage also adds a separate monthly obligation. Missed payments can produce fees, credit damage, and ultimately foreclosure. Before committing, test the household budget for an income disruption and for the combined first- and second-mortgage payments.</p><p>This calculator's payment model assumes a constant interest rate and ordinary monthly amortization. It does not independently establish eligibility, predict property appreciation, model adjustable-rate resets, calculate taxes or insurance, or replace a lender's disclosures. If loan fees, promotional pricing, balloon amounts, prepayment provisions, or irregular payments apply, use the actual agreement to compare costs.</p><h2><strong>Is home equity loan interest tax deductible?</strong></h2><p>For U.S. federal income-tax purposes, interest on home equity debt is not automatically deductible merely because the home secures it. The IRS says interest may qualify as home mortgage interest when loan proceeds are used to buy, build, or substantially improve the qualified home securing the debt, subject to itemization, indebtedness limits, and other requirements. Borrowing to pay personal expenses, such as credit-card balances, does not qualify on that basis. Tax treatment depends on the facts, loan dates, and applicable tax year; consult current IRS guidance or a tax professional rather than relying on the calculator for a deduction.</p><section class="cp-accordion-section cp-accordion-faq" aria-labelledby="cp-apr-faq-section-title"><h2 class="cp-doc-faq-heading" id="cp-apr-faq-section-title"><strong>Questions borrowers frequently ask</strong></h2><div class="cp-accordion-list"><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-1-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-1-panel"><h3 class="cp-accordion-question-text">Is the home equity loan payment included in my existing mortgage payment?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-1-panel" role="region" aria-labelledby="cp-apr-faq-1-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">Generally no. The modeled home equity loan payment is a new payment obligation in addition to the existing mortgage, unless your actual lending arrangement explicitly consolidates the debts.</p></div></div></div></div><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-2-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-2-panel"><h3 class="cp-accordion-question-text">What if the borrowing-limit formula gives zero or less?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-2-panel" role="region" aria-labelledby="cp-apr-faq-2-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">Under the chosen value, lien balances, and CLTV cap, there is no modeled additional capacity. Paying down secured debt or obtaining a different appraisal or permitted CLTV could change the calculation, but approval is not guaranteed.</p></div></div></div></div><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-3-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-3-panel"><h3 class="cp-accordion-question-text">Can I use the entire value of my home's equity?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-3-panel" role="region" aria-labelledby="cp-apr-faq-3-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">Usually not. Lenders generally require an equity cushion and separately evaluate your ability to repay; full theoretical equity and approved borrowing capacity are different amounts.</p></div></div></div></div><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-4-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-4-panel"><h3 class="cp-accordion-question-text">Does paying closing costs upfront always make a loan cheaper?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-4-panel" role="region" aria-labelledby="cp-apr-faq-4-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">Not necessarily. Compare the same note rate, points, charges, net proceeds, APR, and expected holding period. A lower upfront fee can be offset by a higher rate or another condition. Review lender documents rather than choosing by one fee line.</p></div></div></div></div></div></section><section class="cp-accordion-section cp-accordion-sources" aria-label="Sources and methodology"><div class="cp-accordion-list"><div class="cp-accordion-item" data-open="false"><h2 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-sources-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-sources-panel"><h2 class="cp-accordion-question-text">Sources and further reading</h2><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h2><div class="cp-accordion-panel" id="cp-apr-sources-panel" role="region" aria-labelledby="cp-apr-sources-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-source"><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-loan-en-106/">Consumer Financial Protection Bureau: What is a home equity loan?</a></p><p class="cp-doc-source"><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-heloc-en-247/">Consumer Financial Protection Bureau: Home equity loan versus HELOC</a></p><p class="cp-doc-source"><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-mortgage-interest-rate-and-an-apr-en-135/">Consumer Financial Protection Bureau: Mortgage interest rate and APR</a></p><p class="cp-doc-source"><a href="https://www.irs.gov/faqs/itemized-deductions-standard-deduction/real-estate-taxes-mortgage-interest-points-other-property-expenses/real-estate-taxes-mortgage-interest-points-other-property-expenses-2">Internal Revenue Service: Home equity loan interest deductibility</a></p><p>Editorial reference check: October 31, 2026. U.S.-focused educational explanation; illustrative values are not current market offers or individualized financial or tax advice.</p></div></div></div></div></div></section></article>
+</main></div><script>
 
 (() => {
   'use strict';
@@ -412,90 +387,6 @@
   toggleCosts();recalcPayment();recalcCapacity();
 })();
 
-</script><script data-calcpro-latest-result>
-(function () {
-  var toolRoot = document.querySelector('.cp-tool-area') || document.querySelector('main') || document.body;
-  var forms = Array.prototype.slice.call(toolRoot.querySelectorAll('form'));
-  if (forms.length < 2) return;
-
-  var selector = '[id*="result"], [class*="result"], [id*="output"], [class*="output"], [id*="total"], [class*="total"], [id*="summary"], [class*="summary"], [data-result], [data-re-results], [data-cp-surface-result]';
-  var candidates = Array.prototype.slice.call(toolRoot.querySelectorAll(selector));
-  var panels = candidates.filter(function (node) {
-    return !candidates.some(function (other) { return other !== node && other.contains(node); });
-  });
-  var activeOwner = null;
-
-  function namesOf(node) {
-    var names = [node.id].concat(Array.prototype.slice.call(node.classList || []));
-    return names.map(function (name) {
-      return String(name).toLowerCase().replace(/[-_](form|result|results|output|outputs|total|totals|summary|summaries)([-_].*)?$/, '');
-    }).filter(Boolean);
-  }
-
-  function pairedForm(panel) {
-    var names = namesOf(panel);
-    var matches = forms.filter(function (form) {
-      return namesOf(form).some(function (name) { return names.indexOf(name) !== -1; });
-    });
-    return matches.length === 1 ? matches[0] : null;
-  }
-
-  function ownerOf(node) {
-    if (node.matches('form')) return node;
-    var form = node.closest('form') || pairedForm(node);
-    if (form) return form;
-    for (var current = node; current && current !== toolRoot; current = current.parentElement) {
-      var formCount = (current.matches('form') ? 1 : 0) + current.querySelectorAll('form').length;
-      if (formCount === 1 && panels.some(function (panel) { return current === panel || current.contains(panel); })) return current.querySelector('form') || current;
-    }
-    return node.closest('section') || node;
-  }
-
-  function keepOnly(owner, showActive) {
-    panels.forEach(function (panel) {
-      var isActive = ownerOf(panel) === owner;
-      if (!isActive) panel.hidden = true;
-      else if (showActive) panel.hidden = false;
-    });
-  }
-
-  function activate(owner) {
-    if (!owner) return;
-    activeOwner = owner;
-    keepOnly(owner, false);
-  }
-
-  toolRoot.addEventListener('submit', function (event) {
-    var form = event.target;
-    if (form instanceof HTMLFormElement) activate(ownerOf(form));
-  }, true);
-
-  toolRoot.addEventListener('input', function (event) {
-    var form = event.target.closest('form');
-    if (form) activeOwner = ownerOf(form);
-  }, true);
-
-  toolRoot.addEventListener('click', function (event) {
-    var button = event.target.closest('button');
-    var form = button && button.closest('form');
-    if (!form) return;
-    var label = [button.id, button.textContent, button.getAttribute('aria-label') || ''].join(' ').toLowerCase();
-    if (/\b(clear|reset)\b/.test(label) || button.type === 'reset') activeOwner = null;
-    else if (button.type === 'submit' || /\b(calculate|compute|roll|start|encode|decode|convert|generate|run|solve|estimate)\b/.test(label)) activate(ownerOf(form));
-  }, true);
-
-  var observer = new MutationObserver(function (records) {
-    records.forEach(function (record) {
-      var panel = panels.find(function (item) { return item === record.target || item.contains(record.target); });
-      if (!panel || !activeOwner || ownerOf(panel) !== activeOwner) return;
-      if (record.type === 'attributes' && panel.hidden) return;
-      keepOnly(activeOwner, true);
-    });
-  });
-  panels.forEach(function (panel) {
-    observer.observe(panel, {attributes: true, attributeFilter: ['hidden'], childList: true, characterData: true, subtree: true});
-  });
-})();
 </script>
 <script defer src="/assets/js/data.js"></script>
 <script defer src="/assets/js/style.js?v=20261117-2"></script>

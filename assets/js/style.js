@@ -140,6 +140,7 @@
           button.id === 'calcpro-age-save' || button.id === 'calcpro-annuity-save' ||
           button.id === 'calcpro-anorexic-save' ||
           button.classList.contains('calcpro-annuity-save') ||
+          button.closest('.cp-accordion-trigger') ||
           button.closest('.calcpro-apr')) return;
 
       var text = button.textContent.replace(/\s+/g, ' ').trim();
@@ -389,6 +390,7 @@
   }
 
   function isSaveAction(button) {
+    if (button.closest('.cp-accordion-trigger')) return false;
     var details = [
       button.textContent || '',
       button.value || '',
@@ -761,12 +763,15 @@
         return other !== candidate && other.contains(candidate);
       });
     });
-    if (!topLevel.length) return;
-
     topLevel.sort(function (a, b) {
       return a.getBoundingClientRect().top - b.getBoundingClientRect().top;
     });
-    var target = topLevel[0];
+    var targetId = source.getAttribute('data-result-target');
+    var preferredTarget = targetId ? document.getElementById(targetId) : null;
+    var target = preferredTarget && scope.contains(preferredTarget) && isVisible(preferredTarget)
+      ? preferredTarget
+      : topLevel[0];
+    if (!target) return;
     var behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
     target.scrollIntoView({ behavior: behavior, block: 'start' });
   }

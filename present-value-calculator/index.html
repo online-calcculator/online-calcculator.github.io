@@ -14,10 +14,10 @@
   <link rel="stylesheet" href="/assets/css/style.css?v=20261117-2" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css" crossorigin="anonymous" data-n-g=""> 
-  <!--ogtags-->
-  <!--schema--><style>
+  <title>Present Value Calculator: Future Money and Periodic Payments</title><meta name="title" content="Present Value Calculator: Future Money and Periodic Payments"><meta name="description" content="Calculate what a future amount or a series of equal deposits is worth today. Learn discounting, payment timing, formulas, and result meanings."><link rel="canonical" href="https://www.calculator.net/present-value-calculator.html/"><meta property="og:type" content="website"><meta property="og:url" content="https://www.calculator.net/present-value-calculator.html/"><meta property="og:title" content="Present Value Calculator: Future Money and Periodic Payments"><meta property="og:description" content="Calculate what a future amount or a series of equal deposits is worth today. Learn discounting, payment timing, formulas, and result meanings."><meta property="og:site_name" content="Present Value Calculator: Future Money and Periodic Payments"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://www.calculator.net/present-value-calculator.html/"><meta name="twitter:title" content="Present Value Calculator: Future Money and Periodic Payments"><meta name="twitter:description" content="Calculate what a future amount or a series of equal deposits is worth today. Learn discounting, payment timing, formulas, and result meanings.">
 
-/* CalcPro Present Value Calculator: all styles scoped to this component. */
+  <!--schema-->
+<style>
 .calcpro-pv{--calcpro-pv-blue:#356a9a;--calcpro-pv-green:#4d8525;--calcpro-pv-principal:#2b7ddb;--calcpro-pv-interest:#87bd22;--calcpro-pv-line:#ccc;max-width:100%;font-family:Arial,Helvetica,sans-serif;color:#111;font-size:14px;line-height:1.4}
 .calcpro-pv *{box-sizing:border-box}
 .calcpro-pv button,.calcpro-pv input{font:inherit}
@@ -25,13 +25,13 @@
 .calcpro-pv .calcpro-pv-instruction{display:flex;align-items:center;justify-content:center;gap:14px;min-height:37px;background:var(--calcpro-pv-blue);color:white;padding:6px 11px;margin:0 0 15px;text-align:center}
 .calcpro-pv .calcpro-pv-instruction-icon{flex:none;background:#fff;color:var(--calcpro-pv-blue);border-radius:50%;height:22px;width:22px;line-height:22px;font-size:15px;font-weight:bold}
 .calcpro-pv .calcpro-pv-block{margin:0 0 28px}
-.calcpro-pv .calcpro-pv-section-title{font-size:19px;color:#125217;font-weight:700;line-height:1.22;margin:0 0 5px}
+.calcpro-pv .calcpro-pv-section-title{font-size:22px;color:#125217;font-weight:700;line-height:1.22;margin:0 0 5px}
 .calcpro-pv .calcpro-pv-two-column{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
 .calcpro-pv .calcpro-pv-panel{background:#eee;border:1px solid #c9c9c9;padding:9px 11px 10px;min-width:0}
 .calcpro-pv .calcpro-pv-input-line{display:grid;grid-template-columns:minmax(0,1fr) 116px;align-items:center;gap:6px;margin:0 0 6px}
-.calcpro-pv .calcpro-pv-input-line>label{font-size:14px;white-space:nowrap}
+.calcpro-pv .calcpro-pv-input-line>label{font-size:16px;white-space:nowrap}
 .calcpro-pv .calcpro-pv-number-wrap{position:relative;display:block;min-width:0}
-.calcpro-pv .calcpro-pv-number-wrap input{width:100%;height:29px;padding:3px 6px;background:#fff;border:1px solid #2b6298;border-radius:1px;box-shadow:inset 0 0 1px #a9b5c2;font-size:14px;color:#111;font-variant-numeric:tabular-nums}
+.calcpro-pv .calcpro-pv-number-wrap input{width:100%;height:30px;padding:3px 6px;background:#fff;border:1px solid #125217;border-radius:1px;box-shadow:1px 1px 2px #666;font-size:16px;color:#111;font-variant-numeric:tabular-nums}
 .calcpro-pv .calcpro-pv-number-wrap input:focus{outline:2px solid #9dbfe0;outline-offset:0}
 .calcpro-pv .calcpro-pv-number-wrap input[aria-invalid="true"]{border:2px solid #b43232}
 .calcpro-pv .calcpro-pv-number-wrap.calcpro-pv-prefix input{padding-left:16px}
@@ -43,14 +43,14 @@
 .calcpro-pv .calcpro-pv-pmt-wrap>.calcpro-pv-number-wrap{flex:1}
 .calcpro-pv .calcpro-pv-per-period{font-size:12px;white-space:nowrap}
 .calcpro-pv .calcpro-pv-pmt-line{grid-template-columns:minmax(0,1fr) 155px}
-.calcpro-pv .calcpro-pv-radio-row{margin:12px 1px 10px;line-height:1.6}
+.calcpro-pv .calcpro-pv-radio-row{margin:12px 1px 10px;line-height:1.6;font-size:16px;}
 .calcpro-pv .calcpro-pv-radio-option{display:inline-flex;align-items:center;gap:4px;margin-left:7px;white-space:nowrap;cursor:pointer}
 .calcpro-pv .calcpro-pv-radio-option input{height:16px;width:16px;margin:0;accent-color:#326a99}
 .calcpro-pv .calcpro-pv-button-row{display:flex;justify-content:center;gap:6px;margin-top:10px}
-.calcpro-pv .calcpro-pv-calculate{background:var(--calcpro-pv-green);border:1px solid #478022;color:white;font-weight:700;min-height:34px;padding:5px 10px 5px 12px}
+.calcpro-pv .calcpro-pv-calculate{background:var(--calcpro-pv-green);border:1px solid #125217;color:white;font-weight:700;font-size:19px; min-height:40px;padding:5px 10px 5px 12px}
 .calcpro-pv .calcpro-pv-calculate:hover{background:#376c15}
 .calcpro-pv .calcpro-pv-go-icon{display:inline-grid;place-items:center;vertical-align:middle;margin-left:7px;background:#a8ce86;color:#fff;border-radius:50%;font-size:10px;height:18px;width:18px}
-.calcpro-pv .calcpro-pv-clear{background:#a9a9a9;color:#fff;border:1px solid #999;min-height:34px;padding:5px 10px}
+.calcpro-pv .calcpro-pv-clear{background:#a9a9a9;color:#fff;border:1px solid #999;min-height:40px;font-size:19px;padding:5px 10px}
 .calcpro-pv .calcpro-pv-clear:hover{background:#858585}
 .calcpro-pv .calcpro-pv-error{margin-top:10px;padding:7px 9px;background:#fff3f2;border-left:3px solid #b43232;color:#912323;font-size:13px}
 .calcpro-pv [hidden]{display:none!important}
@@ -59,9 +59,9 @@
 .calcpro-pv .calcpro-pv-save{display:flex;align-items:center;justify-content:center;gap:3px;background:transparent;border:1px solid transparent;color:#fff;font-size:10px;font-weight:400;min-height:26px;padding:2px 3px}
 .calcpro-pv .calcpro-pv-save:hover,.calcpro-pv .calcpro-pv-save:focus-visible{border-color:#e4efda;background:#3f701c}
 .calcpro-pv .calcpro-pv-save svg{width:15px;height:15px;fill:currentColor}
-.calcpro-pv .calcpro-pv-result-major{font-size:19px;line-height:1.45;margin:3px 0}
+.calcpro-pv .calcpro-pv-result-major{font-size:22px;line-height:1.45;margin:3px 0}
 .calcpro-pv .calcpro-pv-result-major strong{color:green;font-weight:700}
-.calcpro-pv .calcpro-pv-summary-table{border-collapse:separate;border-spacing:0 2px;width:100%;margin:7px 0 3px;font-size:13px;font-variant-numeric:tabular-nums}
+.calcpro-pv .calcpro-pv-summary-table{border-collapse:separate;border-spacing:0 2px;width:100%;margin:7px 0 3px;font-size:16px;font-variant-numeric:tabular-nums}
 .calcpro-pv .calcpro-pv-summary-table td{padding:1px 5px;background:#ededed;line-height:1.25}
 .calcpro-pv .calcpro-pv-summary-table td:last-child{text-align:right;white-space:nowrap}
 .calcpro-pv .calcpro-pv-donut{display:block;margin:3px auto 0;max-width:100%;height:auto;width:235px}
@@ -70,8 +70,8 @@
 .calcpro-pv .calcpro-pv-schedule-heading{font-size:16px;line-height:1.2;margin:3px 0 7px;color:#111;font-weight:bold}
 .calcpro-pv .calcpro-pv-schedule-layout{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr);gap:16px;align-items:start}
 .calcpro-pv .calcpro-pv-table-scroll{max-width:100%;overflow:auto;max-height:650px}
-.calcpro-pv .calcpro-pv-schedule-table{border-collapse:collapse;font-size:13px;width:100%;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
-.calcpro-pv .calcpro-pv-schedule-table th{background:var(--calcpro-pv-blue);color:white;font-weight:bold;padding:3px 5px;text-align:right;border:1px solid #e2e2e2}
+.calcpro-pv .calcpro-pv-schedule-table{border-collapse:collapse;font-size:16px;width:100%;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.calcpro-pv .calcpro-pv-schedule-table th{background:#125217;color:white;font-weight:bold;padding:3px 5px;text-align:right;border:1px solid #e2e2e2}
 .calcpro-pv .calcpro-pv-schedule-table th:first-child{text-align:center}
 .calcpro-pv .calcpro-pv-schedule-table td{padding:2px 5px;border:1px solid #d0d0d0;line-height:1.27}
 .calcpro-pv .calcpro-pv-schedule-table td:first-child{text-align:center}
@@ -93,9 +93,10 @@
 @media print{.calcpro-pv .calcpro-pv-button-row,.calcpro-pv .calcpro-pv-save,.calcpro-pv .calcpro-pv-saved-details{display:none!important}.calcpro-pv .calcpro-pv-table-scroll{max-height:none;overflow:visible}.calcpro-pv .calcpro-pv-schedule-layout,.calcpro-pv .calcpro-pv-two-column{break-inside:avoid}}
 
 </style>
-</head><body><div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / <a href="https://calpro.com/financial-calculator/">Financial</a> / Present Value Calculator</nav><h1 class="cp-page-title">Present Value Calculator</h1><p class="cp-intro">Calculate the present value of a future lump sum or a series of periodic deposits, with results, charts and a detailed balance schedule.</p><section aria-label="Calculator" class="cp-tool-area">
+</head>
+<body>
+<div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / <a href="https://calpro.com/financial-calculator/">Financial</a> / Present Value Calculator</nav><h1 class="cp-page-title">Present Value Calculator</h1><p class="cp-intro">Present value (PV) is the amount today that is financially equivalent to a future amount or a series of future payments at a specified discount rate. Use this calculator to value either one future sum or equal, regularly spaced deposits. The discount rate and timing determine the answer: a dollar received sooner generally has a higher present value when the discount rate is positive.</p><section aria-label="Calculator" class="cp-tool-area">
 <div class="calcpro-pv" id="calcpro-pv-root">
-  <div class="calcpro-pv-instruction"><span class="calcpro-pv-instruction-icon" aria-hidden="true">▼</span><span>Modify the values and click the Calculate button to use</span></div>
   <section class="calcpro-pv-block" aria-labelledby="calcpro-pv-future-title">
     <h2 class="calcpro-pv-section-title" id="calcpro-pv-future-title">Present Value of Future Money</h2>
     <div class="calcpro-pv-two-column">
@@ -145,33 +146,8 @@
   </section>
   <details class="calcpro-pv-saved-details" id="calcpro-pv-saved-details"><summary>Saved calculations (<span id="calcpro-pv-saved-count">0</span>)</summary><div id="calcpro-pv-saved-list"><p class="calcpro-pv-saved-empty">No calculations have been saved in this browser.</p></div></details>
 </div>
-</section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article">
-<h2>How to Use the Present Value Calculator</h2>
-<p>Use the <strong>Present Value of Future Money</strong> section when you know the value of a single future payment. Enter its future amount (FV), the number of compounding periods (N), and the interest or discount rate per period (I/Y), then select <strong>Calculate</strong>. The result shows what that future amount is worth today and the difference between the future amount and its present value.</p>
-<p>Use <strong>Present Value of Periodical Deposits</strong> for equal deposits made every period. Enter N, the rate per period, and the payment (PMT). Choose <strong>beginning</strong> for deposits made at the start of each period (annuity due) or <strong>end</strong> for deposits made at the end (ordinary annuity). The calculator displays present value, future value, deposits, earned interest, a breakdown chart, and a period-by-period schedule.</p>
-<h2>Present Value Formulas</h2>
-<h3>Single Future Amount</h3>
-<p>The present value of a single future cash amount uses the formula <strong>PV = FV / (1 + r)<sup>N</sup></strong>, where r is the interest rate <em>per period</em> as a decimal and N is the number of periods. Total interest is <strong>FV − PV</strong>. For a $1,000 payment 10 periods in the future at 6% per period, PV = $1,000 / 1.06<sup>10</sup> = <strong>$558.39</strong>. Total interest is $441.61.</p>
-<h3>Equal Periodic Deposits</h3>
-<p>For payments at the <strong>end</strong> of each period, the present value of an ordinary annuity is <strong>PV = PMT × [1 − (1 + r)<sup>−N</sup>] / r</strong>. Its future value is <strong>FV = PMT × [(1 + r)<sup>N</sup> − 1] / r</strong>. When payments are made at the <strong>beginning</strong> of the period, multiply both values by <strong>(1 + r)</strong>. If the rate is zero, both present and future value equal <strong>PMT × N</strong>.</p>
-<p>For 10 deposits of $100 at the <em>end</em> of each period, earning 6% per period, the present value is <strong>$736.01</strong>. The deposits total $1,000.00 and grow to a future value of <strong>$1,318.08</strong>, which includes $318.08 of interest. With deposits at the beginning, each payment compounds one extra period.</p>
-<h2>Understanding the Schedule and Charts</h2>
-<p>The schedule lists the cumulative amount deposited, cumulative interest, and balance after each period. The chart separates accumulated deposits from interest when interest is positive. With a negative interest rate, it instead distinguishes the remaining balance from the loss; a negative rate reduces the future balance. Figures are calculated using unrounded values, then shown to two decimal places. Small differences of a cent can arise when individually rounded rows are added together.</p>
-<h2>Frequently Asked Questions</h2>
-<h3>Is I/Y an annual rate?</h3>
-<p>It is the rate for <strong>each period</strong>. If N represents years, use an annual rate. If N represents months and interest compounds monthly, use the effective monthly rate. For a nominal annual rate compounded monthly, divide the nominal rate by 12; for an effective annual rate, use (1 + annual rate)<sup>1/12</sup> − 1.</p>
-<h3>What is the difference between present value and net present value?</h3>
-<p>Present value discounts one future payment or a defined series of payments to today. Net present value (NPV) adds the discounted values of all relevant inflows and outflows, including any initial investment, to assess a project or investment.</p>
-<h3>How does deposit timing affect present value?</h3>
-<p>A payment made at the beginning of a period earns or is discounted over one additional period compared with an end-of-period payment. At a positive rate, an annuity due has a higher present and future value than an otherwise identical ordinary annuity.</p>
-<h3>Can I use a zero or negative rate?</h3>
-<p>Yes. A 0% rate reduces the calculation to a sum of the payments. Rates between −100% and 0% are also supported, allowing you to explore declining balances, although such rates may not reflect typical savings products.</p>
-<h3>Can I save or print a calculation?</h3>
-<p>Use a <strong>save</strong> control beside a result to store it in this browser, then open the Saved calculations section to reload or delete it. You can also use your browser's Print command to print the page or save it as a PDF. Browser-local saves do not automatically synchronize across devices.</p>
-<h2>Further Reading</h2>
-<p>For related concepts, see the <a href="https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator" target="_blank" rel="noopener noreferrer">U.S. Securities and Exchange Commission compound interest calculator</a> and the <a href="https://www.calculator.net/present-value-calculator.html" target="_blank" rel="noopener noreferrer">reference present value calculator</a>. Results are educational estimates, not investment advice.</p>
-<p class="cp-page-footer">CalcPro — calculations are for informational and educational use; actual investment returns and fees can differ.</p>
-</article></main></div><script>
+</section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article"><h2><strong>How to Use the Present Value Calculator</strong></h2><h3><strong>Mode 1: Present Value of Future Money</strong></h3><p>Enter Future Value (FV), Number of Periods (N), and Interest Rate (I/Y). Use FV for the one amount due at the end of the stated number of periods, not a series of payments. The result reports Present Value and Total Interest. For consistent math, each period in N must match one compounding period of the rate you enter.</p><h3><strong>Mode 2: Present Value of Periodical Deposits</strong></h3><p>Enter Number of Periods (N), Interest Rate (I/Y), and Periodic Deposit (PMT). Then specify whether each deposit is made at the beginning or the end of each compound period. This <strong>choice matters: </strong>beginning-of-period deposits have one extra compounding period, so they generally have a higher present and future value when the interest rate is positive. The calculator shows Present Value, Future Value (FV), Total Principal, Total Interest, and a period-by-period Schedule.</p><p><strong>Quick check: </strong>If payments occur monthly, use the number of months and a compatible monthly rate; if payments occur annually, use years and an annual per-period rate. The interface shown on the comparison page does not separately ask for compounding frequency or fees. Convert a quoted annual rate only after identifying whether it is nominal or effective.</p><h2><strong>Why Money Has a Present Value</strong></h2><p>The time value of money means a sum available now can potentially earn a return before a later date.<strong> Discounting reverses compounding:</strong> instead of asking how much today's money will become, it asks how much would need to be invested today to reach a specified future amount. The interest or discount rate represents the assumed growth rate, required return, or other opportunity-cost benchmark selected for the calculation.</p><p>Present value is a valuation under assumptions, not a prediction of a market price. A higher positive discount rate lowers the present value of a fixed future receipt; a longer wait also lowers it. For a series of receipts, discount each payment according to how far in the future it occurs, then add the discounted amounts.</p><h2><strong>Present Value of One Future Amount</strong></h2><p class="formula"><strong>Formula:</strong> PV = FV ÷ (1 + i)^N</p><p>Here, PV is the value today; FV is the single future amount; i is the interest rate per compounding period expressed as a decimal (6% = 0.06); and N is the number of those periods. The term (1 + i)^N is the compound-growth factor. Dividing FV by that factor moves the money backward to today.</p><h3><strong>Worked example: $1,000 received in 10 periods</strong></h3><p>Suppose the future payment is $1,000, the interest rate is 6% per period, and the waiting period is 10 periods.<strong> Substitute the values:</strong> PV = $1,000 ÷ (1.06)^10 = $558.3948…, or $558.39 to the nearest cent. Under this assumed constant rate, $558.39 today would grow to approximately $1,000 after 10 periods.</p><p>The difference, $1,000 − $558.3948… = $441.61, is the compound growth between the modeled present amount and its future amount. It is not a separate fee or a guaranteed profit. Using rounded PV values in a reverse check may produce a difference of a few cents.</p><h2><strong>Present Value of Repeated Deposits</strong></h2><p>A level-payment annuity is a fixed amount deposited or paid once every equal-length period for a fixed number of periods. The present value of the series is the sum of each individual payment after discounting it to time zero. For deposits at the end of each period (an ordinary annuity), the first payment is one period away; for deposits at the beginning (an annuity due), the first is immediate.</p><h3><strong>Deposits at the end of each period</strong></h3><p class="formula"><strong>Formula: </strong>PV_end = PMT × [1 − (1 + i)^(−N)] ÷ i, for i ≠ 0.</p><p>PMT is the equal deposit in each period, i is the per-period rate, and N is the number of deposits. The bracketed factor is the sum of N discount factors: 1/(1+i) + 1/(1+i)^2 + … + 1/(1+i)^N. This is why later deposits contribute less to present value when i is positive.</p><p><strong>Example:</strong> Deposit $100 at the end of each of 10 periods, with a 6% per-period interest rate. PV_end = $100 × [1 − (1.06)^(−10)] ÷ 0.06 = $736.0087…, or $736.01. Although total deposits equal $1,000, their present value is smaller because most deposits take place later.</p><h3><strong>Deposits at the beginning of each period</strong></h3><p><strong>Formula:</strong> PV_begin = PV_end × (1 + i). All N payments are shifted one period earlier, which removes one period of discounting from each. With the same 10 deposits of $100 at 6%, PV_begin = $736.0087… × 1.06 = $780.1692…, or $780.17. The beginning-of-period choice increases the present value by $44.16 in this example.</p><p><strong>The future-value formulas follow the same timing rule: </strong>FV_end = PMT × [(1+i)^N − 1] ÷ i, and FV_begin = FV_end × (1+i), for i ≠ 0. For these examples, the end-of-period future value is $1,318.08 and the beginning-of-period future value is $1,397.16, measured at the end of period 10. Both calculations assume that all deposits are made and the same rate is earned in each period.</p><h3><strong>Visual guide: payment dates change the valuation</strong></h3><figure class="cp-doc-figure"><img alt="Present Value of Repeated Deposits Visual guide: payment dates change the valuation" class="cp-doc-image" decoding="async" loading="lazy" src="/assets/images/present-value-of-repeated-deposits-visual-guide-payment-dates-change-the-valuation.png" /><figcaption><em>Figure 1. Original five-period illustration of five $100 payments. End-of-period deposits occur at t = 1 through 5; beginning-of-period deposits at t = 0 through 4. This timing diagram is separate from the 10-period numeric example.</em></figcaption></figure><h2><strong>Understanding the Calculator Results</strong></h2><p>In the future-money mode, Present Value is the discounted worth of the single future amount. Total Interest is the difference between that future sum and its modeled present value. In the deposit mode, Present Value is the value today of all planned deposits, while Future Value is their accumulated balance at the end of the final period under the stated rate and timing.</p><p>Total Principal is the sum of the deposits without growth (PMT × N). Total Interest is Future Value minus Total Principal, not the difference between Future Value and Present Value. The two modes use the same label for related but different comparisons, so read it together with the mode and displayed fields.</p><p>The Schedule illustrates how a deposit plan accumulates. Deposits are cumulative contributions through each period, Interest is the growth credited during that period, and End Balance is the accumulated amount after applicable interest and deposit. These figures are conditional, formula-based projections, not a promise of investment returns.</p><h3><strong>Illustrative schedule: 10 end-of-period deposits</strong></h3><p><strong>Assumptions: </strong>$100 deposited at each period end, 6% growth during each period, 10 periods, no fees or withdrawals. Interest on the previous balance is computed before the new end-of-period deposit. Monetary figures below are rounded for display from unrounded calculations.</p><div aria-label="APR comparison table 1" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>Period</strong></p></th><th scope="col"><p><strong>Total Deposits</strong></p></th><th scope="col"><p><strong>Period Interest</strong></p></th><th scope="col"><p><strong>End Balance</strong></p></th></tr><tr><td><p>1</p></td><td><p>$100.00</p></td><td><p>$0.00</p></td><td><p>$100.00</p></td></tr><tr><td><p>2</p></td><td><p>$200.00</p></td><td><p>$6.00</p></td><td><p>$206.00</p></td></tr><tr><td><p>3</p></td><td><p>$300.00</p></td><td><p>$12.36</p></td><td><p>$318.36</p></td></tr><tr><td><p>4</p></td><td><p>$400.00</p></td><td><p>$19.10</p></td><td><p>$437.46</p></td></tr><tr><td><p>5</p></td><td><p>$500.00</p></td><td><p>$26.25</p></td><td><p>$563.71</p></td></tr><tr><td><p>6</p></td><td><p>$600.00</p></td><td><p>$33.82</p></td><td><p>$697.53</p></td></tr><tr><td><p>7</p></td><td><p>$700.00</p></td><td><p>$41.85</p></td><td><p>$839.38</p></td></tr><tr><td><p>8</p></td><td><p>$800.00</p></td><td><p>$50.36</p></td><td><p>$989.75</p></td></tr><tr><td><p>9</p></td><td><p>$900.00</p></td><td><p>$59.38</p></td><td><p>$1,149.13</p></td></tr><tr><td><p>10</p></td><td><p>$1,000.00</p></td><td><p>$68.95</p></td><td><p>$1,318.08</p></td></tr></tbody></table></div><p>At period 10, the modeled End Balance is $1,318.08, consisting of $1,000 in contributions and $318.08 in accumulated interest. Its time-zero equivalent, discounted at 6% for 10 periods under the specified deposit timing, is $736.01. If deposits are instead made at the beginning, the first deposit earns interest immediately within the first period and the full schedule changes.</p><h2><strong>PV, Future Value, and Net Present Value Are Different</strong></h2><p>Future value (FV) moves an amount forward through compounding; present value (PV) moves future amounts backward through discounting. Net present value (NPV) goes a step further: it combines the present values of all relevant inflows and outflows, typically including an investment's initial cost. For example, an investment with a discounted $900 benefit and a $700 upfront cost has an NPV of +$200 under the chosen assumptions.</p><p>The two calculator modes on this page are designed for a future lump sum or equal periodical deposits; they do not provide an irregular cash-flow input list, a dedicated NPV result, taxes, risk probabilities, or an automatic market-based discount rate. To compare projects with changing cash flows, use a separately specified cash-flow model and choose an appropriate rate.</p><h2><strong>Choosing a Rate and Matching the Periods</strong></h2><p>Interest Rate (I/Y) should describe the rate used for each interval of N in these equations. If a nominal annual rate of 12% compounds monthly, the monthly periodic rate is 12% ÷ 12 = 1%, and two years have N = 24 monthly periods. By contrast, a 12% effective annual rate corresponds to a monthly rate of (1.12)^(1/12) − 1 ≈ 0.9489%. These are not interchangeable assumptions.</p><p>An appropriate discount rate depends on the reason for valuing the cash flows. A savings illustration may use an assumed return; an investment appraisal may use a required return reflecting risk. Inflation, fees, taxes, and uncertainty can change an actual outcome. Use nominal cash flows with a consistent nominal discount rate or inflation-adjusted cash flows with a consistent real rate; mixing the two creates misleading comparisons.</p><h2><strong>Special Cases and Common Errors</strong></h2><p><strong>Zero rate:</strong> if i = 0, no discounting occurs. A single future $1,000 is worth $1,000 today and N equal payments are worth PMT × N, whether made at the beginning or end. Use these limits rather than the annuity expression with division by zero.</p><p><strong>Negative rates and extreme inputs:</strong> when −1 &lt; i &lt; 0, a future positive payment may have a present value above its future face amount; the familiar positive-rate intuition reverses. The standard compound factor (1 + i)^N is undefined for some noninteger N when i ≤ −1, and financial meaning may break down. Very large N or rates can create extreme numerical values.</p><p><strong>Watch for four frequent mistakes: </strong>entering 6 instead of 0.06 in a hand calculation; treating a 6% annual rate as a 6% monthly rate; choosing beginning when payments actually occur at each period end; and confusing an annuity's future interest earnings with the discount difference for a lump sum. Also verify that a payment stream is truly level and equally spaced before applying the annuity formula.</p><section class="cp-accordion-section cp-accordion-faq" aria-labelledby="cp-apr-faq-section-title"><h2 class="cp-doc-faq-heading" id="cp-apr-faq-section-title"><strong>Questions Readers Often Ask</strong></h2><div class="cp-accordion-list"><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-1-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-1-panel"><h3 class="cp-accordion-question-text">Why is present value normally less than future value?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-1-panel" role="region" aria-labelledby="cp-apr-faq-1-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">With a positive interest rate, a smaller amount invested now can grow into a larger future amount. The present value of a fixed future receipt is therefore lower than its face value. At a zero rate it is equal; with certain negative rates it may be higher.</p></div></div></div></div><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-2-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-2-panel"><h3 class="cp-accordion-question-text">Does a higher discount rate always make PV smaller?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-2-panel" role="region" aria-labelledby="cp-apr-faq-2-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">For a fixed positive future lump sum or positive end-of-period payment stream with valid positive rates, yes. But sign-changing cash flows or unusual discount-rate assumptions can produce different behavior, which is one reason this simple calculator should not substitute for a full project valuation.</p></div></div></div></div><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-3-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-3-panel"><h3 class="cp-accordion-question-text">Which timing choice should I use for monthly deposits?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-3-panel" role="region" aria-labelledby="cp-apr-faq-3-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">Choose beginning if the deposit is made when the month starts and end if it is made when the month finishes. The choice can matter even when the number of payments and total deposited principal are identical.</p></div></div></div></div></div></section><section class="cp-accordion-section cp-accordion-sources" aria-label="Sources and methodology"><div class="cp-accordion-list"><div class="cp-accordion-item" data-open="false"><h2 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-sources-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-sources-panel"><h2 class="cp-accordion-question-text">Sources and Method</h2><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h2><div class="cp-accordion-panel" id="cp-apr-sources-panel" role="region" aria-labelledby="cp-apr-sources-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-source"><a href="https://www.boe.ca.gov/info/iav/lesson4.htm">California State Board of Equalization: Lesson 4: Time Value of Money</a></p><p class="cp-doc-source"><a href="https://www.calculatorsoup.com/calculators/financial/present-value-calculator.php">CalculatorSoup: Present Value Calculator and Formula Derivations</a></p><p class="cp-doc-source"><a href="https://mathresearch.utsa.edu/wiki/index.php?title=Annuities">University of Texas at San Antonio: Annuities Reference</a></p><p>Method note: Formulas and all example amounts in this article were independently recalculated. References support the underlying discounting and annuity methods; the reader's actual result depends on the inputs, period definition, and assumptions selected.</p></div></div></div></div></div></section></article>
+</main></div><script>
 
 (()=>{'use strict';
   const root=document.getElementById('calcpro-pv-root');if(!root)return;
@@ -230,9 +206,9 @@
     svg.append(svgNode('title',{},'Accumulated deposits and interest by period'));
     const lx=65,rx=398,top=52,bottom=183,plotW=rx-lx,plotH=bottom-top;
     const rows=s.rows;const maxValue=Math.max(s.principal,s.fv,...rows.map(row=>row.balance));const step=niceStep(maxValue||1);const topValue=Math.max(step,Math.ceil(maxValue/step)*step);const chartY=v=>bottom-Math.max(0,v)/topValue*plotH;
-    svg.append(svgNode('rect',{x:67,y:9,width:14,height:9,fill:'#2b7ddb'}));svg.append(svgNode('text',{x:86,y:17,'font-size':12,fill:'#0d233a'},s.interest<0?'Remaining balance':'Accumulated deposits'));
-    svg.append(svgNode('rect',{x:67,y:25,width:14,height:9,fill:s.interest<0?'#ce7629':'#87bd22'}));svg.append(svgNode('text',{x:86,y:33,'font-size':12,fill:'#0d233a'},s.interest<0?'Accumulated loss':'Accumulated interest'));
-    for(let i=0;i<=5;i++){const amount=topValue*i/5;const y=chartY(amount);svg.append(svgNode('line',{x1:lx,y1:y,x2:rx,y2:y,stroke:'#d1d6dc','stroke-width':0.75}));svg.append(svgNode('text',{x:lx-7,y:y+4,fill:'#555','font-size':11,'text-anchor':'end'},shortMoney(amount)));}
+    svg.append(svgNode('rect',{x:67,y:9,width:14,height:9,fill:'#2b7ddb'}));svg.append(svgNode('text',{x:86,y:17,'font-size':16,fill:'#0d233a'},s.interest<0?'Remaining balance':'Accumulated deposits'));
+    svg.append(svgNode('rect',{x:67,y:25,width:14,height:9,fill:s.interest<0?'#ce7629':'#87bd22'}));svg.append(svgNode('text',{x:86,y:33,'font-size':16,fill:'#0d233a'},s.interest<0?'Accumulated loss':'Accumulated interest'));
+    for(let i=0;i<=5;i++){const amount=topValue*i/5;const y=chartY(amount);svg.append(svgNode('line',{x1:lx,y1:y,x2:rx,y2:y,stroke:'#d1d6dc','stroke-width':0.75}));svg.append(svgNode('text',{x:lx-7,y:y+4,fill:'#555','font-size':16,'text-anchor':'end'},shortMoney(amount)));}
     const stepCount=Math.ceil(rows.length/65);const shown=rows.filter((row,i)=>i%stepCount===0||i===rows.length-1);const unitWidth=plotW/shown.length;const barWidth=Math.max(1.5,Math.min(21,unitWidth*0.55));
     shown.forEach((row,i)=>{const x=lx+(i+0.5)*unitWidth-barWidth/2;
       if(row.accumulatedInterest>=0){const principalH=Math.max(0,(row.deposits/topValue)*plotH);const interestH=Math.max(0,(row.accumulatedInterest/topValue)*plotH);svg.append(svgNode('rect',{x:x.toFixed(2),y:(bottom-principalH).toFixed(2),width:barWidth.toFixed(2),height:principalH.toFixed(2),fill:'#2b7ddb'}));if(interestH>0)svg.append(svgNode('rect',{x:x.toFixed(2),y:(bottom-principalH-interestH).toFixed(2),width:barWidth.toFixed(2),height:interestH.toFixed(2),fill:'#87bd22'}));}
@@ -240,7 +216,7 @@
       const hit=svgNode('rect',{x:x.toFixed(2),y:top,width:barWidth.toFixed(2),height:bottom-top,fill:'transparent','aria-label':'Period '+row.period+', deposits '+dollars(row.deposits)+', interest '+dollars(row.interest)+', balance '+dollars(row.balance)});
       hit.append(svgNode('title',{},'Period '+row.period+'\nDeposits: '+dollars(row.deposits)+'\nInterest: '+dollars(row.interest)+'\nBalance: '+dollars(row.balance)));svg.append(hit);
     });
-    const ticks=[1,Math.max(1,Math.round(s.n/2)),s.n];const tickSet=[...new Set(ticks)];for(const period of tickSet){const idx=shown.findIndex(row=>row.period>=period);const x=lx+((idx<0?shown.length-1:idx)+0.5)*unitWidth;svg.append(svgNode('text',{x:x.toFixed(2),y:199,fill:'#555','font-size':11,'text-anchor':'middle'},String(period)));}
+    const ticks=[1,Math.max(1,Math.round(s.n/2)),s.n];const tickSet=[...new Set(ticks)];for(const period of tickSet){const idx=shown.findIndex(row=>row.period>=period);const x=lx+((idx<0?shown.length-1:idx)+0.5)*unitWidth;svg.append(svgNode('text',{x:x.toFixed(2),y:199,fill:'#555','font-size':16,'text-anchor':'middle'},String(period)));}
     svg.append(svgNode('text',{x:(lx+rx)/2,y:216,fill:'#111','font-size':12,'text-anchor':'middle'},'Period'));
     const note=byId('chart-note');note.hidden=stepCount===1;note.textContent=stepCount>1?'Chart shows sampled periods for readability. The table includes all '+s.n+' periods.':'';
   }
@@ -264,90 +240,6 @@
   calculateFuture();calculateAnnuity();renderSaves();
 })();
 
-</script><script data-calcpro-latest-result>
-(function () {
-  var toolRoot = document.querySelector('.cp-tool-area') || document.querySelector('main') || document.body;
-  var forms = Array.prototype.slice.call(toolRoot.querySelectorAll('form'));
-  if (forms.length < 2) return;
-
-  var selector = '[id*="result"], [class*="result"], [id*="output"], [class*="output"], [id*="total"], [class*="total"], [id*="summary"], [class*="summary"], [data-result], [data-re-results], [data-cp-surface-result]';
-  var candidates = Array.prototype.slice.call(toolRoot.querySelectorAll(selector));
-  var panels = candidates.filter(function (node) {
-    return !candidates.some(function (other) { return other !== node && other.contains(node); });
-  });
-  var activeOwner = null;
-
-  function namesOf(node) {
-    var names = [node.id].concat(Array.prototype.slice.call(node.classList || []));
-    return names.map(function (name) {
-      return String(name).toLowerCase().replace(/[-_](form|result|results|output|outputs|total|totals|summary|summaries)([-_].*)?$/, '');
-    }).filter(Boolean);
-  }
-
-  function pairedForm(panel) {
-    var names = namesOf(panel);
-    var matches = forms.filter(function (form) {
-      return namesOf(form).some(function (name) { return names.indexOf(name) !== -1; });
-    });
-    return matches.length === 1 ? matches[0] : null;
-  }
-
-  function ownerOf(node) {
-    if (node.matches('form')) return node;
-    var form = node.closest('form') || pairedForm(node);
-    if (form) return form;
-    for (var current = node; current && current !== toolRoot; current = current.parentElement) {
-      var formCount = (current.matches('form') ? 1 : 0) + current.querySelectorAll('form').length;
-      if (formCount === 1 && panels.some(function (panel) { return current === panel || current.contains(panel); })) return current.querySelector('form') || current;
-    }
-    return node.closest('section') || node;
-  }
-
-  function keepOnly(owner, showActive) {
-    panels.forEach(function (panel) {
-      var isActive = ownerOf(panel) === owner;
-      if (!isActive) panel.hidden = true;
-      else if (showActive) panel.hidden = false;
-    });
-  }
-
-  function activate(owner) {
-    if (!owner) return;
-    activeOwner = owner;
-    keepOnly(owner, false);
-  }
-
-  toolRoot.addEventListener('submit', function (event) {
-    var form = event.target;
-    if (form instanceof HTMLFormElement) activate(ownerOf(form));
-  }, true);
-
-  toolRoot.addEventListener('input', function (event) {
-    var form = event.target.closest('form');
-    if (form) activeOwner = ownerOf(form);
-  }, true);
-
-  toolRoot.addEventListener('click', function (event) {
-    var button = event.target.closest('button');
-    var form = button && button.closest('form');
-    if (!form) return;
-    var label = [button.id, button.textContent, button.getAttribute('aria-label') || ''].join(' ').toLowerCase();
-    if (/\b(clear|reset)\b/.test(label) || button.type === 'reset') activeOwner = null;
-    else if (button.type === 'submit' || /\b(calculate|compute|roll|start|encode|decode|convert|generate|run|solve|estimate)\b/.test(label)) activate(ownerOf(form));
-  }, true);
-
-  var observer = new MutationObserver(function (records) {
-    records.forEach(function (record) {
-      var panel = panels.find(function (item) { return item === record.target || item.contains(record.target); });
-      if (!panel || !activeOwner || ownerOf(panel) !== activeOwner) return;
-      if (record.type === 'attributes' && panel.hidden) return;
-      keepOnly(activeOwner, true);
-    });
-  });
-  panels.forEach(function (panel) {
-    observer.observe(panel, {attributes: true, attributeFilter: ['hidden'], childList: true, characterData: true, subtree: true});
-  });
-})();
 </script>
 <script defer src="/assets/js/data.js"></script>
 <script defer src="/assets/js/style.js?v=20261117-2"></script>

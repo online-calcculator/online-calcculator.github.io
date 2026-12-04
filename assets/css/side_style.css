@@ -7,7 +7,7 @@
 .cp-tool-discovery-search input::placeholder{color:#697887}
 .cp-tool-discovery-search button{height:39px;border:0;border-radius:4px;background:#35858E;color:#fff;padding:0 14px;font:700 14px Arial,Helvetica,sans-serif;cursor:pointer;transition:background .15s ease}
 .cp-tool-discovery-search button:hover{background:#2a6b74}
-.cp-tool-discovery-search input:focus-visible,.cp-tool-discovery-search button:focus-visible,.cp-tool-discovery a:focus-visible{outline:2px solid #1783d1;outline-offset:2px}
+.cp-tool-discovery-search input:focus-visible,.cp-tool-discovery-search button:focus-visible,.cp-tool-discovery a:focus-visible{outline:2px solid #1783d1;outline-offset:-2px}
 .cp-tool-discovery-status{padding:0 11px 9px;margin:0;color:#586878;font-size:12px}
 .cp-tool-discovery-list{display:grid;gap:5px;padding:0 10px 10px;margin:0;list-style:none}
 .cp-tool-discovery-list:empty{display:none}

@@ -14,11 +14,11 @@
   <link rel="stylesheet" href="/assets/css/style.css?v=20261117-2" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css" crossorigin="anonymous" data-n-g=""> 
-  <!--ogtags-->
-  <!--schema--><style>
+  <title>Dice Roller – Roll Standard and Custom-Sided Dice Online</title><meta name="title" content="Dice Roller – Roll Standard and Custom-Sided Dice Online"><meta name="description" content="Roll virtual six-sided or custom-sided dice. Learn how to use the dice roller, read the results, understand dice notation, and compare fair-roll probabilities."><link rel="canonical" href="https://calpro.com/dice-roller/"><meta property="og:type" content="website"><meta property="og:url" content="https://calpro.com/dice-roller/"><meta property="og:title" content="Dice Roller – Roll Standard and Custom-Sided Dice Online"><meta property="og:description" content="Roll virtual six-sided or custom-sided dice. Learn how to use the dice roller, read the results, understand dice notation, and compare fair-roll probabilities."><meta property="og:site_name" content="Dice Roller"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://calpro.com/dice-roller/"><meta name="twitter:title" content="Dice Roller – Roll Standard and Custom-Sided Dice Online"><meta name="twitter:description" content="Roll virtual six-sided or custom-sided dice. Learn how to use the dice roller, read the results, understand dice notation, and compare fair-roll probabilities.">
 
-/* Isolated virtual dice roller CSS: all selectors use calcpro-dice-* */
-.calcpro-dice-roller{font:14px/1.42 Arial,Helvetica,sans-serif;color:#161616;max-width:100%;--calcpro-dice-green:#477d1f;--calcpro-dice-navy:#125217}
+  <!--schema-->
+<style>
+.calcpro-dice-roller{font:16px/1.42 Arial,Helvetica,sans-serif;color:#161616;max-width:100%;--calcpro-dice-green:#125217;--calcpro-dice-navy:#125217}
 .calcpro-dice-roller *{box-sizing:border-box}
 .calcpro-dice-roller .calcpro-dice-visual{display:flex;gap:9px;flex-wrap:wrap;align-items:center;min-height:93px;padding:5px 0 9px}
 .calcpro-dice-roller .calcpro-dice-cube{width:84px;height:84px;display:flex;justify-content:center;align-items:center;transform-origin:center;will-change:transform;flex:0 0 auto}
@@ -27,18 +27,18 @@
 .calcpro-dice-roller .calcpro-dice-visual.calcpro-dice-is-rolling .calcpro-dice-cube:nth-child(2n){animation-delay:-.15s;animation-direction:alternate-reverse}
 .calcpro-dice-roller .calcpro-dice-visual.calcpro-dice-is-rolling .calcpro-dice-cube:nth-child(3n){animation-delay:-.35s}
 @keyframes calcpro-dice-tumble{0%{transform:rotate(-13deg) scale(.94) translateY(2px)}50%{transform:rotate(14deg) scale(1.07) translateY(-4px)}100%{transform:rotate(-7deg) scale(.96) translateY(2px)}}
-.calcpro-dice-roller .calcpro-dice-standard-totals{font-size:14px;margin:0 0 9px;min-height:0}
+.calcpro-dice-roller .calcpro-dice-standard-totals{font-size:16px;margin:0 0 9px;min-height:0}
 .calcpro-dice-roller .calcpro-dice-standard-totals:empty{display:none}
 .calcpro-dice-roller .calcpro-dice-panel{width:368px;max-width:100%;background:#ededed;border:1px solid #c7c7c7;padding:9px 10px 8px;margin:5px 0 24px}
 .calcpro-dice-roller .calcpro-dice-controls{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:7px;align-items:start;row-gap:5px}
 .calcpro-dice-roller .calcpro-dice-controls label{padding-top:5px;white-space:nowrap}
 .calcpro-dice-roller .calcpro-dice-input-stack{min-width:0}
-.calcpro-dice-roller input[type=number]{font:inherit;border:1px solid #4274a2;border-radius:0;background:#fff;padding:4px 5px;height:29px;width:100%;color:#111}
+.calcpro-dice-roller input[type=number]{font:inherit;border:1px solid #125217;border-radius:0;background:#fff;padding:4px 5px;height:29px;width:100%;color:#111;box-shadow: 1px 1px 2px #666;}
 .calcpro-dice-roller input[type=number]:focus,.calcpro-dice-roller input[type=range]:focus-visible{outline:2px solid #166fcb;outline-offset:1px}
 .calcpro-dice-roller input[type=range]{width:100%;margin:7px 0 3px;cursor:pointer;accent-color:#1883de;height:9px;display:block}
 .calcpro-dice-roller .calcpro-dice-action-row{text-align:center;margin-top:13px}
-.calcpro-dice-roller .calcpro-dice-button{font:700 14px Arial,Helvetica,sans-serif;color:#fff;background:var(--calcpro-dice-green);border:0;border-radius:0;min-width:115px;padding:9px 13px;display:inline-flex;align-items:center;gap:12px;justify-content:center;cursor:pointer;transition:background .18s ease,transform .18s ease,box-shadow .18s ease}
-.calcpro-dice-roller .calcpro-dice-button:hover:not(:disabled){background:#32630e;box-shadow:0 2px 5px rgba(0,0,0,.16);transform:translateY(-1px)}
+.calcpro-dice-roller .calcpro-dice-button{font:700 16px Arial,Helvetica,sans-serif;color:#fff;background:var(--calcpro-dice-green);border:0;border-radius:0;min-width:115px;padding:9px 13px;display:inline-flex;align-items:center;gap:12px;justify-content:center;cursor:pointer;transition:background .18s ease,transform .18s ease,box-shadow .18s ease}
+.calcpro-dice-roller .calcpro-dice-button:hover:not(:disabled){background:#18661e;box-shadow:0 2px 5px rgba(0,0,0,.16);transform:translateY(-1px)}
 .calcpro-dice-roller .calcpro-dice-button:focus-visible{outline:3px solid #2c82de;outline-offset:2px}
 .calcpro-dice-roller .calcpro-dice-button:disabled{opacity:.66;cursor:wait}
 .calcpro-dice-roller .calcpro-dice-button.calcpro-dice-stop{background:#ba3634}
@@ -68,7 +68,9 @@
 @media print{.calcpro-dice-roller .calcpro-dice-button{color:#111;background:#eee!important;border:1px solid #666}.calcpro-dice-roller .calcpro-dice-visual .calcpro-dice-cube{animation:none!important}}
 
 </style>
-</head><body><div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / Other / Dice Roller</nav><h1 class="cp-page-title">Virtual Dice Roller</h1><p class="cp-intro">Roll classic or custom-sided dice with smooth animation. Results, totals, and products update without leaving this page.</p><section aria-label="Calculator" class="cp-tool-area">
+</head>
+<body>
+<div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / Other / Dice Roller</nav><h1 class="cp-page-title">Virtual Dice Roller</h1><p class="cp-intro">A dice roller simulates throwing one or more dice and generating a result for each die. Use the standard six-sided option for board games, or choose a custom number of sides for tabletop role-playing games, classroom activities, and probability exercises.</p><section aria-label="Calculator" class="cp-tool-area" data-hide-info-bar data-hide-save-buttons>
 <section class="calcpro-dice-roller" id="calcpro-dice-roller-root" aria-label="Virtual dice roller">
   <div class="calcpro-dice-visual" id="calcpro-dice-standard-visual" aria-label="Six-sided dice showing one die with five pips"></div>
   <div class="calcpro-dice-standard-totals" id="calcpro-dice-standard-totals" role="status" aria-live="polite"></div>
@@ -102,43 +104,188 @@
     <span class="calcpro-dice-sr-only" id="calcpro-dice-custom-announcement" aria-live="polite"></span>
   </section>
 </section>
-</section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article">
-<h2>How to Use the Virtual Dice Roller</h2>
-<p>For a classic six-sided roll, choose <strong>Number of Dice</strong> with the field or slider and click <strong>Roll Dice</strong>. The dice tumble briefly before the final faces appear above the controls. For multiple dice, the calculator also shows their sum and product.</p>
-<p>For polyhedral or custom dice, enter <strong>Sides on a Dice</strong> and <strong>Number of Dice</strong>. Click <strong>Start</strong> to cycle through random outcomes, then <strong>Stop</strong> to settle on the final roll. You can roll 1–100 standard dice or up to 10,000 custom dice, each with 2–1,000,000,000 numbered faces.</p>
-<h2>Dice Shapes and Common Uses</h2>
-<svg class="calcpro-dice-illustration" xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" role="img" aria-label="Illustration of six colorful role-playing dice, including triangular, cube, and multifaceted dice">
-<defs><linearGradient id="calcpro-dice-grad-blue" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#4e92ea"/><stop offset="1" stop-color="#2451ac"/></linearGradient><linearGradient id="calcpro-dice-grad-red" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fb8d67"/><stop offset="1" stop-color="#c13b45"/></linearGradient><linearGradient id="calcpro-dice-grad-green" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#63c5b0"/><stop offset="1" stop-color="#125e65"/></linearGradient><linearGradient id="calcpro-dice-grad-yellow" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffe477"/><stop offset="1" stop-color="#d88f24"/></linearGradient><linearGradient id="calcpro-dice-grad-violet" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#c484ed"/><stop offset="1" stop-color="#7436ac"/></linearGradient></defs>
-<rect width="300" height="300" fill="#f0f1ff"/>
-<g stroke="#fff" stroke-width="2" stroke-opacity=".3" stroke-linejoin="round" font-family="Arial" font-size="23" font-weight="bold" text-anchor="middle" fill="#fff">
-<g transform="translate(55 74) rotate(-13)"><polygon points="0,-39 39,-17 38,27 0,43 -38,24 -38,-16" fill="url(#calcpro-dice-grad-yellow)"/><path d="M0 -39 L0 43 M-38 -16L0 4 39 -17 M-38 24L0 4 38 27" fill="none"/><text x="-19" y="5" font-size="17">12</text><text x="20" y="18" font-size="17">8</text></g>
-<g transform="translate(161 68) rotate(12)"><polygon points="-41,-20 7,-40 45,-12 29,38 -22,42" fill="url(#calcpro-dice-grad-red)"/><path d="M7 -40L-3 8 29 38 M-41 -20L-3 8 45 -12 M-22 42L-3 8" fill="none"/><text x="5" y="-7">10</text></g>
-<g transform="translate(237 139) rotate(-10)"><polygon points="0,-44 38,-18 40,25 0,46 -42,23 -39,-21" fill="url(#calcpro-dice-grad-green)"/><path d="M0 -44L0 46 M-39 -21L0 6 38 -18 M-42 23L0 6 40 25" fill="none"/><text x="20" y="12">8</text></g>
-<g transform="translate(79 196) rotate(-16)"><polygon points="0,-48 40,-26 44,24 0,51 -46,23 -40,-29" fill="url(#calcpro-dice-grad-violet)"/><path d="M0 -48L0 51 M-40 -29L0 0 40 -26 M-46 23L0 0 44 24" fill="none"/><text x="-16" y="9">20</text></g>
-<g transform="translate(188 228) rotate(19)"><polygon points="-39,-23 1,-41 41,-21 41,24 1,44 -39,24" fill="url(#calcpro-dice-grad-red)"/><path d="M-39 -23L1 2 41 -21 M1 2L1 44 M-39 24L1 2 41 24" fill="none"/><text x="0" y="-7">6</text></g>
-<g transform="translate(140 166) rotate(4)"><polygon points="0,-41 49,44 -48,45" fill="url(#calcpro-dice-grad-blue)"/><path d="M0 -41L0 12 M-48 45L0 12 49 44" fill="none"/><text x="0" y="-2">4</text></g>
-</g></svg>
-<p>Dice are useful for board games, role-playing games, classroom probability experiments, and quick random decisions. Standard dice have six faces, but tabletop games often use differently shaped polyhedral dice.</p>
-<ul><li><strong>d4 (tetrahedron):</strong> four triangular faces.</li><li><strong>d6 (cube):</strong> six square faces, widely used in board games.</li><li><strong>d8 (octahedron):</strong> eight triangular faces.</li><li><strong>d10 (pentagonal trapezohedron):</strong> ten faces.</li><li><strong>d12 (dodecahedron):</strong> twelve pentagonal faces.</li><li><strong>d20 (icosahedron):</strong> twenty triangular faces.</li></ul>
-<p>Each die's name describes how many equally numbered outcomes it provides. This calculator also supports nonstandard counts such as d7 or d100.</p>
-<h2>Probability Formula and Worked Example</h2>
-<p>For an ideal fair die with <em>s</em> sides, each individual face has probability <strong>P(face) = 1 / s</strong>. A roll of <em>n</em> independent dice has <strong>s<sup>n</sup></strong> equally likely ordered outcomes. The expected value of one die is <strong>(s + 1) / 2</strong>, so the expected sum is <strong>n × (s + 1) / 2</strong>.</p>
-<p><strong>Example:</strong> Rolling two standard six-sided dice gives 6 × 6 = 36 equally likely ordered outcomes. A total of 7 occurs in six of those outcomes, so its probability is 6 / 36 = <strong>1 / 6 ≈ 16.67%</strong>. A sample result of 4 and 1 has a sum of <strong>5</strong> and a product of <strong>4</strong>; your actual outcomes are randomly generated.</p>
-<h3>Understanding the Results</h3>
-<p>The <strong>sum</strong> adds the face values. The <strong>product</strong> multiplies them. Very large products are displayed in approximate scientific notation to keep the page readable; the individual die values and sum remain exact within the supported input limits. Results are generated locally in your browser without submitting a form to another website.</p>
-<h2>Frequently Asked Questions</h2>
-<h3>Are virtual dice fair?</h3>
-<p>Each face is chosen with equal mathematical probability by an unbiased integer-sampling method. The roller uses the browser's cryptographic random-number generator when available, with a standard pseudorandom fallback for older environments. Short sequences can still contain repeats or streaks.</p>
-<h3>What does d20 mean?</h3>
-<p>A d20 is a die with twenty numbered sides. Likewise, d6 means six sides and 2d6 indicates two six-sided dice.</p>
-<h3>Why do I press Stop in the custom dice roller?</h3>
-<p>It follows the reference tool's continuous-roll interaction: pressing Start previews changing values; pressing Stop produces a final independent set of values and its summary.</p>
-<h3>Can I use the roller offline or on mobile?</h3>
-<p>Yes. The calculator uses local HTML, CSS, and JavaScript and adapts to mobile screens. It needs no network connection once the page is loaded.</p>
-<h2>Reference</h2>
-<p>Functional behavior and layout are based on the <a href="https://www.calculator.net/dice-roller.html" rel="noopener noreferrer">Calculator.net Dice Roller</a>. This implementation uses original code, graphics, and explanations.</p>
-<p class="cp-page-footer">CalcPro — random results are for recreation and general probability exploration.</p>
-</article></main></div><script>
+</section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside>
+  <article class="cp-article">
+        <h2><strong>How to Use the Dice Roller</strong></h2>
+        <h3><strong>Roll standard six-sided dice</strong></h3>
+        <p>In the standard dice section, choose a value in Number of Dice and start a roll using the tool’s control. Each ordinary die has six possible faces, numbered 1 through 6. Read the generated face values as the outcome of that roll. If you need a combined score, add the individual dice values unless your game uses a different rule.</p>
+        <h3><strong>Roll dice with a custom number of sides</strong></h3>
+        <p>The Non-Conventional Dice Roller section has two separate fields: Sides on a Dice and Number of Dice. Set the face count for one die, set how many such dice to roll, then generate a roll. For instance, four eight-sided dice mean four independent outcomes, each from 1 through 8 under the usual numbered-die convention. This section is useful when six-sided dice do not fit the game or experiment.</p>
+        <p>Use positive whole numbers for both settings. Supported input limits vary by implementation; if a number is not accepted, choose a supported number of dice or sides.</p>
+        <h2><strong>What a Dice Roll Result Means</strong></h2>
+        <p>An individual roll is one face value. A total is the sum of the individual values when a game or exercise calls for addition. For example, if two six-sided dice show 2 and 5, the individual results are 2 and 5 and the total is 7. A new roll is a new random draw, not a continuation of an earlier total.</p>
+        <p>A visual result made from dice faces and a numerical result are two ways to represent the same kind of outcome. Read each displayed face before applying the scoring rule for your game; if your tool also shows a total, check whether any modifiers or special rules are included.</p>
+        <h2><strong>Common Dice Types and Shapes</strong></h2>
+        <p>Dice notation uses the letter d followed by the number of faces. A d6 is a six-sided die, while a d20 is a twenty-sided die. Many tabletop games use a standard family of polyhedral dice. The illustrations below show common shapes schematically; perspective and proportions are for identification, not measurement.</p>
+<figure class="cp-doc-figure"><img alt="Common Dice Types and Shapes" class="cp-doc-image" decoding="async" loading="lazy" src="/assets/images/common-dice-types-and-shapes.png" />
+          <figcaption><em>Figure 1. Original schematic illustrations of six commonly used polyhedral dice.</em></figcaption>
+        </figure>
+        <div aria-label="APR comparison table 1" class="cp-doc-table-scroll" role="region" tabindex="0">
+          <table class="cp-doc-table">
+            <tbody>
+              <tr>
+                <th scope="col">
+                  <p><strong>Die</strong></p>
+                </th>
+                <th scope="col">
+                  <p><strong>Common shape</strong></p>
+                </th>
+                <th scope="col">
+                  <p><strong>Chance of one face</strong></p>
+                </th>
+              </tr>
+              <tr>
+                <td>
+                  <p>d4</p>
+                </td>
+                <td>
+                  <p>Tetrahedron</p>
+                </td>
+                <td>
+                  <p>25%</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>d6</p>
+                </td>
+                <td>
+                  <p>Cube</p>
+                </td>
+                <td>
+                  <p>16.67%</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>d8</p>
+                </td>
+                <td>
+                  <p>Octahedron</p>
+                </td>
+                <td>
+                  <p>12.5%</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>d10</p>
+                </td>
+                <td>
+                  <p>Pentagonal trapezohedron</p>
+                </td>
+                <td>
+                  <p>10%</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>d12</p>
+                </td>
+                <td>
+                  <p>Dodecahedron</p>
+                </td>
+                <td>
+                  <p>8.33%</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>d20</p>
+                </td>
+                <td>
+                  <p>Icosahedron</p>
+                </td>
+                <td>
+                  <p>5%</p>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The d10 is commonly built as a pentagonal trapezohedron, unlike the five Platonic solids shown in the other rows. A custom-sided virtual roller can simulate numbers for many side counts, including counts that do not correspond to a familiar manufactured die. Specialized physical dice may use different markings or reading conventions.</p>
+        <h2><strong>Dice Notation: What Does 2d6 Mean?</strong></h2>
+        <p>The expression 2d6 means roll two six-sided dice; 3d8 means roll three eight-sided dice. In general, NdS means N dice with S numbered sides per die. A tabletop rule might also use a modifier, such as 2d6 + 3: roll two d6, add their faces, and then add 3 to the sum. For this dice roller, use the separate count and side fields. Apply written modifiers according to your game’s rules unless a separate modifier control is explicitly provided.</p>
+        <h2><strong>Dice Probability: One Die vs. Several Dice</strong></h2>
+        <h3><strong>A single fair die</strong></h3>
+        <p>For a fair die with S equally likely numbered faces, the probability of rolling any specified face is P(face) = 1/S. For a d6, that is 1/6 ≈ 16.67%. For a d20, it is 1/20 = 5%. A fair die has no preferred face, but equal probabilities do not mean the outcomes must alternate evenly in a short sequence.</p>
+        <p>With N independent dice having S sides each, there are S^N equally likely ordered combinations. The probability of a specific complete ordered sequence is 1/S^N. Totals are <strong>different: </strong>several sequences can add to the same number, so the possible sums usually do not have equal probabilities.</p>
+        <h3><strong>Worked example: why seven is the most common 2d6 total</strong></h3>
+        <p>Two independent d6 rolls have 6 × 6 = 36 equally likely ordered pairs. A total of 7 has six <strong>combinations:</strong> (1,6), (2,5), (3,4), (4,3), (5,2), and (6,1). Therefore P(total = 7) = 6/36 = 1/6 ≈ 16.67%. A total of 2 requires only (1,1), so P(total = 2) = 1/36 ≈ 2.78%. The same 1/36 probability applies to a total of 12.</p>
+<figure class="cp-doc-figure"><img alt="Worked example: why seven is the most common 2d6 total" class="cp-doc-image" decoding="async" loading="lazy" src="/assets/images/worked-example-why-seven-is-the-most-common-2d6-total.png" />
+          <figcaption><em>Figure 2. Exact theoretical probabilities for totals from two independent, fair six-sided dice; labels show favorable ordered pairs out of 36.</em></figcaption>
+        </figure>
+        <h2><strong>Possible Totals and Expected Values</strong></h2>
+        <p>When N identical dice each have numbered faces 1 through S, the lowest sum is N and the highest is N × S. If each face is equally likely, the expected value of one die is (S + 1)/2, and the expected sum of N dice is N × (S + 1)/2. Expected value is the mathematical average across many hypothetical rolls, not a guaranteed result on one throw.</p>
+        <p><strong>Example:</strong> three eight-sided dice (3d8) can total from 3 to 24. Their expected sum is 3 × (8 + 1)/2 = 13.5. Since actual totals are whole numbers, an expected value of 13.5 describes the long-run average; no single roll totals 13.5.</p>
+        <h2><strong>Are Virtual Dice and Physical Dice Fair?</strong></h2>
+        <p>An ideal fair die gives each face the same probability, and successive throws are independent. A real die may have small manufacturing or wear-related asymmetries, and the surface and rolling technique can also influence outcomes. Neither a small streak of identical numbers nor a handful of uneven results proves bias: short random samples naturally vary.</p>
+        <p>A frequently suggested physical-die check is to float a die in highly salted water, gently rotate it, and note whether one orientation reappears. This is only a rough screening trick. Floating behavior depends on material density, surface effects, trapped bubbles, and how the die settles; it does not measure how the die will roll on a table. A more informative comparison records a large number of consistently performed rolls, counts how often each face occurs, and compares the results with a 1/S baseline. Even that needs enough observations and careful statistical interpretation.</p>
+        <p>A virtual roller uses software to select outcomes. Many software tools use pseudorandom generation; some use cryptographically secure random sources. The algorithm, mapping to faces, and actual implementation all matter. Do not assume a particular dice roller uses a cryptographic generator or runs only on your device unless its implementation has been verified.</p>
+        <h2><strong>Practical Tips and Limitations</strong></h2>
+        <p class="cp-doc-pro-tip">💡 Tip: Use the ordinary six-sided mode when a game needs traditional dice. Use the custom-sided mode when a game calls for d4, d8, d10, d12, d20, or another face count. Decide whether your rules require the individual dice, their sum, the highest die, or a different selection rule; those are different calculations. The dice roller produces outcomes, but the rules for modifiers, rerolls, dropping a die, or success thresholds come from the activity, not automatically from the basic roll.</p>
+        <p>If a die repeats the same face several times, that alone is not an error. For a fair d6 rolled independently, the chance that the next roll matches the previous face is still 1/6. Do not treat a software dice result as an audited random draw for security credentials, regulated selection, or a fairness-sensitive financial process without independent verification of the specific generator and controls.</p>
+        <section class="cp-accordion-section cp-accordion-faq" aria-labelledby="cp-apr-faq-section-title">
+          <h2 class="cp-doc-faq-heading" id="cp-apr-faq-section-title"><strong>Frequently Asked Questions</strong></h2>
+          <div class="cp-accordion-list">
+            <div class="cp-accordion-item" data-open="false">
+              <h3 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-faq-1-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-1-panel"><h3 class="cp-accordion-question-text">Can I roll more than one die at a time?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h3>
+              <div class="cp-accordion-panel" id="cp-apr-faq-1-panel" role="region" aria-labelledby="cp-apr-faq-1-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-faq-answer">Yes. Both the standard and custom-sided sections include a Number of Dice field. Each selected die represents an individual outcome; add the faces only when the rules call for a total.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cp-accordion-item" data-open="false">
+              <h3 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-faq-2-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-2-panel"><h3 class="cp-accordion-question-text">Are all totals equally likely?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h3>
+              <div class="cp-accordion-panel" id="cp-apr-faq-2-panel" role="region" aria-labelledby="cp-apr-faq-2-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-faq-answer">No. A single fair numbered die has equally likely faces, but when you add two or more dice, middle totals typically have more possible combinations than extremes. With 2d6, 7 is six times as likely as 2.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cp-accordion-item" data-open="false">
+              <h3 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-faq-3-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-3-panel"><h3 class="cp-accordion-question-text">Does a previous roll affect the next one?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h3>
+              <div class="cp-accordion-panel" id="cp-apr-faq-3-panel" role="region" aria-labelledby="cp-apr-faq-3-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-faq-answer">Not under the standard mathematical model of independent fair rolls. A run of high numbers does not make a low number “due.”</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="cp-accordion-section cp-accordion-sources" aria-label="Sources and methodology">
+          <div class="cp-accordion-list">
+            <div class="cp-accordion-item" data-open="false">
+              <h2 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-sources-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-sources-panel"><h2 class="cp-accordion-question-text">Sources and Further Reading</h2><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h2>
+              <div class="cp-accordion-panel" id="cp-apr-sources-panel" role="region" aria-labelledby="cp-apr-sources-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-source"><a href="https://www.calculator.net/dice-roller.html">Calculator.net: Virtual Dice Roller (interface and competitor coverage)</a></p>
+                    <p class="cp-doc-source"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random">MDN Web Docs: Math.random() (ordinary pseudorandom numbers and security limitations)</a></p>
+                    <p class="cp-doc-source"><a href="https://developer.mozilla.org/en-US/docs/Web/API/Crypto/getRandomValues">MDN Web Docs: Crypto.getRandomValues() (browser cryptographic random values)</a></p>
+                    <p class="cp-doc-source"><a href="https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-90c.pdf">NIST SP 800-90C (2025): Random Bit Generator Constructions</a></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </article></main></div><script>
 
 (function () {
   'use strict';

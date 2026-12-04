@@ -14,24 +14,36 @@
   <link rel="stylesheet" href="/assets/css/style.css?v=20261117-2" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css" crossorigin="anonymous" data-n-g=""> 
-  <!--ogtags-->
-  <!--schema--><style>
-/* Day Counter: all new selectors are isolated to this calculator. */
-.calcpro-day{--calcpro-day-navy:#063866;--calcpro-day-green:#4f8526;--calcpro-day-blue:#356b9e;--calcpro-day-gray:#eff0f1;--calcpro-day-border:#cdd3d8;font:15px/1.48 Arial,Helvetica,sans-serif;color:#15283a;max-width:100%}
+  <title>Day Counter: Days Between Dates and Business Day Calculator</title><meta name="title" content="Day Counter: Days Between Dates and Business Day Calculator"><meta name="description" content="Count calendar days, weekdays, weekends, and selected holidays between dates, or add and subtract days. Learn inclusive counting and leap-year rules."><link rel="canonical" href="https://calpro.com/day-counter/"><meta property="og:type" content="website"><meta property="og:url" content="https://calpro.com/day-counter/"><meta property="og:title" content="Day Counter: Days Between Dates and Business Day Calculator"><meta property="og:description" content="Count calendar days, weekdays, weekends, and selected holidays between dates, or add and subtract days. Learn inclusive counting and leap-year rules."><meta property="og:site_name" content="Day Counter: Days Between Dates and Business Day Calculator"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://calpro.com/day-counter/"><meta name="twitter:title" content="Day Counter: Days Between Dates and Business Day Calculator"><meta name="twitter:description" content="Count calendar days, weekdays, weekends, and selected holidays between dates, or add and subtract days. Learn inclusive counting and leap-year rules.">
+
+  <!--schema-->
+<style>
+.calcpro-day{--calcpro-day-navy:#063866;--calcpro-day-green:#4f8526;--calcpro-day-blue:#125217;--calcpro-day-gray:#eff0f1;--calcpro-day-border:#cdd3d8;font:15px/1.48 Arial,Helvetica,sans-serif;color:#15283a;max-width:100%}
 .calcpro-day *,.calcpro-day *::before,.calcpro-day *::after{box-sizing:border-box}
 .calcpro-day .calcpro-day-section{max-width:100%;margin:0 0 25px}
 .calcpro-day .calcpro-day-section-title{font-size:19px;line-height:1.25;color:var(--calcpro-day-navy);margin:24px 0 10px}
-.calcpro-day .calcpro-day-form-panel{border:1px solid var(--calcpro-day-border);background:var(--calcpro-day-gray);border-radius:2px;padding:18px 16px 14px;width:100%;}
+.calcpro-day .calcpro-day-form-panel{border:1px solid var(--calcpro-day-border);background:var(--calcpro-day-gray);border-radius:2px;padding:18px 16px 6px;width:100%;}
 .calcpro-day .calcpro-day-date-row{display:grid;grid-template-columns:128px minmax(0,1fr);gap:9px 11px;align-items:center;max-width:540px;margin:0 auto 10px}
-.calcpro-day .calcpro-day-date-row>label{text-align:right;font-size:14px;font-weight:600}
+.calcpro-day .calcpro-day-date-row>label{text-align:right;font-size:16px;font-weight:600}
 .calcpro-day .calcpro-day-date-fields{display:flex;flex-wrap:wrap;gap:5px;align-items:center;min-width:0}
 .calcpro-day input,.calcpro-day select,.calcpro-day button{font:inherit}
-.calcpro-day .calcpro-day-date-fields select,.calcpro-day .calcpro-day-date-fields input[type=text],.calcpro-day .calcpro-day-amount,.calcpro-day .calcpro-day-op,.calcpro-day .calcpro-day-custom-row input,.calcpro-day .calcpro-day-custom-row select{height:36px;border:1px solid #8aa6bf;border-radius:3px;background:#fff;padding:6px 7px;color:#192e42;min-width:0}
+.calcpro-day .calcpro-day-date-fields select,.calcpro-day .calcpro-day-date-fields input[type=text],.calcpro-day .calcpro-day-amount,.calcpro-day .calcpro-day-op,.calcpro-day .calcpro-day-custom-row input,.calcpro-day .calcpro-day-custom-row select{height:36px;border:1px solid #8aa6bf;border-radius:3px;background:#fff;padding:6px 7px;color:#192e42;box-shadow: 1px 1px 2px #666;min-width:0}
 .calcpro-day .calcpro-day-date-fields select{width:83px}
 .calcpro-day .calcpro-day-date-fields .calcpro-day-day{width:58px}
 .calcpro-day .calcpro-day-date-fields .calcpro-day-year{width:83px}
+.calcpro-day .calcpro-day-day-picker{position:relative;display:inline-flex;flex:0 0 53px;width:53px}
+.calcpro-day .calcpro-day-day-native{position:absolute!important;width:1px!important;height:1px!important;min-width:0!important;padding:0!important;border:0!important;opacity:0!important;pointer-events:none!important}
+.calcpro-day .calcpro-day-day-trigger{width:100%;height:31px;border:1px solid #8aa6bf;border-radius:3px;background:#fff;padding:6px 7px;color:#192e42;box-shadow:1px 1px 2px #666;display:flex;align-items:center;justify-content:space-between;cursor:pointer}
+.calcpro-day .calcpro-day-day-trigger::after{content:'';width:7px;height:7px;border-right:1.5px solid #4d657b;border-bottom:1.5px solid #4d657b;transform:rotate(45deg);margin:0 2px 4px 5px;flex:none}
+.calcpro-day .calcpro-day-day-trigger:hover{background:#f0f6fb;border-color:#125217}
+.calcpro-day .calcpro-day-day-trigger:focus-visible{outline:2px solid #3276b7;outline-offset:2px}
+.calcpro-day .calcpro-day-day-options{position:absolute;top:calc(100% + 5px);left:0;z-index:30;width:224px;padding:8px;background:#fff;border:1px solid #c5d2dd;border-radius:6px;box-shadow:0 8px 20px #142b4030;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.calcpro-day .calcpro-day-day-options button{height:30px;padding:0;border:1px solid transparent;border-radius:4px;background:#fff;color:#20384e;font-size:14px;cursor:pointer}
+.calcpro-day .calcpro-day-day-options button:hover,.calcpro-day .calcpro-day-day-options button:focus-visible{background:#e8f2f8;border-color:#9bbbd3;outline:none}
+.calcpro-day .calcpro-day-day-options button[aria-pressed=true]{background:#125217;border-color:#125217;color:#fff;font-weight:700}
+.calcpro-day .calcpro-day-day-options button[aria-pressed=true]:focus-visible{outline:2px solid #174c7c;outline-offset:1px}
 .calcpro-day .calcpro-day-picker{display:inline-flex;position:relative;width:36px;height:36px;border:1px solid #a1b6c8;border-radius:3px;align-items:center;justify-content:center;background:white;overflow:hidden;flex:0 0 36px}
-.calcpro-day .calcpro-day-picker-icon{font-size:20px;pointer-events:none;line-height:1}
+.calcpro-day .calcpro-day-picker-icon{display:block;width:22px;height:22px;object-fit:contain;pointer-events:none}
 .calcpro-day .calcpro-day-picker input[type=date]{position:absolute;inset:0;opacity:0;min-width:100%;height:100%;font-size:22px;cursor:pointer}
 .calcpro-day .calcpro-day-option{display:flex;gap:8px;align-items:center;justify-content:center;margin:10px 0;color:#142f47;font-size:14px}
 .calcpro-day .calcpro-day-option input{width:17px;height:17px;accent-color:var(--calcpro-day-green);margin:0;flex:0 0 17px}
@@ -75,13 +87,13 @@
 .calcpro-day .calcpro-day-calendar-grid{display:flex;align-items:flex-start;flex-wrap:wrap;gap:13px;margin:13px 0}
 .calcpro-day .calcpro-day-month{border:1px solid #cfd8e0;border-collapse:collapse;width:216px;table-layout:fixed;font-size:12px;text-align:center}
 .calcpro-day .calcpro-day-month caption{caption-side:top;background:#edf2f6;color:#172f43;font-weight:700;border:1px solid #cfd8e0;border-bottom:0;padding:5px}
-.calcpro-day .calcpro-day-month th{background:#356b9e;color:white;padding:3px 0;font-weight:700}
+.calcpro-day .calcpro-day-month th{background:#125217;color:white;padding:3px 0;font-weight:700}
 .calcpro-day .calcpro-day-month td{height:26px;vertical-align:middle;border:1px solid #dce3e9;color:#293b4e;font-variant-numeric:tabular-nums}
 .calcpro-day .calcpro-day-month td.calcpro-day-weekend{background:#eff1f3;color:#647587}
 .calcpro-day .calcpro-day-month td.calcpro-day-in-range{background:#d8edcb}
 .calcpro-day .calcpro-day-month td.calcpro-day-holiday{box-shadow:inset 0 -3px #f0ae45}
 .calcpro-day .calcpro-day-month td.calcpro-day-start,.calcpro-day .calcpro-day-month td.calcpro-day-end{background:#4e842b;color:#fff;font-weight:700}
-.calcpro-day .calcpro-day-month td.calcpro-day-start.calcpro-day-end{background:#215889}
+.calcpro-day .calcpro-day-month td.calcpro-day-start.calcpro-day-end{background:#125217}
 .calcpro-day .calcpro-day-calendar-ellipsis{font-size:14px;color:#647687;align-self:center}
 .calcpro-day .calcpro-day-calendar-legend{display:flex;flex-wrap:wrap;gap:10px 16px;font-size:12px;color:#526779}
 .calcpro-day .calcpro-day-swatch{display:inline-block;width:10px;height:10px;margin-right:4px;background:#4e842b;vertical-align:baseline}
@@ -105,11 +117,14 @@
   .calcpro-day .calcpro-day-date-fields .calcpro-day-day{width:53px}
   .calcpro-day .calcpro-day-date-fields .calcpro-day-year{width:93px}
 }
+@media(max-width:345px){.calcpro-day .calcpro-day-day-picker{flex-basis:46px;width:46px}}
 </style>
-</head><body><div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / <a href="https://calpro.com/">Other</a> / Day Counter</nav><h1 class="cp-page-title">Day Counter</h1><p class="cp-intro">Find the number of days between two dates, including weekdays, weekends, and selected holidays. Or add and subtract calendar or business days from a date.</p><section aria-label="Calculator" class="cp-tool-area"><div class="calcpro-day" id="calcpro-day-root">
+</head>
+<body>
+<div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / <a href="https://calpro.com/">Other</a> / Day Counter</nav><h1 class="cp-page-title">Day Counter</h1><p class="cp-intro">Count the days between two dates or find a future or past date by adding or subtracting a specified number of days. A day counter can distinguish elapsed calendar days from weekdays, weekend days, and, when holiday settings are available, dates excluded by your selected holiday calendar.</p><section aria-label="Calculator" class="cp-tool-area"data-hide-info-bar><div class="calcpro-day" id="calcpro-day-root">
   <section class="calcpro-day-section" aria-label="Days between two dates">
     <div id="calcpro-day-between-result" class="calcpro-day-result" hidden aria-live="polite">
-      <div class="calcpro-day-result-bar"><strong>Result</strong><button type="button" class="calcpro-day-print" data-calcpro-day-print title="Print or save as PDF">▣ Print / Save PDF</button></div>
+      <div class="calcpro-day-result-bar"><strong>Result</strong></div>
       <div class="calcpro-day-result-body" data-calcpro-day-result-body></div>
     </div>
     <form id="calcpro-day-between-form" novalidate>
@@ -120,7 +135,7 @@
         <select id="calcpro-day-between-start-month" aria-label="Start Date month" data-calcpro-day-part="month"><option value="1">Jan</option><option value="2">Feb</option><option value="3">Mar</option><option value="4">Apr</option><option value="5">May</option><option value="6">Jun</option><option value="7">Jul</option><option value="8">Aug</option><option value="9">Sep</option><option value="10">Oct</option><option value="11">Nov</option><option value="12">Dec</option></select>
         <select class="calcpro-day-day" aria-label="Start Date day" data-calcpro-day-part="day"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option><option value="21">21</option><option value="22">22</option><option value="23">23</option><option value="24">24</option><option value="25">25</option><option value="26">26</option><option value="27">27</option><option value="28">28</option><option value="29">29</option><option value="30">30</option><option value="31">31</option></select>
         <input type="text" class="calcpro-day-year" aria-label="Start Date year" inputmode="numeric" maxlength="4" value="2026" data-calcpro-day-part="year"/>
-        <label class="calcpro-day-picker" title="Choose start date from calendar"><span class="calcpro-day-picker-icon" aria-hidden="true">📅</span><input type="date" aria-label="Choose start date from calendar" min="0001-01-01" max="9999-12-31"/></label>
+        <label class="calcpro-day-picker" title="Choose start date from calendar"><img class="calcpro-day-picker-icon" src="/assets/images/calendar.svg" alt="calendar"><input type="date" aria-label="Choose start date from calendar" min="0001-01-01" max="9999-12-31"/></label>
       </div>
     </div>
         <div class="calcpro-day-date-row">
@@ -129,7 +144,7 @@
         <select id="calcpro-day-between-end-month" aria-label="End Date month" data-calcpro-day-part="month"><option value="1">Jan</option><option value="2">Feb</option><option value="3">Mar</option><option value="4">Apr</option><option value="5">May</option><option value="6">Jun</option><option value="7">Jul</option><option value="8">Aug</option><option value="9">Sep</option><option value="10">Oct</option><option value="11">Nov</option><option value="12">Dec</option></select>
         <select class="calcpro-day-day" aria-label="End Date day" data-calcpro-day-part="day"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option><option value="21">21</option><option value="22">22</option><option value="23">23</option><option value="24">24</option><option value="25">25</option><option value="26">26</option><option value="27">27</option><option value="28">28</option><option value="29">29</option><option value="30">30</option><option value="31">31</option></select>
         <input type="text" class="calcpro-day-year" aria-label="End Date year" inputmode="numeric" maxlength="4" value="2026" data-calcpro-day-part="year"/>
-        <label class="calcpro-day-picker" title="Choose end date from calendar"><span class="calcpro-day-picker-icon" aria-hidden="true">📅</span><input type="date" aria-label="Choose end date from calendar" min="0001-01-01" max="9999-12-31"/></label>
+        <label class="calcpro-day-picker" title="Choose end date from calendar"><img class="calcpro-day-picker-icon" src="/assets/images/calendar.svg" alt="calendar"><input type="date" aria-label="Choose end date from calendar" min="0001-01-01" max="9999-12-31"/></label>
       </div>
     </div>
         <label class="calcpro-day-option"><input type="checkbox" id="calcpro-day-include-end"/> Include end day (add 1 day)</label>
@@ -173,7 +188,7 @@
         <select id="calcpro-day-from-start-month" aria-label="Start Date month" data-calcpro-day-part="month"><option value="1">Jan</option><option value="2">Feb</option><option value="3">Mar</option><option value="4">Apr</option><option value="5">May</option><option value="6">Jun</option><option value="7">Jul</option><option value="8">Aug</option><option value="9">Sep</option><option value="10">Oct</option><option value="11">Nov</option><option value="12">Dec</option></select>
         <select class="calcpro-day-day" aria-label="Start Date day" data-calcpro-day-part="day"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option><option value="21">21</option><option value="22">22</option><option value="23">23</option><option value="24">24</option><option value="25">25</option><option value="26">26</option><option value="27">27</option><option value="28">28</option><option value="29">29</option><option value="30">30</option><option value="31">31</option></select>
         <input type="text" class="calcpro-day-year" aria-label="Start Date year" inputmode="numeric" maxlength="4" value="2026" data-calcpro-day-part="year"/>
-        <label class="calcpro-day-picker" title="Choose start date from calendar"><span class="calcpro-day-picker-icon" aria-hidden="true">📅</span><input type="date" aria-label="Choose start date from calendar" min="0001-01-01" max="9999-12-31"/></label>
+        <label class="calcpro-day-picker" title="Choose start date from calendar"><img class="calcpro-day-picker-icon" src="/assets/images/calendar.svg" alt="calendar"><input type="date" aria-label="Choose start date from calendar" min="0001-01-01" max="9999-12-31"/></label>
       </div>
     </div>
         <div class="calcpro-day-offset-row">
@@ -204,38 +219,9 @@
       </div>
     </form>
   </section>
-  <nav class="calcpro-day-internal-links" aria-label="Similar calculator links"><strong>Related</strong><a href="time-calculator.html">Time Calculator</a><a href="date-calculator.html">Date Calculator</a></nav>
-</div></section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article"><h2>How to Use the Day Counter</h2>
-<p>Use the first calculator to find the number of days between two dates. Select each month, day, and year or click the calendar icon. By default, the start date is counted and the end date is excluded. Select <strong>Include end day</strong> to include both endpoints.</p>
-<p>Click <strong>Settings</strong> to select common U.S. holidays and add recurring custom holidays. The result displays the elapsed days, weekdays, weekend days, selected holiday dates, and weekdays remaining after selected holidays are excluded.</p>
-<h2>Count Days from a Date</h2>
-<p>Use the second calculator to move forward or backward by a chosen number of days. Enter an integer, choose <strong>+</strong> or <strong>−</strong>, and click Calculate. Select <strong>Count business days only</strong> to skip Saturdays and Sundays. In its settings, you can also skip selected holidays.</p>
-<p>The starting date is not counted when adding or subtracting days. For example, adding 15 calendar days to November 4, 2026 returns November 19, 2026.</p>
-<h2>Day Counting Formulas</h2>
-<h3>Calendar Days Between Two Dates</h3>
-<p><strong>Days = |End date − Start date| + E</strong>, where dates are converted to integer calendar-day numbers and E is 1 when <em>Include end day</em> is checked, otherwise 0. Leap years and varying month lengths are handled by the Gregorian calendar. Reversed date ranges return a positive count.</p>
-<h3>Weekdays and Business Days</h3>
-<p>Each complete seven-day week has five weekdays and two weekend days, assuming a Monday–Friday workweek. The calculator counts the remaining partial week separately. Business days are weekdays that do not fall on any of the selected holidays:</p>
-<p><strong>Business days = Monday–Friday dates − selected holiday dates falling Monday–Friday.</strong> A holiday falling on a weekend is not deducted twice.</p>
-<h3>Adding and Subtracting Days</h3>
-<p>For calendar-day calculations, the target date is the start date plus or minus the selected number of days. For business-day calculations, the calculator walks forward or backward, counting only eligible weekdays until the requested count is reached.</p>
-<h2>Worked Examples</h2>
-<div class="cp-table-scroll"><table class="cp-content-table"><thead><tr><th>Operation</th><th>Inputs</th><th>Result</th></tr></thead><tbody>
-<tr><td>Date difference</td><td>Nov 4 → Nov 19, 2026; end excluded</td><td>15 calendar days; 11 weekdays and 4 weekend days</td></tr>
-<tr><td>Include the end day</td><td>Nov 4 → Nov 19, 2026; end included</td><td>16 calendar days</td></tr>
-<tr><td>Add calendar days</td><td>Nov 4, 2026 + 15 days</td><td>Nov 19, 2026 (Thursday)</td></tr>
-<tr><td>Add weekdays</td><td>Mon, Nov 2, 2026 + 5 business days, weekends only</td><td>Mon, Nov 9, 2026</td></tr>
-</tbody></table></div>
-<h2>Holiday Counting and Observance</h2>
-<p>The holiday list follows familiar U.S. date rules: for instance, Thanksgiving is the fourth Thursday of November, and Memorial Day is the last Monday of May. Fixed holidays are counted on their listed calendar dates. If an organization observes a different date when a holiday falls on a weekend, add the observed date as a custom holiday. Federal, state, school, and employer holiday schedules may differ.</p>
-<p>For official U.S. federal holiday schedules and observed dates, consult the <a href="https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/" target="_blank" rel="noopener noreferrer">U.S. Office of Personnel Management</a>.</p>
-<h2>Frequently Asked Questions</h2>
-<h3>Does the day counter include the start date?</h3><p>Yes. For date differences, the default count includes the starting date and excludes the ending date. Checking <strong>Include end day</strong> adds one day to the total.</p>
-<h3>Are weekends counted as holidays?</h3><p>Weekends and holidays are reported separately. If a selected holiday falls on Saturday or Sunday, it is not subtracted again when computing working days.</p>
-<h3>What happens when the start and end dates are the same?</h3><p>The answer is 0 days by default, or 1 day when <strong>Include end day</strong> is selected.</p>
-<h3>Can I subtract business days?</h3><p>Yes. Choose the minus sign, enter the number of days, select the business-day option, and adjust holiday settings if necessary.</p>
-<h3>Does the calculator adjust for different time zones or daylight saving time?</h3><p>No time-of-day is entered. Calculations use whole Gregorian calendar dates, so they are not affected by daylight-saving transitions or the browser’s time zone during calculation.</p>
-<p class="cp-page-footer">CalcPro Day Counter — informational date calculations; confirm holiday rules against your own organization's calendar.</p></article></main></div><script>(() => {
+  
+</div></section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside> <article class="cp-article"><h2><strong>How to use the day counter</strong></h2><p>For a date range, enter the start and end dates, then decide whether the final date should count. Use the relevant settings to distinguish all calendar days from a Monday–Friday workweek and to select any holidays that should be excluded. Read the day totals alongside the weekday/weekend breakdown rather than assuming that “days” always means working days.</p><p>For date arithmetic, choose a start date, select addition or subtraction, and enter the number of days. If a business-days-only option is offered, enable it only when you want to skip nonworking dates. Calendar-day arithmetic and business-day arithmetic answer different questions, even with identical start dates and numbers.</p><p class="cp-doc-pro-tip">💡 Tip: Before using a result as a legal, contractual, payroll, or delivery deadline, check the applicable start/end inclusion rule, jurisdiction, holiday schedule, and cutoff time. An ordinary date count does not by itself determine such deadlines.</p><h2><strong>Days between dates: end date included or excluded?</strong></h2><p>The basic calendar-day difference measures the number of midnight-to-midnight date steps from the start date to the end date. Under the usual end-exclusive convention, the starting date is part of the counted span but the ending date is not. When you include the end day, you add one day for a forward range.</p><p><strong>For an end date on or after the start date:</strong> End-exclusive days = end date − start date; end-inclusive days = (end date − start date) + 1. This is a calendar-date calculation, not a measurement of actual elapsed hours.</p><p>Example: Monday, March 2, through Monday, March 9, 2026, spans 7 days if March 9 is excluded. Include March 9 and there are 8 calendar dates. The first span has five weekdays and two weekend days; the second has six weekdays and two weekend days.</p><figure class="cp-doc-figure"><img alt="Days between dates: end date included or excluded?" class="cp-doc-image" decoding="async" loading="lazy" src="/assets/images/days-between-dates-end-date-included-or-excluded.png" /><figcaption><em>Figure 1. The same eight labeled dates produce different totals depending on whether the last date is counted.</em></figcaption></figure><div aria-label="APR comparison table 1" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>Counting method</strong></p></th><th scope="col"><p><strong>Included dates</strong></p></th><th scope="col"><p><strong>Result</strong></p></th></tr><tr><td><p>Calendar, end excluded</p></td><td><p>March 2–8</p></td><td><p>7 days</p></td></tr><tr><td><p>Calendar, end included</p></td><td><p>March 2–9</p></td><td><p>8 days</p></td></tr><tr><td><p>Weekdays, end excluded</p></td><td><p>Mon–Fri through March 8</p></td><td><p>5 weekdays</p></td></tr><tr><td><p>Weekdays, end included</p></td><td><p>Mon–Fri through March 9</p></td><td><p>6 weekdays</p></td></tr></tbody></table></div><p>When the two dates are identical, ordinary elapsed date difference is zero; an inclusive one-date span counts as one day. For a reversed range, some interfaces return a signed number and others reject the input. Swap the dates if the tool does not explicitly support reverse-order calculations.</p><h2><strong>Working days, weekends, and holiday exclusions</strong></h2><h3><strong>Calendar days versus business days</strong></h3><p>Calendar days include every date, regardless of weekday. In a standard Monday–Friday workweek, business days omit Saturdays and Sundays. For the March 2–9 example with March 9 excluded, five dates are weekdays and two are weekend days. Adding the end date gives six weekdays, not five. A seven-day interval is not necessarily seven business days.</p><p>The Monday–Friday definition is a common planning assumption, not a universal work schedule. Retail, hospitality, healthcare, and organizations in other jurisdictions may follow different weekends or workweeks. If your schedule differs, confirm that the calculator's settings actually support it.</p><h3><strong>How holiday settings change the answer</strong></h3><p>A holiday is an additional excluded day only when the applicable settings say it should not count as a working day. A holiday falling on a Saturday or Sunday should not automatically be deducted a second time from an already weekend-excluded count. A business-day result is therefore determined by both the date range and the exact exclusion calendar.</p><p>The comparison tool offers common U.S. holiday checkboxes and custom month/day entries. Its optional list also includes observances such as Black Friday, Christmas Eve, and New Year's Eve; these are not, merely by being listed, regular U.S. federal holidays. Select only holidays relevant to your use case.</p><p>Observed holidays require extra care. For many U.S. federal employees on a Monday–Friday schedule, a fixed-date holiday occurring on a Saturday is generally observed on the preceding Friday, and one occurring on Sunday is generally observed the following Monday. For example, Independence Day 2026 falls on Saturday, July 4; the federal observed holiday for most such employees is Friday, July 3. A custom entry for July 4 is not necessarily equivalent to selecting July 3. Confirm the actual observed-date behavior of the calculator before relying on an official schedule.</p><p>U.S. federal holidays also differ from state holidays, school closures, bank processing days, and a particular employer's paid days off. Treat the chosen holiday list as an input assumption, not a guarantee that every organization is closed.</p><h2><strong>Add or subtract days from a date</strong></h2><p>Adding calendar days moves forward through consecutive dates; subtracting moves backward. In the usual date-offset convention, the start date is day zero: one day after March 2, 2026 is March 3. Adding seven calendar days to March 2 gives March 9; subtracting seven calendar days gives February 23. This differs from counting the starting date as day one in an inclusive date-range report.</p><p>With Saturdays and Sundays skipped, seven business days after Monday, March 2, 2026 falls on Wednesday, March 11: March 3–6 are days 1–4, March 9–11 are days 5–7. This example assumes no weekday holidays are excluded. A selected holiday in the interval would move the result further forward.</p><p><strong>For subtraction, the same logic applies in reverse: </strong>skip weekend dates and any excluded holidays while counting backward. An input labeled “business days” should not be treated as equivalent to “calendar days minus two per week,” because partial weeks and holidays affect the total.</p><h2><strong>Reading and checking the results</strong></h2><p>A date-range result may display the total day count together with its weekday and weekend components and, if holidays were selected, holiday totals or names. Check whether holiday counts overlap weekdays/weekends and whether a displayed “working days” total already excludes them. Do not sum overlapping labels as though they were separate categories.</p><p>A date-offset result is the resulting calendar date; its weekday helps check the calculation. If you add weekdays and land on a Saturday in a Monday–Friday-only model, revisit the settings or the count. For recordkeeping, write the convention explicitly, for example, “10 weekdays after April 6, excluding weekends and no holidays”, rather than “10 days later.”</p><h2><strong>Leap years and other date-counting edge cases</strong></h2><p>The Gregorian calendar has 365 days in a regular year and 366 in a leap year. A year divisible by 4 is a leap year except that a century year must also be divisible by 400: 2000 and 2024 are leap years; 1900 and 2100 are not. February has 29 days only in a leap year.</p><p><strong>Example:</strong> February 28 to March 1 is two end-exclusive calendar days in 2024 (February 29 lies between), but one day in 2025. Crossing December 31 into January 1 likewise spans one day, even though the year number changes.</p><p>Day counters based on civil dates do not normally calculate the exact elapsed hours of an event. Daylight saving time can create 23- or 25-hour local days, and a midnight date boundary depends on time zone. For a timestamp, flight, international deadline, or shift-length question, use a time-zone-aware duration calculation instead.</p><p>For repeating deadlines, watch for a custom holiday listed by month/day that may not capture an observed weekday, a once-only holiday, or a holiday whose date changes each year. Verify the year-specific schedule.</p><h2><strong>Finding the weekday with Conway’s Doomsday method</strong></h2><p>A date counter can display weekdays without showing how they are derived. Conway's Doomsday algorithm offers a mental cross-check for Gregorian calendar dates. Each year has a weekday called its doomsday: certain easy-to-remember dates within that year all share the same weekday. Find the year's doomsday, then count forward or backward to the date of interest.</p><h3><strong>Step 1: Know the reference dates</strong></h3><p>The paired day/month patterns are the memory aid: April 4, June 6, August 8, October 10, and December 12; the odd-month pairs May 9/September 5 and July 11/November 7; plus March 14. January and February change their reference date in a leap year.</p><div aria-label="APR comparison table 2" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>Month</strong></p></th><th scope="col"><p><strong>Regular year</strong></p></th><th scope="col"><p><strong>Leap year</strong></p></th></tr><tr><td><p>January</p></td><td><p>Jan 3</p></td><td><p>Jan 4</p></td></tr><tr><td><p>February</p></td><td><p>Feb 28</p></td><td><p>Feb 29</p></td></tr><tr><td><p>March</p></td><td><p>Mar 14</p></td><td><p>Mar 14</p></td></tr><tr><td><p>April</p></td><td><p>Apr 4</p></td><td><p>Apr 4</p></td></tr><tr><td><p>May</p></td><td><p>May 9</p></td><td><p>May 9</p></td></tr><tr><td><p>June</p></td><td><p>Jun 6</p></td><td><p>Jun 6</p></td></tr><tr><td><p>July</p></td><td><p>Jul 11</p></td><td><p>Jul 11</p></td></tr><tr><td><p>August</p></td><td><p>Aug 8</p></td><td><p>Aug 8</p></td></tr><tr><td><p>September</p></td><td><p>Sep 5</p></td><td><p>Sep 5</p></td></tr><tr><td><p>October</p></td><td><p>Oct 10</p></td><td><p>Oct 10</p></td></tr><tr><td><p>November</p></td><td><p>Nov 7</p></td><td><p>Nov 7</p></td></tr><tr><td><p>December</p></td><td><p>Dec 12</p></td><td><p>Dec 12</p></td></tr></tbody></table></div><h3><strong>Step 2: Choose the century anchor</strong></h3><p>The Gregorian weekday pattern repeats every 400 years. Use the century's anchor weekday as the starting point; the same weekday applies to the corresponding century 400 years earlier or later. For example, the 2000s use Tuesday, and the 2400s also use Tuesday.</p><div aria-label="APR comparison table 3" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>Century years</strong></p></th><th scope="col"><p><strong>Anchor weekday</strong></p></th></tr><tr><td><p>1900–1999</p></td><td><p>Wednesday (3)</p></td></tr><tr><td><p>2000–2099</p></td><td><p>Tuesday (2)</p></td></tr><tr><td><p>2100–2199</p></td><td><p>Sunday (0)</p></td></tr><tr><td><p>2200–2299</p></td><td><p>Friday (5)</p></td></tr></tbody></table></div><h3><strong>Step 3: Convert weekdays to numbers</strong></h3><p>The algorithm labels Sunday through Saturday as 0 through 6. This lets every seven-day shift be reduced using remainder division by 7 (modulo 7).</p><div aria-label="APR comparison table 4" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>Weekday</strong></p></th><th scope="col"><p><strong>Doomsday number</strong></p></th></tr><tr><td><p>Sunday</p></td><td><p>0</p></td></tr><tr><td><p>Monday</p></td><td><p>1</p></td></tr><tr><td><p>Tuesday</p></td><td><p>2</p></td></tr><tr><td><p>Wednesday</p></td><td><p>3</p></td></tr><tr><td><p>Thursday</p></td><td><p>4</p></td></tr><tr><td><p>Friday</p></td><td><p>5</p></td></tr><tr><td><p>Saturday</p></td><td><p>6</p></td></tr></tbody></table></div><h3><strong>Step 4: Calculate the target year's doomsday</strong></h3><p>Let y be the last two digits of the year and a be its century-anchor number. Compute q = floor(y/12), r = y mod 12, and t = floor(r/4). The year's doomsday number is D = (a + q + r + t) mod 7. “floor” means discard the fractional portion; “mod 7” means keep the remainder after division by seven.</p><p><strong>Worked example:</strong> For 2026, the century anchor is Tuesday, a = 2. The final two digits are y = 26, so q = 2, r = 2, and t = 0. Therefore, D = (2 + 2 + 2 + 0) mod 7 = 6, or Saturday. Every 2026 doomsday reference date, including October 10, falls on Saturday.</p><h3><strong>Step 5: Count from the nearest reference date</strong></h3><p>To check October 31, 2026, compare it with October 10. The dates are 21 days apart, exactly three weeks, so October 31 is also Saturday. For a date that is not a multiple of seven days away, add or subtract the remaining number of days and reduce to a weekday between Sunday (0) and Saturday (6).</p><p><strong>Leap-year detail: </strong>use January 4 and February 29 for a leap year, not January 3 and February 28. The other monthly reference dates stay the same. This teaching algorithm assumes the Gregorian calendar; historical local adoption dates may require special treatment.</p><section class="cp-accordion-section cp-accordion-faq" aria-labelledby="cp-apr-faq-section-title"><h2 class="cp-doc-faq-heading" id="cp-apr-faq-section-title"><strong>Common questions</strong></h2><div class="cp-accordion-list"><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-1-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-1-panel"><h3 class="cp-accordion-question-text">Does the start date count?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-1-panel" role="region" aria-labelledby="cp-apr-faq-1-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">In a typical forward date-range count, the starting date belongs to the span while the end date is excluded unless you select inclusive counting. In date addition, however, the start date is generally day zero. These are distinct conventions, so check the wording on the actual tool.</p></div></div></div></div><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-2-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-2-panel"><h3 class="cp-accordion-question-text">Do business days always exclude federal holidays?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-2-panel" role="region" aria-labelledby="cp-apr-faq-2-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">No. They exclude exactly the nonworking days defined by the selected calendar. Some calculations remove weekends only, while others allow an explicitly selected holiday list. Neither definition automatically knows your employer's schedule.</p></div></div></div></div><div class="cp-accordion-item" data-open="false"><h3 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-faq-3-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-3-panel"><h3 class="cp-accordion-question-text">Can a day counter handle pregnancy or shipping deadlines?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h3><div class="cp-accordion-panel" id="cp-apr-faq-3-panel" role="region" aria-labelledby="cp-apr-faq-3-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-faq-answer">It can count days for general planning, but an estimated pregnancy date is not clinical guidance, and a shipping or contractual deadline can have special cutoffs, holiday calendars, and service rules that a generic date calculator does not model.</p></div></div></div></div></div></section><section class="cp-accordion-section cp-accordion-sources" aria-label="Sources and methodology"><div class="cp-accordion-list"><div class="cp-accordion-item" data-open="false"><h2 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-sources-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-sources-panel"><h2 class="cp-accordion-question-text">Sources and methodology</h2><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h2><div class="cp-accordion-panel" id="cp-apr-sources-panel" role="region" aria-labelledby="cp-apr-sources-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p>Calendar calculations and illustrative weekday counts above were independently checked using Gregorian date arithmetic. The Doomsday example follows the standard integer-and-remainder method. Holiday examples describe U.S. federal observance rules and should not be generalized to every workplace.</p><p class="cp-doc-source"><a href="https://aa.usno.navy.mil/faq/leap_years">U.S. Naval Observatory: Gregorian leap-year rules</a></p><p class="cp-doc-source"><a href="https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/">U.S. Office of Personnel Management: Federal holidays and observed dates</a></p><p class="cp-doc-source"><a href="https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/">U.S. Office of Personnel Management: 2026 federal holiday schedule</a></p><p class="cp-doc-source"><a href="https://www.timeanddate.com/date/doomsday-weekday.html">Time and Date: Conway’s Doomsday algorithm</a></p></div></div></div></div></div></section></article>
+</main></div><script>(() => {
   'use strict';
   const root = document.getElementById('calcpro-day-root');
   if (!root) return;
@@ -285,7 +271,112 @@
   }
   const formatInteger=n=>n.toLocaleString('en-US');
 
+  let dayPickerSequence=0;
   function groupFor(role){return root.querySelector(`[data-calcpro-day-date="${role}"]`);}
+  function closeDayPicker(wrapper,returnFocus){
+    const trigger=wrapper.querySelector('.calcpro-day-day-trigger');
+    const options=wrapper.querySelector('.calcpro-day-day-options');
+    options.hidden=true;
+    trigger.setAttribute('aria-expanded','false');
+    if(returnFocus)trigger.focus();
+  }
+  function renderDayPicker(group){
+    const day=group.querySelector('[data-calcpro-day-part="day"]');
+    const label=day.getAttribute('aria-label')||'day';
+    const wrapper=day.parentElement;
+    if(!wrapper.classList.contains('calcpro-day-day-picker'))return;
+    const trigger=wrapper.querySelector('.calcpro-day-day-trigger');
+    const options=wrapper.querySelector('.calcpro-day-day-options');
+    trigger.querySelector('.calcpro-day-day-value').textContent=day.value;
+    trigger.setAttribute('aria-label',`Choose ${label.replace(/ day$/,'')}, day ${day.value}`);
+    options.replaceChildren();
+    for(const option of day.options){
+      const button=document.createElement('button');
+      button.type='button';
+      button.textContent=option.value;
+      button.setAttribute('aria-pressed',String(option.value===day.value));
+      button.tabIndex=option.value===day.value?0:-1;
+      button.addEventListener('click',()=>{
+        day.value=option.value;
+        day.dispatchEvent(new Event('change',{bubbles:true}));
+        closeDayPicker(wrapper,true);
+      });
+      options.appendChild(button);
+    }
+  }
+  function initDayPicker(group){
+    const day=group.querySelector('[data-calcpro-day-part="day"]');
+    const label=day.getAttribute('aria-label')||'day';
+    const wrapper=document.createElement('span');
+    wrapper.className='calcpro-day-day-picker';
+    const trigger=document.createElement('button');
+    trigger.type='button';
+    trigger.className='calcpro-day-day-trigger';
+    trigger.setAttribute('aria-label',`Choose ${label}`);
+    trigger.setAttribute('aria-haspopup','dialog');
+    trigger.setAttribute('aria-expanded','false');
+    const value=document.createElement('span');
+    value.className='calcpro-day-day-value';
+    trigger.appendChild(value);
+    const options=document.createElement('div');
+    options.className='calcpro-day-day-options';
+    options.id=`calcpro-day-options-${++dayPickerSequence}`;
+    options.setAttribute('role','dialog');
+    options.setAttribute('aria-label',`Choose ${label}`);
+    options.hidden=true;
+    trigger.setAttribute('aria-controls',options.id);
+    day.classList.add('calcpro-day-day-native');
+    day.tabIndex=-1;
+    day.setAttribute('aria-hidden','true');
+    day.parentNode.insertBefore(wrapper,day);
+    wrapper.append(trigger,options,day);
+    trigger.addEventListener('click',()=>{
+      if(options.hidden)openDayPicker(group);
+      else closeDayPicker(wrapper,false);
+    });
+    trigger.addEventListener('keydown',event=>{
+      if((event.key==='ArrowDown'||event.key==='ArrowUp')&&options.hidden){
+        event.preventDefault();
+        openDayPicker(group);
+      }else if(event.key==='Escape'&&!options.hidden){
+        event.preventDefault();
+        closeDayPicker(wrapper,true);
+      }
+    });
+    options.addEventListener('keydown',event=>{
+      const buttons=Array.from(options.querySelectorAll('button'));
+      const current=buttons.indexOf(document.activeElement);
+      let next=current;
+      if(event.key==='ArrowRight')next=current+1;
+      else if(event.key==='ArrowLeft')next=current-1;
+      else if(event.key==='ArrowDown')next=current+7;
+      else if(event.key==='ArrowUp')next=current-7;
+      else if(event.key==='Home')next=0;
+      else if(event.key==='End')next=buttons.length-1;
+      else if(event.key==='Escape'){
+        event.preventDefault();
+        closeDayPicker(wrapper,true);
+        return;
+      }else return;
+      event.preventDefault();
+      buttons[Math.max(0,Math.min(buttons.length-1,next))].focus();
+    });
+    wrapper.addEventListener('focusout',event=>{
+      if(!wrapper.contains(event.relatedTarget))closeDayPicker(wrapper,false);
+    });
+  }
+  function openDayPicker(group){
+    const wrapper=group.querySelector('.calcpro-day-day-picker');
+    for(const other of root.querySelectorAll('.calcpro-day-day-picker')){
+      if(other!==wrapper)closeDayPicker(other,false);
+    }
+    renderDayPicker(group);
+    const options=wrapper.querySelector('.calcpro-day-day-options');
+    options.hidden=false;
+    wrapper.querySelector('.calcpro-day-day-trigger').setAttribute('aria-expanded','true');
+    const selected=options.querySelector('[aria-pressed="true"]');
+    if(selected)selected.focus();
+  }
   function setDateGroup(group,parts){
     const month = group.querySelector('[data-calcpro-day-part="month"]');
     const year = group.querySelector('[data-calcpro-day-part="year"]');
@@ -301,6 +392,7 @@
     day.replaceChildren();
     for(let i=1;i<=max;i++){const option=new Option(String(i),String(i));day.add(option);}
     day.value=String(selected);
+    renderDayPicker(group);
     syncPicker(group);
   }
   function syncPicker(group){
@@ -326,16 +418,31 @@
     const month=group.querySelector('[data-calcpro-day-part="month"]');
     const day=group.querySelector('[data-calcpro-day-part="day"]');
     const picker=group.querySelector('input[type=date]');
+    initDayPicker(group);
     setDateGroup(group,initial);
-    month.addEventListener('change',()=>refreshDays(group));
-    year.addEventListener('change',()=>refreshDays(group));
-    day.addEventListener('change',()=>syncPicker(group));
+    month.addEventListener('change',()=>{
+      closeDayPicker(group.querySelector('.calcpro-day-day-picker'),false);
+      refreshDays(group);
+    });
+    year.addEventListener('change',()=>{
+      closeDayPicker(group.querySelector('.calcpro-day-day-picker'),false);
+      refreshDays(group);
+    });
+    day.addEventListener('change',()=>{
+      renderDayPicker(group);
+      syncPicker(group);
+    });
     picker.addEventListener('change',()=>{
       if(!/^\d{4}-\d\d-\d\d$/.test(picker.value))return;
       const [y,m,d]=picker.value.split('-').map(Number);
       if(y>=1&&y<=9999)setDateGroup(group,{year:y,month:m,day:d});
     });
   }
+  root.addEventListener('click',event=>{
+    const target=event.target;
+    if(target&&typeof target.closest==='function'&&target.closest('.calcpro-day-day-picker'))return;
+    for(const wrapper of root.querySelectorAll('.calcpro-day-day-picker'))closeDayPicker(wrapper,false);
+  });
 
   function nthWeekday(year,month,weekdayTarget,n){
     const first=weekday(ordinal(year,month,1));

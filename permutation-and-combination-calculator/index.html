@@ -14,9 +14,10 @@
   <link rel="stylesheet" href="/assets/css/style.css?v=20261117-2" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css" crossorigin="anonymous" data-n-g=""> 
-  <!--ogtags-->
-  <!--schema--><style id="calcpro-pc-tool-css">
-/* Scoped to this calculator only; CalcPro global styles are untouched. */
+  <title>Permutation and Combination Calculator | nPr, nCr &amp; Examples</title><meta name="title" content="Permutation and Combination Calculator | nPr, nCr &amp; Examples"><meta name="description" content="Calculate permutations and combinations without repetition. Learn nPr and nCr formulas, compare order and repetition, and follow worked examples."><link rel="canonical" href="https://www.calculator.net/permutation-and-combination-calculator.html/"><meta property="og:type" content="website"><meta property="og:url" content="https://www.calculator.net/permutation-and-combination-calculator.html/"><meta property="og:title" content="Permutation and Combination Calculator | nPr, nCr &amp; Examples"><meta property="og:description" content="Calculate permutations and combinations without repetition. Learn nPr and nCr formulas, compare order and repetition, and follow worked examples."><meta property="og:site_name" content="Permutation and Combination Calculator"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://www.calculator.net/permutation-and-combination-calculator.html/"><meta name="twitter:title" content="Permutation and Combination Calculator | nPr, nCr &amp; Examples"><meta name="twitter:description" content="Calculate permutations and combinations without repetition. Learn nPr and nCr formulas, compare order and repetition, and follow worked examples.">
+
+  <!--schema-->
+<style>
 .calcpro-pc-root {
   width:100%; max-width:728px; font-family:Arial,Helvetica,sans-serif;
   color:#0b0b0b; font-size:15px; line-height:1.4;
@@ -33,33 +34,33 @@
   font-size:20px; line-height:20px;
 }
 .calcpro-pc-root .calcpro-pc-grid {
-  display:grid; grid-template-columns:291px minmax(0,1fr);
+  display:grid; grid-template-columns:320px minmax(0,1fr);
   gap:40px; align-items:start;
 }
 .calcpro-pc-root .calcpro-pc-panel {
   min-width:0; width:100%; padding:8px; background:#eee; border:1px solid #bcbcbc;
 }
 .calcpro-pc-root .calcpro-pc-field {
-  display:grid; grid-template-columns:minmax(0,1fr) 90px; gap:7px;
+  display:grid; grid-template-columns:minmax(0,1fr) 100px; gap:5px;
   min-height:29px; align-items:center; margin:0 0 4px;
 }
-.calcpro-pc-root .calcpro-pc-field label {font-size:14px; line-height:1.25;}
+.calcpro-pc-root .calcpro-pc-field label {font-size:16px; line-height:1.25;}
 .calcpro-pc-root .calcpro-pc-field input {
-  display:block; width:100%; min-width:0; height:29px; border:1px solid #244f7b;
+  display:block; width:100%; min-width:0; height:30px; border:1px solid #125217;
   border-radius:1px; padding:3px 6px; background:#fff; color:#070707;
-  font:16px Arial,Helvetica,sans-serif; box-shadow:0 1px 3px #aaa;
+  font:16px Arial,Helvetica,sans-serif; box-shadow:1px 1px 2px #666;
   appearance:none;
 }
 .calcpro-pc-root .calcpro-pc-field input:focus-visible {
-  outline:2px solid #2372b8; outline-offset:1px;
+  outline:2px solid #125217; outline-offset:-2px;
 }
 .calcpro-pc-root .calcpro-pc-field input[aria-invalid="true"] {border:2px solid #ad2222;}
 .calcpro-pc-root .calcpro-pc-actions {margin-top:11px; display:flex; justify-content:center; align-items:center; gap:5px;}
 .calcpro-pc-root .calcpro-pc-btn {
-  min-height:38px; border:0; border-radius:0; color:#fff; padding:6px 10px;
-  font:700 14px Arial,Helvetica,sans-serif; cursor:pointer;
+  min-height:40px; border:0; border-radius:0; color:#fff; padding:6px 10px;
+  font:700 18px Arial,Helvetica,sans-serif; cursor:pointer;
 }
-.calcpro-pc-root .calcpro-pc-btn-calc {background:#4c7e22; display:inline-flex; gap:15px; align-items:center;}
+.calcpro-pc-root .calcpro-pc-btn-calc {background:#125217; display:inline-flex; gap:2px; align-items:center;}
 .calcpro-pc-root .calcpro-pc-btn-calc:hover {background:#3d691a;}
 .calcpro-pc-root .calcpro-pc-btn-clear {background:#a4a4a4; font-weight:400;}
 .calcpro-pc-root .calcpro-pc-btn-clear:hover {background:#898989;}
@@ -89,7 +90,7 @@
 .calcpro-pc-root .calcpro-pc-save:disabled {opacity:.45; cursor:not-allowed;}
 .calcpro-pc-root .calcpro-pc-result-row {
   display:flex; flex-wrap:wrap; align-items:center; column-gap:3px; row-gap:6px;
-  min-height:54px; padding:10px 0 9px; font-size:16px;
+  min-height:54px; padding:10px 0 9px; font-size:19px;
 }
 .calcpro-pc-root .calcpro-pc-result-name {white-space:nowrap;}
 .calcpro-pc-root .calcpro-pc-frac {
@@ -114,10 +115,9 @@
   .calcpro-pc-root .calcpro-pc-hint, .calcpro-pc-root .calcpro-pc-actions,
   .calcpro-pc-root .calcpro-pc-save {display:none;}
   .calcpro-pc-root .calcpro-pc-panel {background:#fff;}
-}
+}.info-bar{margin-bottom:5px!important;}
 </style>
-</head><body><div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / <span>Math Calculators</span> / Permutation and Combination Calculator</nav><h1 class="cp-page-title">Permutation and Combination Calculator</h1><p class="cp-intro">Find how many ways you can choose <strong>r</strong> distinct items from a set of <strong>n</strong> items, with order considered (permutations) or ignored (combinations). This calculator uses selections without repetition.</p><section aria-label="Calculator" class="cp-tool-area"><div class="calcpro-pc-root" id="calcpro-pc-root">
-  <div class="calcpro-pc-hint"><span class="calcpro-pc-hint-icon" aria-hidden="true">▼</span><span>Modify the values and click the Calculate button to use</span></div>
+</head><body><div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / <span>Math Calculators</span> / Permutation and Combination Calculator</nav><h1 class="cp-page-title">Permutation and Combination Calculator</h1><p class="cp-intro">Use this permutation and combination calculator to count how many ways you can arrange or select items from a set. It reports two answers for the same inputs: permutations when order matters and combinations when order does not. The calculator counts selections without repetition, each item can be used at most once in a selection.</p><section aria-label="Calculator" class="cp-tool-area"><div class="calcpro-pc-root" id="calcpro-pc-root">
   <div class="calcpro-pc-grid">
     <form class="calcpro-pc-panel" id="calcpro-pc-form" novalidate>
       <div class="calcpro-pc-field"><label for="calcpro-pc-n">Total Amount in a Set (n)</label><input id="calcpro-pc-n" name="n" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="off" value="6" aria-describedby="calcpro-pc-input-help" required></div>
@@ -136,32 +136,7 @@
       <p id="calcpro-pc-save-status" class="calcpro-pc-save-status" role="status" hidden></p>
     </section>
   </div>
-</div></section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article"><h2>How to Use the Permutation and Combination Calculator</h2>
-<p>Enter the total number of distinct items in the set as <strong>n</strong>, and the number you want to select as <strong>r</strong>. Select <strong>Calculate</strong> to see both counts at once. The results update in the green-headed panel to the right of the inputs on wider screens and below the inputs on narrow screens.</p>
-<p>Use <strong>Clear</strong> to erase both values and hide the previous results. The small <strong>save</strong> control in the result header downloads the current calculation as a text file.</p>
-<h2>Permutation and Combination Formulas</h2>
-<h3>Permutations: order matters</h3>
-<p>When each item can be used at most once, the number of ordered selections is <strong>nPr = n! / (n − r)!</strong>. Here, <strong>!</strong> represents factorial: for example, 5! = 5 × 4 × 3 × 2 × 1.</p>
-<h3>Combinations: order does not matter</h3>
-<p>The number of unordered selections is <strong>nCr = n! / [r! × (n − r)!]</strong>. Each group of r items has r! possible arrangements, so combinations count those arrangements only once.</p>
-<div class="cp-tip"><strong>Key difference:</strong> Selecting first place and second place is a permutation. Selecting two teammates without assigned roles is a combination.</div>
-<h2>Worked Example: Select 2 of 6 Items</h2>
-<p>For a set of six distinct items with a subset of two, permutations equal <strong>6 × 5 = 30</strong>. Combinations equal <strong>(6 × 5) ÷ (2 × 1) = 15</strong>. These are the default results shown when the page loads.</p>
-<h2>Input Rules and Interpretation</h2>
-<p>Inputs must be nonnegative whole numbers with <strong>0 ≤ r ≤ n ≤ 10,000</strong>. This implementation uses arbitrary-precision integer arithmetic, so it does not round large counts to floating-point approximations. Very large results may have thousands of digits.</p>
-<p>This calculator assumes that each item is distinct and can be selected only once. It does not calculate arrangements with replacement (such as drawing the same item multiple times).</p>
-<h2>Frequently Asked Questions</h2>
-<h3>When should I use a permutation instead of a combination?</h3>
-<p>Use a permutation when choosing the same items in a different order changes the outcome, such as assigning ranked places. Use a combination when only membership matters, such as forming a committee.</p>
-<h3>What happens when r = 0?</h3>
-<p>There is exactly one way to select no items: the empty selection. Therefore, both nP0 and nC0 equal 1.</p>
-<h3>What happens when r = n?</h3>
-<p>All n items can be arranged in n! different orders, so nPn = n!. There is only one way to select all n items without regard to order, so nCn = 1.</p>
-<h3>Why do permutations always count at least as many outcomes as combinations?</h3>
-<p>Each unordered group of r items corresponds to r! different orders. As a result, nPr = nCr × r!.</p>
-<h2>Sources and Further Reading</h2>
-<p>For the underlying combinatorics definitions and formulas, see <a href="https://mathworld.wolfram.com/Permutation.html" target="_blank" rel="noopener noreferrer">Wolfram MathWorld: Permutation</a> and <a href="https://mathworld.wolfram.com/BinomialCoefficient.html" target="_blank" rel="noopener noreferrer">Wolfram MathWorld: Binomial Coefficient</a>.</p>
-<p class="cp-page-footer">CalcPro — mathematical results are for informational and educational purposes.</p></article></main></div><script id="calcpro-pc-tool-js">
+</div></section></div><aside aria-label="Advertisement and related calculators" class="cp-sidebar"><section aria-label="Advertisement" class="cp-ad-area"><div class="cp-ad-slot" id="cp-ad-slot"><span>Advertisement</span><!-- AD CODE INSERT HERE. Keep the outer ad slot. --></div></section></aside><article class="cp-article"><h2><strong>How to Use the Calculator</strong></h2><p>Enter Total Amount in a Set (n), the number of distinct available items, and Amount in each Sub-Set (r), the number you want to select. Choose whole-number values with 0 ≤ r ≤ n. The result gives both nPr (ordered arrangements) and nCr (unordered selections). It counts possibilities; it does not display a list of every arrangement.</p><p>For example, with n = 6 and r = 2, the permutation result is 6 × 5 = 30, while the combination result is 30 ÷ 2 = 15. These are counts of possible outcomes, not probabilities or percentages. The two answers describe different types of outcomes from exactly the same input values.</p><h2><strong>Permutation vs. Combination: What Changes?</strong></h2><p>The decisive question is whether switching the positions of two selected items creates a different outcome. Suppose A, B, and C are available and you pick two. If the first item has a different role from the second, A then B differs from B then A: there are six ordered choices. If you are simply forming a two-item group, <strong>{A, B} and {B, A} represent the same group:</strong> there are three combinations.</p><figure class="cp-doc-figure"><img alt="Permutation vs. Combination: What Changes?" class="cp-doc-image" decoding="async" loading="lazy" src="/assets/images/permutation-vs-combination-what-changes.png" /><figcaption><em>Figure 1. Choosing two of three distinct items produces six permutations but only three combinations when repetition is not allowed.</em></figcaption></figure><p><strong>Both methods follow the multiplication rule:</strong> multiply the number of available choices at each step. The difference is whether you later divide away different orders of the same selected group.</p><h2><strong>Factorials and the Counting Notation</strong></h2><p>The factorial symbol ! means a descending product. For instance, 5! = 5 × 4 × 3 × 2 × 1 = 120. By definition, 0! = 1. In the formulas below, n is the number of distinct available items and r is the number selected; nPr is also written P(n, r), while nCr is also written C(n, r) or “n choose r.”</p><h2><strong>Permutations Without Repetition (Order Matters)</strong></h2><p>A permutation is an ordered selection of r distinct items from n distinct available items. For the first position you have n choices, then n − 1 for the second, and so on until you fill r positions. That gives the product n(n − 1)⋯(n − r + 1).</p><p class="formula"><strong>Formula: </strong>nPr = n! / (n − r)! for 0 ≤ r ≤ n.</p><p>Why it works: n! counts arrangements of all n items. The unused n − r items can appear in (n − r)! different orders without changing the first r positions. Dividing by that factor removes the irrelevant tail.</p><h3><strong>Worked Example: Awarding Three Distinct Prizes</strong></h3><p>Eight finalists are eligible for gold, silver, and bronze prizes, and no finalist may win more than one prize. Here n = 8 and r = 3. Since the prizes differ, selecting the same three people in a different order changes the outcome.</p><p class="formula">8P3 = 8! / 5! = 8 × 7 × 6 = 336.</p><p><strong>There are 336 possible ordered outcomes: </strong>eight options for gold, seven remaining for silver, and six remaining for bronze. Selecting all n items in order gives nPn = n!.</p><h2><strong>Combinations Without Repetition (Order Does Not Matter)</strong></h2><p>A combination is a group of r distinct items chosen from n distinct available items. If the group contains the same members, the order in which they were picked makes no difference. Each group of r distinct items corresponds to r! different permutations, so divide the permutation count by r!.</p><p class="formula"><strong>Formula:</strong> nCr = n! / [r!(n − r)!] = nPr / r! for 0 ≤ r ≤ n.</p><p>This count is called a binomial coefficient, often written with n above r in parentheses. It is also the coefficient of the corresponding term in the binomial expansion of (a + b)ⁿ. A convenient symmetry is nCr = nC(n − r): choosing which r items to include is equivalent to choosing which n − r items to leave out.</p><h3><strong>Worked Example: Choosing Books for a Display</strong></h3><p>A library has 12 distinct books and space to showcase 4. Only the collection matters, not the position of each book. Here n = 12 and r = 4.</p><p class="formula">12C4 = 12! / (4! × 8!) = (12 × 11 × 10 × 9) / (4 × 3 × 2 × 1) = 11,880 / 24 = 495.</p><p>There are 495 possible four-book groups. If all four display positions were distinct and order mattered, the relevant permutation count would instead be 12P4 = 11,880.</p><h2><strong>What If Repetition Is Allowed?</strong></h2><p>The calculator above handles only the no-repetition case. Some related counting problems let an item or type be selected repeatedly. The formulas below are provided for understanding and are not additional modes of the calculator.</p><h3><strong>Ordered Selections With Repetition</strong></h3><p>If each of r positions can independently use any of n available types, there are n choices each time, so the count is nʳ. For example, a four-digit code using digits 0–9 with repeated digits permitted has 10⁴ = 10,000 sequences, including codes beginning with zero. Restrictions such as a banned leading zero require a different count.</p><h3><strong>Unordered Selections With Repetition</strong></h3><p>If you choose r items from n types, have enough of every type, and do not care about order, use (n + r − 1)Cr = (n + r − 1)! / [r!(n − 1)!] for n ≥ 1. The formula is sometimes explained by “stars <strong>and bars”: </strong>represent selected items with r stars and separate the n item types with n − 1 bars.</p><p>For example, choosing four scoops from three flavors, with unlimited supply and no attention to scoop order, gives (3 + 4 − 1)C4 = 6C4 = 15 flavor-count combinations. This is different from choosing four distinct objects once each.</p><h2><strong>Choose the Right Counting Rule</strong></h2><p class="cp-doc-pro-tip"><strong>💡 Tip: </strong>Use the table to classify a problem before substituting values. Each sample count uses n = 3 available distinct types and r = 2 selections; only the first two rows are computed by this calculator.</p><div aria-label="APR comparison table 1" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>Order matters?</strong></p></th><th scope="col"><p><strong>Repetition?</strong></p></th><th scope="col"><p><strong>Counting rule</strong></p></th><th scope="col"><p><strong>If n = 3, r = 2</strong></p></th></tr><tr><td><p>Yes</p></td><td><p>No</p></td><td><p>nPr = n! / (n − r)!</p></td><td><p>3P2 = 6</p></td></tr><tr><td><p>No</p></td><td><p>No</p></td><td><p>nCr = n! / [r!(n − r)!]</p></td><td><p>3C2 = 3</p></td></tr><tr><td><p>Yes</p></td><td><p>Yes</p></td><td><p>nʳ</p></td><td><p>3² = 9</p></td></tr><tr><td><p>No</p></td><td><p>Yes</p></td><td><p>(n + r − 1)Cr</p></td><td><p>4C2 = 6</p></td></tr></tbody></table></div><p>The multiplication principle is often better for special constraints. If a password's first character must be a letter but later characters may be letters or digits, for example, count choices position by position instead of applying a single unrestricted nPr or nʳ formula.</p><h2><strong>Input Limits and Common Mistakes</strong></h2><p>The set must contain distinct items for the no-repetition formulas. If several physical objects are indistinguishable, treating each as a different labeled item can overcount the meaningful outcomes. “No repetition” means you cannot pick the same individual item twice; it does not mean your original list cannot contain objects that look alike.</p><p>With no replacement, you cannot select r &gt; n distinct items. A zero-item selection has exactly one outcome, the empty selection, so nP0 = nC0 = 1. Choosing every distinct item as a group also has one combination, nCn = 1, while ordering them gives n! permutations. Mathematically, if n = r = 0, both no-repetition counts equal 1.</p><p>Very large factorials grow quickly. Simplify ratios before multiplying whenever possible: 20P3 is 20 × 19 × 18, not a requirement to expand 20! in full. All valid nPr and nCr counts are whole numbers; rounding intermediate factorial results can create an incorrect answer. When selecting values, use nonnegative whole numbers and distinguish mathematical results from interface-specific input limits.</p><section class="cp-accordion-section cp-accordion-sources" aria-label="Sources and methodology"><div class="cp-accordion-list"><div class="cp-accordion-item" data-open="false"><h2 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-sources-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-sources-panel"><h2 class="cp-accordion-question-text">Sources and Further Learning</h2><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h2><div class="cp-accordion-panel" id="cp-apr-sources-panel" role="region" aria-labelledby="cp-apr-sources-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p class="cp-doc-source"><a href="https://math.libretexts.org/Courses/Community_College_of_Denver/MAT_1320_Finite_Mathematics_2e/07%3A_Sets_and_Counting/7.03%3A_Permutations">Mathematics LibreTexts: Permutations and nPr</a></p><p class="cp-doc-source"><a href="https://math.libretexts.org/Courses/Community_College_of_Denver/MAT_1320_Finite_Mathematics_2e/07%3A_Sets_and_Counting/7.04%3A_Combinations">Mathematics LibreTexts: Combinations and nCr</a></p><p class="cp-doc-source"><a href="https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Combinatorics_%28Morris%29/02%3A_Enumeration/05%3A_Counting_with_Repetitions/5.01%3A_Unlimited_Repetition">Mathematics LibreTexts: Counting With Repetition</a></p></div></div></div></div></div></section></article></main></div><script id="calcpro-pc-tool-js">
 (() => {
   'use strict';
   const root = document.getElementById('calcpro-pc-root');
