@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex, nofollow, /noarchive, nosnippet">
   <title>SmartCalculator.io - Free Online Calculators</title>
   <style>
     :root{--navy:#093d56;--teal:#087d82;--aqua:#d9f4f2;--line:#bdd5dd;--text:#081e31;--muted:#536779}
@@ -27,7 +27,7 @@
 
     main{min-height:620px;padding:26px 0 56px;background:#fff}
     .container{width:min(1120px,calc(100% - 48px));margin:auto}
-    .hero{display:grid;grid-template-columns:minmax(0,1fr) 402px;gap:38px;align-items:center;margin-bottom:34px}
+    .hero{display:grid;grid-template-columns:minmax(0,1fr) 480px;gap:30px;align-items:center;margin-bottom:34px}
     .hero h1{margin:0 0 9px;font-size:38px;line-height:1.08;letter-spacing:-1.2px;color:#09233a}
     .hero p{margin:0 0 23px;color:#435365;font-size:15px;line-height:1.55}
     .searchbox{display:flex;width:535px;max-width:100%;height:44px}
@@ -35,22 +35,27 @@
     .mini-search{font-size:20px;color:#087d82}
     .searchbox input{width:100%;border:0;outline:0;background:transparent;font-size:12px}
     .searchbox button{width:105px;border:0;border-radius:0 6px 6px 0;background:#087d82;color:#fff;font-size:13px;font-weight:700;cursor:pointer}
+    .search-message{min-height:17px;margin-top:6px;color:#b42318;font-size:12px}
 
-    .calculator{height:236px;border:1px solid #bac5cc;border-radius:8px;background:#fff;padding:10px 11px 9px;box-shadow:0 2px 5px rgba(26,68,82,.10)}
-    .calc-display{height:58px;border-bottom:1px solid #e0e5e7;padding:0 7px 4px;text-align:right}
-    .calc-display strong{display:block;font-size:25px;line-height:31px}
-    .calc-display input{width:100%;height:31px;border:0;outline:0;text-align:right;color:#091b29;background:transparent;font-size:25px;font-weight:800;font-family:Arial,Helvetica,sans-serif}
-    .angle-controls{display:flex;justify-content:flex-end;gap:8px;font-size:10px}
+    .calculator{width:100%;min-height:388px;border:1px solid #bac5cc;border-radius:12px;background:#fff;padding:14px;box-shadow:0 8px 24px rgba(26,68,82,.13)}
+    .calc-display{height:80px;border:1px solid #dce7e9;border-radius:8px;padding:8px 12px 9px;text-align:right;background:#f7fbfb}
+    .calc-display input{width:100%;height:41px;border:0;outline:0;text-align:right;color:#091b29;background:transparent;font-size:30px;font-weight:800;font-family:Arial,Helvetica,sans-serif}
+    .calc-message{height:17px;margin:2px 1px 0;color:#536779;font-size:11px;text-align:right}
+    .calc-message.error{color:#b42318}
+    .angle-controls{min-height:27px;display:flex;align-items:center;justify-content:flex-end;gap:14px;padding-right:4px;font-size:12px;color:#536779}
     .angle-controls label{display:flex;align-items:center}
     .angle-controls input{accent-color:#087d82}
-    .calc-grid{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;margin-top:7px}
-    .key{height:24px;border:1px solid #b7c8d1;border-radius:5px;background:#edf6f7;color:#0a2334;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:none}
-    .key.fn{background:#ecf7f6}
-    .key.num{background:#f1f5f7}
-    .key.zero{grid-column:auto}
+    .calc-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:8px}
+    .key{min-width:0;height:39px;border:1px solid #d3e0e4;border-radius:7px;background:#edf6f7;color:#0a2334;font-size:16px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 2px rgba(26,68,82,.07);cursor:pointer;user-select:none}
+    .key:hover{border-color:#72aaa9;background:#e2f2f1}
+    .key:active{transform:translateY(1px)}
+    .key:focus-visible{outline:2px solid #087d82;outline-offset:2px}
+    .key.fn{background:#ecf7f6;color:#075c63}
+    .key.num{background:#fff}
+    .key.action{background:#e7eef1}
+    .key.operator{background:#e2f1f0;color:#075c63}
     .key.equals{background:#087d82;color:#fff;border-color:#087d82}
-    .key.ac{grid-column:auto}
-    .key.rnd{grid-column:auto}
+    .key.equals:hover{background:#066a70}
 
     .section-title{display:flex;align-items:center;gap:10px;margin:0 0 16px;font-size:22px;line-height:1.2}
     .section-title:before{content:"";width:5px;height:28px;border-radius:4px;background:#087d82}
@@ -66,6 +71,7 @@
     .popular-title{margin-bottom:12px}
     .popular-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:13px;margin-bottom:30px}
     .popular-card{height:94px;border:1px solid #dfe8ea;border-radius:8px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:8px 5px 6px;text-align:center;box-shadow:0 1px 2px rgba(0,0,0,.06);font-size:12px;font-weight:800;line-height:1.08}
+    .popular-card[hidden]{display:none}
     .popular-card svg{width:32px;height:32px;margin:2px 0 7px;color:#087d82;stroke:currentColor;fill:none;stroke-width:1.7}
     .popular-card:nth-last-child(-n+6){height:94px}
 
@@ -83,14 +89,14 @@
     .footer-links{width:100%;display:flex;justify-content:center;gap:30px;font-size:11px;font-weight:700}
 
     @media(max-width:900px){
-      .nav{width:calc(100% - 32px)}.navlinks a:not(.active){display:none}.hero{grid-template-columns:1fr}.calculator{width:444px;max-width:100%;margin:auto}.category-grid{grid-template-columns:repeat(2,1fr)}.popular-grid{grid-template-columns:repeat(3,1fr)}.container{width:calc(100% - 32px)}.features{width:100%}.footer-links{gap:14px}
+      .nav{width:calc(100% - 32px)}.navlinks a:not(.active){display:none}.hero{grid-template-columns:1fr}.calculator{width:min(560px,100%);max-width:100%;margin:auto}.category-grid{grid-template-columns:repeat(2,1fr)}.popular-grid{grid-template-columns:repeat(3,1fr)}.container{width:calc(100% - 32px)}.features{width:100%}.footer-links{gap:14px}
     }
     @media(max-width:560px){
       .topbar,.nav{height:62px}.navlinks{gap:10px}.navlinks a{display:none}.navlinks .active{display:block}.brand{font-size:16px}.hero h1{font-size:31px}.searchbox{height:42px}.category-grid{grid-template-columns:1fr}.popular-grid{grid-template-columns:repeat(2,1fr)}.features{height:auto;grid-template-columns:1fr;padding:16px;gap:16px}.feature{justify-content:flex-start}.footer-inner{width:calc(100% - 32px)}.footer-links a:nth-last-child(-n+3){display:none}
     }
-    @media(max-width:1100px){
+    @media(min-width:901px) and (max-width:1100px){
       .nav,.container,.footer-inner{width:calc(100% - 40px)}
-      .hero{grid-template-columns:minmax(0,1fr) 380px;gap:24px}
+      .hero{grid-template-columns:minmax(0,1fr) 430px;gap:24px}
       .category-grid{gap:12px}
       .popular-grid{gap:10px}
     }
@@ -103,7 +109,7 @@
       .hero h1{font-size:34px}
       .hero p br{display:none}
       .searchbox{width:100%}
-      .calculator{width:min(444px,100%)}
+      .calculator{width:min(560px,100%)}
       .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
       .popular-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
       .features{height:auto;min-height:82px;padding:14px 16px}
@@ -123,9 +129,9 @@
       .hero p{font-size:14px}
       .searchbox{height:42px}
       .searchbox button{width:82px}
-      .calculator{height:228px;padding:8px}
-      .calc-grid{gap:3px}
-      .key{height:23px;font-size:10px}
+      .calculator{min-height:0;padding:10px}
+      .calc-grid{gap:6px}
+      .key{height:39px;font-size:12px}
       .section-title{font-size:20px}
       .category-grid{grid-template-columns:1fr}
       .category-card{min-height:170px}
@@ -141,9 +147,9 @@
     @media(max-width:380px){
       .nav,.container,.footer-inner{width:calc(100% - 20px)}
       .brand strong{font-size:14px}
-      .calculator{height:220px}
-      .calc-grid{gap:2px}
-      .key{height:22px;font-size:9px}
+      .calculator{padding:8px}
+      .calc-grid{gap:5px}
+      .key{height:36px;font-size:11px}
       .popular-grid{gap:6px}
       .footer-links{font-size:10px;gap:8px 12px}
     }
@@ -153,7 +159,7 @@
   <header class="topbar">
     <nav class="nav" aria-label="Main navigation">
       <a class="brand" href="#"><span class="brand-icon"><i></i><i></i><i></i><i></i><i></i></span><strong>Smart<span>Calculator.io</span></strong></a>
-      <div class="navlinks"><a class="active" href="#">Home</a><a class="dropdown" href="#">Calculators</a><a class="dropdown" href="#">Categories</a><a href="#">About Us</a><a href="#">Contact Us</a><button class="search-icon" aria-label="Search"></button></div>
+      <div class="navlinks"><a class="active" href="#">Home</a><a class="dropdown" href="#">Calculators</a><a class="dropdown" href="#">Categories</a><a href="#">About Us</a><a href="#">Contact Us</a><button type="button" class="search-icon" id="searchFocusButton" aria-label="Focus calculator search"></button></div>
     </nav>
   </header>
 
@@ -167,17 +173,61 @@
             <div class="field"><span class="mini-search">⌕</span><input id="searchInput" type="search" placeholder="Search calculators... (e.g., BMI, Loan, Percentage)" aria-label="Search calculators"></div>
             <button type="submit">Search</button>
           </form>
+          <div id="searchMessage" class="search-message" role="status" aria-live="polite"></div>
         </div>
-        <div class="calculator" id="homeCalculator" aria-label="Scientific calculator">
-          <div class="calc-display"><input id="calcInput" value="0" aria-label="Calculator expression"><div class="angle-controls"><label><input type="radio" name="angle" value="deg" checked> Deg</label><label><input type="radio" name="angle" value="rad"> Rad</label></div></div>
-          <div class="calc-grid">
-            <div class="key fn">sin</div><div class="key fn">cos</div><div class="key fn">tan</div><div class="key fn">◉Deg</div><div class="key fn">Rad</div><div class="key num">7</div><div class="key num">8</div><div class="key num">9</div><div class="key fn">÷</div>
-            <div class="key fn">sin<sup>-1</sup></div><div class="key fn">cos<sup>-1</sup></div><div class="key fn">tan<sup>-1</sup></div><div class="key fn">π</div><div class="key fn">e</div><div class="key num">4</div><div class="key num">5</div><div class="key num">6</div><div class="key fn">×</div>
-            <div class="key fn">x<sup>2</sup></div><div class="key fn">x<sup>x</sup></div><div class="key fn">√x</div><div class="key fn">ln</div><div class="key fn">log</div><div class="key num">1</div><div class="key num">2</div><div class="key num">3</div><div class="key fn">−</div>
-            <div class="key fn">(</div><div class="key fn">)</div><div class="key fn">1/x</div><div class="key fn">%</div><div class="key fn">n!</div><div class="key num">0</div><div class="key num">.</div><div class="key fn">EXP</div><div class="key fn">+</div>
-            <div class="key fn rnd">RND</div><div></div><div></div><div></div><div></div><div></div><div></div><div class="key fn ac">AC</div><div class="key equals">=</div>
+        <section class="calculator" id="homeCalculator" aria-label="Scientific calculator">
+          <div class="calc-display">
+            <input id="calcInput" value="0" aria-label="Calculator expression" aria-describedby="calcMessage" autocomplete="off" spellcheck="false">
+            <div id="calcMessage" class="calc-message" role="status" aria-live="polite"></div>
           </div>
-        </div>
+          <div class="angle-controls" role="group" aria-label="Angle unit">
+            <label><input type="radio" name="angle" value="deg" checked> Deg</label>
+            <label><input type="radio" name="angle" value="rad"> Rad</label>
+          </div>
+          <div class="calc-grid" aria-label="Calculator keys">
+            <button type="button" class="key action" data-action="clear" aria-label="Clear all">AC</button>
+            <button type="button" class="key action" data-action="backspace" aria-label="Delete last character">⌫</button>
+            <button type="button" class="key fn" data-value="(">(</button>
+            <button type="button" class="key fn" data-value=")">)</button>
+            <button type="button" class="key fn" data-value="%">%</button>
+            <button type="button" class="key operator" data-value="÷">÷</button>
+
+            <button type="button" class="key fn" data-value="sin(">sin</button>
+            <button type="button" class="key fn" data-value="cos(">cos</button>
+            <button type="button" class="key fn" data-value="tan(">tan</button>
+            <button type="button" class="key fn" data-value="asin(">sin⁻¹</button>
+            <button type="button" class="key fn" data-value="acos(">cos⁻¹</button>
+            <button type="button" class="key fn" data-value="atan(">tan⁻¹</button>
+
+            <button type="button" class="key num" data-value="7">7</button>
+            <button type="button" class="key num" data-value="8">8</button>
+            <button type="button" class="key num" data-value="9">9</button>
+            <button type="button" class="key fn" data-value="π">π</button>
+            <button type="button" class="key fn" data-value="e">e</button>
+            <button type="button" class="key operator" data-value="×">×</button>
+
+            <button type="button" class="key num" data-value="4">4</button>
+            <button type="button" class="key num" data-value="5">5</button>
+            <button type="button" class="key num" data-value="6">6</button>
+            <button type="button" class="key fn" data-value="ln(">ln</button>
+            <button type="button" class="key fn" data-value="log(">log</button>
+            <button type="button" class="key operator" data-value="−">−</button>
+
+            <button type="button" class="key num" data-value="1">1</button>
+            <button type="button" class="key num" data-value="2">2</button>
+            <button type="button" class="key num" data-value="3">3</button>
+            <button type="button" class="key fn" data-value="sqrt(">√x</button>
+            <button type="button" class="key fn" data-value="^2">x²</button>
+            <button type="button" class="key operator" data-value="+">+</button>
+
+            <button type="button" class="key num" data-value="0">0</button>
+            <button type="button" class="key num" data-value=".">.</button>
+            <button type="button" class="key fn" data-value="^">xʸ</button>
+            <button type="button" class="key fn" data-value="1/(">1/x</button>
+            <button type="button" class="key fn" data-value="!">n!</button>
+            <button type="button" class="key equals" data-action="equals">=</button>
+          </div>
+        </section>
       </section>
 
       <h2 class="section-title">Explore Calculator Categories</h2>
@@ -234,21 +284,38 @@
   <script>
     document.getElementById('siteSearch').addEventListener('submit', function(e){
       e.preventDefault();
-      var q=document.getElementById('searchInput').value.trim().toLower();
+      var q=document.getElementById('searchInput').value.trim().toLowerCase();
       var cards=[].slice.call(document.querySelectorAll('.popular-card'));
-      cards.forEach(function(card){card.style.opacity=!q||card.textContent.toLower().indexOf(q)>-1?'1':'0.18'});
+      var matches=0;
+      cards.forEach(function(card){
+        var match=!q||card.textContent.toLowerCase().indexOf(q)>-1;
+        card.hidden=!match;
+        if(match)matches++;
+      });
+      var message=document.getElementById('searchMessage');
+      message.textContent=q&&!matches?'No popular calculators matched your search. Try another term.':'';
+    });
+    document.getElementById('searchFocusButton').addEventListener('click',function(){
+      document.getElementById('searchInput').focus();
     });
 
     (function(){
       var input=document.getElementById('calcInput');
+      var message=document.getElementById('calcMessage');
       var angle='deg';
       var calculator=document.getElementById('homeCalculator');
       document.querySelectorAll('input[name="angle"]').forEach(function(radio){
         radio.addEventListener('change',function(){angle=radio.value});
       });
+      var justCalculated=false;
       function insert(text){
-        if(input.value==='0')input.value='';
+        if(input.value==='0'||input.value==='Error'||justCalculated&&!/^[+−×÷^%!]/.test(text)){
+          input.value='';
+        }
         input.value+=text;
+        justCalculated=false;
+        message.textContent='';
+        message.classList.remove('error');
         input.focus();
       }
       function format(value){
@@ -257,49 +324,143 @@
         if(Math.abs(value)>=1e12||Math.abs(value)<1e-8)return value.toExponential(8);
         return Number(value.toPrecision(12)).toString();
       }
-      function calculate(){
-        var source=input.value.replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-').replace(/π/g,'Math.PI').replace(/√/g,'Math.sqrt');
-        source=source.replace(/\be\b/g,'Math.E').replace(/\blog\b/g,'Math.log10').replace(/\bln\b/g,'Math.log');
-        source=source.replace(/\bsin\b/g,angle==='deg'?'(v=>Math.sin(v*Math.PI/180))':'Math.sin');
-        source=source.replace(/\bcos\b/g,angle==='deg'?'(v=>Math.cos(v*Math.PI/180))':'Math.cos');
-        source=source.replace(/\btan\b/g,angle==='deg'?'(v=>Math.tan(v*Math.PI/180))':'Math.tan');
-        source=source.replace(/\basin\b/g,angle==='deg'?'(v=>Math.asin(v)*180/Math.PI)':'Math.asin');
-        source=source.replace(/\bacos\b/g,angle==='deg'?'(v=>Math.acos(v)*180/Math.PI)':'Math.acos');
-        source=source.replace(/\batan\b/g,angle==='deg'?'(v=>Math.atan(v)*180/Math.PI)':'Math.atan');
-        source=source.replace(/(\d+(?:\.\d+)?)%/g,'($1/100)').replace(/\^/g,'**');
-        try{
-          var value=Function('"use strict";return ('+source+')')();
-          input.value=format(value);
-        }catch(error){input.value='Error'}
+      function evaluate(expression){
+        var normalized=expression.trim().replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-').replace(/π/g,'pi');
+        var tokens=[],position=0,match;
+        var tokenPattern=/\s*(?:(\d+(?:\.\d*)?|\.\d+)(?:([eE][+-]?\d+))?|([A-Za-z]+)|(.))/y;
+        while(position<normalized.length){
+          tokenPattern.lastIndex=position;
+          match=tokenPattern.exec(normalized);
+          if(!match)throw new Error('Check the expression and try again.');
+          position=tokenPattern.lastIndex;
+          if(match[1]!==undefined){
+            var numeric=Number(match[1]+(match[2]||''));
+            if(!Number.isFinite(numeric))throw new Error('That number is outside the supported range.');
+            tokens.push({type:'number',value:numeric});
+          }else if(match[3]){
+            tokens.push({type:'name',value:match[3].toLowerCase()});
+          }else if('+-*/^()%!'.indexOf(match[4])!==-1){
+            tokens.push({type:match[4],value:match[4]});
+          }else{
+            throw new Error('Check the expression and try again.');
+          }
+        }
+        tokens.push({type:'end',value:''});
+        var cursor=0;
+        function peek(){return tokens[cursor]}
+        function take(type){
+          if(peek().type!==type)throw new Error('Check the expression and try again.');
+          return tokens[cursor++];
+        }
+        function primary(){
+          var token=peek(),value;
+          if(token.type==='number'){cursor++;return token.value}
+          if(token.type==='('){
+            cursor++;value=additive();take(')');return value;
+          }
+          if(token.type==='name'){
+            cursor++;
+            if(token.value==='pi')return Math.PI;
+            if(token.value==='e')return Math.E;
+            if(!['sin','cos','tan','asin','acos','atan','sqrt','ln','log'].includes(token.value))throw new Error('Unknown function or constant.');
+            take('(');value=additive();take(')');
+            var radians=angle==='deg'?value*Math.PI/180:value;
+            if(token.value==='sin')return Math.sin(radians);
+            if(token.value==='cos')return Math.cos(radians);
+            if(token.value==='tan')return Math.tan(radians);
+            if(token.value==='asin')return angle==='deg'?Math.asin(value)*180/Math.PI:Math.asin(value);
+            if(token.value==='acos')return angle==='deg'?Math.acos(value)*180/Math.PI:Math.acos(value);
+            if(token.value==='atan')return angle==='deg'?Math.atan(value)*180/Math.PI:Math.atan(value);
+            if(token.value==='sqrt')return Math.sqrt(value);
+            if(token.value==='ln')return Math.log(value);
+            return Math.log10(value);
+          }
+          throw new Error('Check the expression and try again.');
+        }
+        function postfix(){
+          var value=primary();
+          while(peek().type==='%'||peek().type==='!'){
+            if(peek().type==='%'){cursor++;value/=100}
+            else{
+              cursor++;
+              if(value<0||!Number.isInteger(value)||value>170)throw new Error('Factorial requires a whole number from 0 to 170.');
+              var factorial=1;
+              for(var n=2;n<=value;n++)factorial*=n;
+              value=factorial;
+            }
+          }
+          return value;
+        }
+        function power(){
+          var value=postfix();
+          if(peek().type==='^'){cursor++;value=Math.pow(value,unary())}
+          return value;
+        }
+        function unary(){
+          if(peek().type==='+'){cursor++;return unary()}
+          if(peek().type==='-'){cursor++;return -unary()}
+          return power();
+        }
+        function multiplicative(){
+          var value=unary(),operator;
+          while(peek().type==='*'||peek().type==='/'){
+            operator=tokens[cursor++].type;
+            var right=unary();
+            value=operator==='*'?value*right:value/right;
+          }
+          return value;
+        }
+        function additive(){
+          var value=multiplicative(),operator;
+          while(peek().type==='+'||peek().type==='-'){
+            operator=tokens[cursor++].type;
+            var right=multiplicative();
+            value=operator==='+'?value+right:value-right;
+          }
+          return value;
+        }
+        var result=additive();
+        if(peek().type!=='end')throw new Error('Check the expression and try again.');
+        if(!Number.isFinite(result))throw new Error('This expression does not have a finite result.');
+        return result;
       }
       calculator.querySelectorAll('.key').forEach(function(key){
         key.addEventListener('click',function(){
-          var text=key.textContent.trim();
-          if(text==='=' )return calculate();
-          if(text==='AC'){input.value='0';return}
-          if(text==='RND'){insert(String(Math.random()).slice(0,10));return}
-          if(text==='◉Deg'||text==='Rad')return;
-          if(text==='EXP'){insert('e');return}
-          if(text==='1/x'){insert('1/(');return}
-          if(text==='√x'){insert('√(');return}
-          if(text==='ln'||text==='log'||text==='sin'||text==='cos'||text==='tan'){insert(text+'(');return}
-          if(text==='π'||text==='e'){insert(text==='π'?'π':'e');return}
-          if(text==='n!' ){insert('!');return}
-          if(text==='x2'||text==='x2')return;
-          if(key.querySelector('sup')){
-            var sup=key.querySelector('sup').textContent;
-            if(sup==='-1')insert({sin:'asin',cos:'acos',tan:'atan'}[text.replace(sup,'')]+'(');
-            else if(sup==='2')insert('^2');
-            else if(sup==='x')insert('^');
+          var action=key.getAttribute('data-action'),value=key.getAttribute('data-value');
+          if(action==='equals'){
+            try{
+              input.value=format(evaluate(input.value));
+              message.textContent='';
+              message.classList.remove('error');
+              justCalculated=true;
+            }catch(error){
+              message.textContent=error.message;
+              message.classList.add('error');
+              justCalculated=false;
+            }
+            input.focus();
             return;
           }
-          if(['+','−','×','÷','(',')','.','%'].indexOf(text)>-1||/^[0-9]$/.test(text))insert(text);
+          if(action==='clear'){
+            input.value='0';message.textContent='';message.classList.remove('error');justCalculated=false;input.focus();return;
+          }
+          if(action==='backspace'){
+            if(justCalculated||input.value==='Error')input.value='0';
+            else input.value=input.value.slice(0,-1)||'0';
+            message.textContent='';message.classList.remove('error');justCalculated=false;input.focus();return;
+          }
+          if(value!==null)insert(value);
         });
       });
       input.addEventListener('keydown',function(e){
-        if(e.key==='Enter')calculate();
-        if(e.key==='Escape')input.value='0';
+        if(e.key==='Enter'){
+          e.preventDefault();
+          calculator.querySelector('[data-action="equals"]').click();
+        }
+        if(e.key==='Escape')calculator.querySelector('[data-action="clear"]').click();
+        if(e.key==='Backspace'||e.key.length===1)justCalculated=false;
       });
+      input.addEventListener('input',function(){message.textContent='';message.classList.remove('error');justCalculated=false});
     })();
   </script>
 </body>
