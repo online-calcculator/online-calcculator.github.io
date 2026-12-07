@@ -1,4 +1,489 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fitness & Health Calculators</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#081e31}.topbar{height:70px;border-bottom:1px solid #e5ebed}.nav{width:min(1120px,calc(100% - 48px));height:70px;margin:auto;display:flex;align-items:center}.brand{font-size:20px;font-weight:800;text-decoration:none;color:#092d3d}.brand b{color:#087d82}.navlinks{margin-left:auto;display:flex;gap:30px}.navlinks a{text-decoration:none;color:#081e31;font-weight:bold;font-size:13px}.banner{height:125px;background:#edf7f8;border-bottom:1px solid #dfebed}.inner{width:min(1120px,calc(100% - 48px));margin:auto}.crumbs{padding-top:13px;font-size:12px;color:#087d82}.banner-row{height:92px;display:flex;align-items:center;gap:14px}.icon{width:58px;height:58px;border-radius:13px;background:#087d82;color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px}.banner h1{margin:0;font-size:38px}.banner p{margin:5px 0}.page{width:min(1120px,calc(100% - 48px));margin:27px auto;display:grid;grid-template-columns:1fr 300px;gap:24px}.title{height:48px;background:#f5f9f9;border-radius:8px;padding:13px 16px;font-size:20px;font-weight:bold}.title:before{content:"";display:inline-block;width:5px;height:23px;margin-right:9px;border-radius:4px;background:#087d82;vertical-align:-5px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:10px}.card{height:96px;border:1px solid #dfe6e8;border-radius:8px;padding:12px;display:flex;align-items:center;gap:12px;text-decoration:none;color:#081e31}.card b{width:48px;height:48px;border-radius:8px;background:#eef8f8;color:#087d82;display:flex;align-items:center;justify-content:center}.card h3{font-size:15px;margin:0 0 5px}.card p{font-size:12px;margin:0}.side{border:1px solid #edf1f2;border-radius:8px;padding:16px;height:max-content}.side h3{margin-top:0}.side a{display:block;padding:13px 0;border-bottom:1px solid #eee;text-decoration:none;color:#081e31}@media(max-width:900px){.page{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.side{display:none}}
-</style><style>@media(max-width:1080px){.page{grid-template-columns:minmax(0,1fr) 280px}.cards{grid-template-columns:repeat(2,1fr)}}@media(max-width:900px){.page{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.side{display:none}.nav,.inner,.page{width:calc(100% - 32px)}}@media(max-width:560px){.topbar,.nav{height:62px}.navlinks a:not(.active){display:none}.cards{grid-template-columns:1fr}.banner h1{font-size:30px}.banner p{font-size:13px}.banner-row{height:auto;min-height:92px}.nav,.inner,.page{width:calc(100% - 24px)}.banner{height:auto}.card{height:88px}}</style></head><body><header class="topbar"><nav class="nav"><a class="brand" href="../">Smart<b>Calculator.io</b></a><div class="navlinks"><a href="../">Home</a><a href="../math-calculator/">Calculators</a><a href="../">Categories</a></div></nav></header><div class="banner"><div class="inner"><div class="crumbs">⌂ Home › Fitness & Health Calculators</div><div class="banner-row"><div class="icon">♥</div><div><h1>Fitness &amp; Health Calculators</h1><p>Free tools for BMI, calories, body composition and fitness goals.</p></div></div></div></div><main class="page"><section><div class="title">All Fitness &amp; Health Calculators</div><div class="cards">
-<a class="card" href="../bmi-calculator/"><b>BMI</b><div><h3>BMI Calculator</h3><p>Calculate body mass index.</p></div></a><a class="card" href="../calorie-calculator/"><b>kcal</b><div><h3>Calorie Calculator</h3><p>Estimate daily calorie needs.</p></div></a><a class="card" href="../body-fat-calculator/"><b>%</b><div><h3>Body Fat Calculator</h3><p>Estimate body fat percentage.</p></div></a><a class="card" href="../bmr-calculator/"><b>BMR</b><div><h3>BMR Calculator</h3><p>Calculate basal metabolic rate.</p></div></a><a class="card" href="../tdee-calculator/"><b>TDEE</b><div><h3>TDEE Calculator</h3><p>Estimate total daily energy use.</p></div></a><a class="card" href="../ideal-weight-calculator/"><b>kg</b><div><h3>Ideal Weight</h3><p>Find a healthy weight range.</p></div></a></div></section><aside class="side"><h3>Related Categories</h3><a href="../math-calculator/">Math Calculators →</a><a href="../financial-calculator/">Financial Calculators →</a><a href="../other-calculator/">Other Calculators →</a></aside></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="content-language" content="en">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="194x194" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
+  <meta name="author" content="Commingsoon">
+  <meta name="publisher" content="Commingsoon">
+  <meta name="robots" content="noindex, nofollow, max-image-preview:large">
+  <title>Fitness &amp; Health Calculators – BMI, Calories &amp; More | SmartCalculator</title><meta name="title" content="Fitness &amp; Health Calculators – BMI, Calories &amp; More | SmartCalculator"><meta name="description" content="Use 34 fitness and health calculators to estimate BMI, body fat, calories, macros, pregnancy dates, heart rate, and other health metrics."><link rel="canonical" href="https://smartcalculator.io/fitness-and-health-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/fitness-and-health-calculator/"><meta property="og:title" content="Fitness &amp; Health Calculators – BMI, Calories &amp; More | SmartCalculator"><meta property="og:description" content="Use 34 fitness and health calculators to estimate BMI, body fat, calories, macros, pregnancy dates, heart rate, and other health metrics."><meta property="og:site_name" content="Fitness &amp; Health Calculators"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/fitness-and-health-calculator/"><meta name="twitter:title" content="Fitness &amp; Health Calculators – BMI, Calories &amp; More | SmartCalculator"><meta name="twitter:description" content="Use 34 fitness and health calculators to estimate BMI, body fat, calories, macros, pregnancy dates, heart rate, and other health metrics.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://smartcalculator.io/fitness-and-health-calculator/#webpage","url":"https://smartcalculator.io/fitness-and-health-calculator/","name":"Fitness & Health Calculators","breadcrumb":{"@id":"https://smartcalculator.io/fitness-and-health-calculator/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://smartcalculator.io/fitness-and-health-calculator/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://smartcalculator.io/"},{"@type":"ListItem","position":2,"name":"Fitness & Health Calculators","item":"https://smartcalculator.io/fitness-and-health-calculator/"}]}]}</script>
+  <link rel="stylesheet" href="../assets/css/main.css?v=20261117-1">
+  <link rel="stylesheet" href="../assets/css/category-directory.css?v=20261207-5">
+  <link rel="stylesheet" href="../assets/css/side_style.css?v=20261207-1">
+  <link rel="stylesheet" href="../assets/css/doc_style.css?v=20261117-1">
+</head>
+<body>
+<header class="topbar"><nav class="nav" aria-label="Main navigation"><a class="brand" href="/"><img src="/favicon.png" alt="SmartCalculator" width="50"><strong>Smart<span>Calculator.io</span></strong></a><div class="navlinks"><a href="/">Home</a><a href="/all-calculators/">All Calculators</a><div class="nav-category-menu" id="navCategoryMenu"><button class="nav-category-trigger" id="navCategoryToggle" type="button" aria-expanded="false" aria-controls="navCategoryPanel">Categories</button><div class="nav-category-panel" id="navCategoryPanel"><a href="/math-calculator/">Math Calculators</a><a href="/financial-calculator/">Financial Calculators</a><a href="/fitness-and-health-calculator/">Fitness &amp; Health Calculators</a><a href="/other-calculator/">Other Calculators</a></div></div><a href="/about/">About Us</a><button type="button" class="search-icon" id="searchFocusButton" aria-label="Focus calculator search"></button></div></nav></header>
+
+<main class="directory-layout">
+    <div class="directory-catalog">
+    <div class="directory-crumbs" style="margin-top:-18px;"><a href="/">Home</a> <span aria-hidden="true">›</span> Fitness & Health Calculators</div>
+       <h1 style="font-size: 24px;">Fitness & Health Calculators</h1>
+       <p>SmartCalculator provides a collection of online fitness and health calculators to help you estimate body measurements, understand nutrition requirements, explore fitness metrics, and calculate pregnancy-related dates.</p>
+       
+
+      <section class="directory-subcategories" id="allCalculators" aria-labelledby="fitnessSubcategoryTitle">
+        <div class="directory-subcategories-heading">
+          <div>
+            <h2 id="fitnessSubcategoryTitle">Browse Fitness and Health Calculators by Category</h2>
+            <p>Find tools for body measurements, nutrition, pregnancy, and fitness.</p>
+          </div>
+          <span class="directory-subcategories-total">34 calculators</span>
+        </div>
+        <div class="directory-subcategory-grid">
+          <div class="directory-subcategory-column">
+            <section class="directory-subcategory-card" data-order="1" aria-labelledby="fitnessBodyTitle">
+              <div class="directory-subcategory-heading">
+                <span class="directory-subcategory-mark" aria-hidden="true">B</span>
+                <h3 id="fitnessBodyTitle">Body Measurements and Weight</h3>
+                <span class="directory-subcategory-count">11 tools</span>
+              </div>
+              <ul class="directory-tool-list">
+                <li><a href="/anorexic-bmi-calculator/">Anorexic BMI Calculator</a></li>
+                <li><a href="/army-body-fat-calculator/">Army Body Fat Calculator</a></li>
+                <li><a href="/bmi-calculator/">BMI Calculator</a></li>
+                <li><a href="/body-fat-calculator/">Body Fat Calculator</a></li>
+                <li><a href="/body-surface-area-calculator/">Body Surface Area Calculator</a></li>
+                <li><a href="/body-type-calculator/">Body Type Calculator</a></li>
+                <li><a href="/bra-size-calculator/">Bra Size Calculator</a></li>
+                <li><a href="/healthy-weight-calculator/">Healthy Weight Calculator</a></li>
+                <li><a href="/ideal-weight-calculator/">Ideal Weight Calculator</a></li>
+                <li><a href="/lean-body-mass-calculator/">Lean Body Mass Calculator</a></li>
+                <li><a href="/overweight-calculator/">Overweight Calculator</a></li>
+              </ul>
+            </section>
+            <section class="directory-subcategory-card" data-order="4" aria-labelledby="fitnessMetricsTitle">
+              <div class="directory-subcategory-heading">
+                <span class="directory-subcategory-mark" aria-hidden="true">F</span>
+                <h3 id="fitnessMetricsTitle">Fitness and Health Metrics</h3>
+                <span class="directory-subcategory-count">7 tools</span>
+              </div>
+              <ul class="directory-tool-list">
+                <li><a href="/bac-calculator/">BAC Calculator</a></li>
+                <li><a href="/gfr-calculator/">GFR Calculator</a></li>
+                <li><a href="/golf-handicap-calculator/">Golf Handicap Calculator</a></li>
+                <li><a href="/one-rep-max-calculator/">One Rep Max Calculator</a></li>
+                <li><a href="/pace-calculator/">Pace Calculator</a></li>
+                <li><a href="/sleep-calculator/">Sleep Calculator</a></li>
+                <li><a href="/target-heart-rate-calculator/">Target Heart Rate Calculator</a></li>
+              </ul>
+            </section>
+          </div>
+          <div class="directory-subcategory-column">
+            <section class="directory-subcategory-card" data-order="2" aria-labelledby="fitnessNutritionTitle">
+              <div class="directory-subcategory-heading">
+                <span class="directory-subcategory-mark" aria-hidden="true">N</span>
+                <h3 id="fitnessNutritionTitle">Nutrition and Calories</h3>
+                <span class="directory-subcategory-count">7 tools</span>
+              </div>
+              <ul class="directory-tool-list">
+                <li><a href="/calorie-calculator/">Calorie Calculator</a></li>
+                <li><a href="/calories-burned-calculator/">Calories Burned Calculator</a></li>
+                <li><a href="/carbohydrate-calculator/">Carbohydrate Calculator</a></li>
+                <li><a href="/fat-intake-calculator/">Fat Intake Calculator</a></li>
+                <li><a href="/macro-calculator/">Macro Calculator</a></li>
+                <li><a href="/protein-calculator/">Protein Calculator</a></li>
+                <li><a href="/tdee-calculator/">TDEE Calculator</a></li>
+              </ul>
+            </section>
+            <section class="directory-subcategory-card" data-order="3" aria-labelledby="fitnessPregnancyTitle">
+              <div class="directory-subcategory-heading">
+                <span class="directory-subcategory-mark" aria-hidden="true">P</span>
+                <h3 id="fitnessPregnancyTitle">Pregnancy and Reproductive Health</h3>
+                <span class="directory-subcategory-count">7 tools</span>
+              </div>
+              <ul class="directory-tool-list">
+                <li><a href="/conception-calculator/">Conception Calculator</a></li>
+                <li><a href="/due-date-calculator/">Due Date Calculator</a></li>
+                <li><a href="/ovulation-calculator/">Ovulation Calculator</a></li>
+                <li><a href="/period-calculator/">Period Calculator</a></li>
+                <li><a href="/pregnancy-calculator/">Pregnancy Calculator</a></li>
+                <li><a href="/pregnancy-conception-calculator/">Pregnancy Conception Calculator</a></li>
+                <li><a href="/pregnancy-weight-gain-calculator/">Pregnancy Weight Gain Calculator</a></li>
+              </ul>
+            </section>
+            <section class="directory-subcategory-card" data-order="5" aria-labelledby="fitnessGeneralTitle">
+              <div class="directory-subcategory-heading">
+                <span class="directory-subcategory-mark" aria-hidden="true">G</span>
+                <h3 id="fitnessGeneralTitle">General Fitness and Health</h3>
+                <span class="directory-subcategory-count">2 tools</span>
+              </div>
+              <ul class="directory-tool-list">
+                <li><a href="/bmr-calculator/">BMR Calculator</a></li>
+                <li><a href="/weight-watchers-points-calculator/">Weight Watchers Points Calculator</a></li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </section>
+      <p class="directory-no-results" id="directoryNoResults" hidden>No calculators matched your search. Try another term.</p>
+      <div class="cp-site">
+          <article class="cp-article">
+        <h2><strong>Fitness and Health Calculators for Everyday Health and Fitness</strong></h2>
+        <p>SmartCalculator provides a collection of online fitness and health calculators to help you estimate body measurements, understand nutrition requirements, explore fitness metrics, and calculate pregnancy-related dates. Whether you want to check your Body Mass Index (BMI), estimate daily calorie needs, calculate macronutrients, or understand your target heart rate, you can find a relevant tool in this collection.</p>
+        <p>Our fitness and health calculator collection includes 34 tools organized into five categories: body measurements and weight, nutrition and calories, pregnancy and reproductive health, fitness and health metrics, and general fitness calculations.</p>
+        <p>Choose a calculator below, enter the required information, and review your estimated result. Each calculator should explain the method used, the information required, and the limitations that may affect its result.</p>
+        <h2><strong>Body Measurements and Weight Calculators</strong></h2>
+        <p>Body measurement calculators use information such as height, weight, age, and other measurements to estimate different body-related metrics. These tools can help you understand numerical measurements, but they cannot provide a complete assessment of your health.</p>
+        <ul>
+          <li><a href="https://smartcalculator.io/bmi-calculator/">BMI Calculator</a> – Calculate Body Mass Index using your height and weight.</li>
+          <li><a href="https://smartcalculator.io/body-fat-calculator/">Body Fat Calculator</a> – Estimate body fat percentage using the measurements required by the selected formula.</li>
+          <li><a href="https://smartcalculator.io/army-body-fat-calculator/">Army Body Fat Calculator</a> – Estimate body fat using the measurement method specified by the applicable military standard.</li>
+          <li><a href="https://smartcalculator.io/healthy-weight-calculator/">Healthy Weight Calculator</a> – Estimate a reference weight range using the selected height-based method.</li>
+          <li><a href="https://smartcalculator.io/ideal-weight-calculator/">Ideal Weight Calculator</a> – Calculate an estimated reference weight using a selected formula.</li>
+          <li><a href="https://smartcalculator.io/overweight-calculator/">Overweight Calculator</a> – Review a weight-related estimate based on the inputs and method used.</li>
+          <li><a href="https://smartcalculator.io/weight-calculator/">Weight Calculator</a> – Use the calculator to work with the supported weight-related measurements.</li>
+          <li><a href="https://smartcalculator.io/height-calculator/">Height Calculator</a> – Calculate or estimate height-related measurements supported by the tool.</li>
+          <li><a href="https://smartcalculator.io/lean-body-mass-calculator/">Lean Body Mass Calculator</a> – Estimate lean body mass using the selected calculation method.</li>
+          <li><a href="https://smartcalculator.io/body-surface-area-calculator/">Body Surface Area Calculator</a> – Estimate body surface area from height and weight.</li>
+          <li><a href="https://smartcalculator.io/body-type-calculator/">Body Type Calculator</a> – Explore body-type classifications using the method provided by the calculator.</li>
+          <li><a href="https://smartcalculator.io/bra-size-calculator/">Bra Size Calculator</a> – Estimate a bra size using the required bust and band measurements.</li>
+          <li><a href="https://smartcalculator.io/anorexic-bmi-calculator/">Anorexic BMI Calculator</a> – A sensitive BMI-related tool that must be presented with appropriate eating-disorder safeguards and must not encourage restrictive eating or unhealthy weight targets.</li>
+        </ul>
+        <h2><strong>Nutrition and Calorie Calculators</strong></h2>
+        <p>Nutrition calculators help estimate energy requirements and macronutrient intake. They can provide general planning estimates based on personal inputs and selected calculation methods. Actual nutritional needs vary with health, activity, age, and other individual factors.</p>
+        <ul>
+          <li><a href="https://smartcalculator.io/calorie-calculator/">Calorie Calculator</a> – Estimate daily calorie requirements using the selected activity and energy calculation method.</li>
+          <li><a href="https://smartcalculator.io/calories-burned-calculator/">Calories Burned Calculator</a> – Estimate calories burned during an activity using relevant activity and body details.</li>
+          <li><a href="https://smartcalculator.io/carbohydrate-calculator/">Carbohydrate Calculator</a> – Estimate carbohydrate intake based on the selected nutritional targets.</li>
+          <li><a href="https://smartcalculator.io/fat-intake-calculator/">Fat Intake Calculator</a> – Estimate daily fat intake using the selected nutrition guidelines.</li>
+          <li><a href="https://smartcalculator.io/macro-calculator/">Macro Calculator</a> – Estimate daily macronutrient targets for carbohydrates, protein, and fat.</li>
+          <li><a href="https://smartcalculator.io/protein-calculator/">Protein Calculator</a> – Estimate daily protein requirements using relevant personal and activity information.</li>
+          <li><a href="https://smartcalculator.io/tdee-calculator/">TDEE Calculator</a> – Estimate Total Daily Energy Expenditure based on basal energy needs and activity level.</li>
+        </ul>
+        <h2><strong>Pregnancy and Reproductive Health Calculators</strong></h2>
+        <p>Pregnancy and reproductive health calculators can help estimate menstrual cycle dates, ovulation windows, conception timing, and pregnancy-related information. Their results are estimates rather than confirmation of pregnancy, ovulation, or a medical condition.</p>
+        <ul>
+          <li><a href="https://smartcalculator.io/pregnancy-calculator/">Pregnancy Calculator</a> – Estimate pregnancy progress and related dates using the information requested by the calculator.</li>
+          <li><a href="https://smartcalculator.io/pregnancy-conception-calculator/">Pregnancy Conception Calculator</a> – Estimate a possible conception date using the selected pregnancy dating method.</li>
+          <li><a href="https://smartcalculator.io/pregnancy-weight-gain-calculator/">Pregnancy Weight Gain Calculator</a> – Review estimated pregnancy weight gain ranges using relevant pregnancy information and appropriate clinical guidance.</li>
+          <li><a href="https://smartcalculator.io/conception-calculator/">Conception Calculator</a> – Estimate a possible conception date from the dates and cycle information entered.</li>
+          <li><a href="https://smartcalculator.io/ovulation-calculator/">Ovulation Calculator</a> – Estimate an ovulation date and possible fertile window based on menstrual cycle information.</li>
+          <li><a href="https://smartcalculator.io/period-calculator/">Period Calculator</a> – Estimate the next period date using the first day of the last period and average cycle length.</li>
+        </ul>
+        <h2><strong>Fitness and Health Metrics Calculators</strong></h2>
+        <p>Fitness and health metric calculators estimate specific measurements that may be useful for exercise planning or general health awareness. The accuracy of each result depends on the formula, input quality, and individual circumstances.</p>
+        <ul>
+          <li><a href="https://smartcalculator.io/bac-calculator/">BAC Calculator</a> – Estimate blood alcohol concentration using the inputs and assumptions supported by the calculator. Never use an estimated result to decide whether it is safe or legal to drive.</li>
+          <li><a href="https://smartcalculator.io/gfr-calculator/">GFR Calculator</a> – Estimate glomerular filtration rate using the specified clinical equation and required laboratory or personal inputs. This result requires appropriate medical interpretation.</li>
+          <li><a href="https://smartcalculator.io/one-rep-max-calculator/">One Rep Max Calculator</a> – Estimate the maximum weight you may be able to lift for one repetition based on a completed set.</li>
+          <li><a href="https://smartcalculator.io/sleep-calculator/">Sleep Calculator</a> – Estimate suggested sleep and wake-up times using the options supported by the calculator.</li>
+          <li><a href="https://smartcalculator.io/target-heart-rate-calculator/">Target Heart Rate Calculator</a> – Estimate exercise heart rate zones using age and the selected calculation method.</li>
+        </ul>
+        <h2><strong>General Fitness and Health Calculations</strong></h2>
+        <ul>
+          <li><a href="https://smartcalculator.io/bmr-calculator/">BMR Calculator</a> – Estimate Basal Metabolic Rate, which represents the energy your body uses at rest, using the selected formula and personal inputs.</li>
+        </ul>
+        <h2><strong>How to Choose the Right Fitness or Health Calculator</strong></h2>
+        <p>The right calculator depends on the information you want to estimate. Start with the purpose of your calculation rather than entering information into several unrelated tools.</p>
+        <div aria-label="APR comparison table 1" class="cp-doc-table-scroll" role="region" tabindex="0">
+          <table class="cp-doc-table">
+            <tbody>
+              <tr>
+                <th scope="col">
+                  <p><strong>Your goal</strong></p>
+                </th>
+                <th scope="col">
+                  <p><strong>Recommended calculator</strong></p>
+                </th>
+              </tr>
+              <tr>
+                <td>
+                  <p>Calculate body mass index</p>
+                </td>
+                <td>
+                  <p>BMI Calculator</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Estimate body fat percentage</p>
+                </td>
+                <td>
+                  <p>Body Fat Calculator</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Estimate daily energy needs</p>
+                </td>
+                <td>
+                  <p>Calorie Calculator</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Calculate resting energy requirements</p>
+                </td>
+                <td>
+                  <p>BMR Calculator</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Estimate daily energy expenditure</p>
+                </td>
+                <td>
+                  <p>TDEE Calculator</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Estimate protein requirements</p>
+                </td>
+                <td>
+                  <p>Protein Calculator</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Calculate carbohydrate and fat targets</p>
+                </td>
+                <td>
+                  <p>Macro Calculator</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Estimate calories burned during exercise</p>
+                </td>
+                <td>
+                  <p>Calories Burned Calculator</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Estimate exercise heart rate zones</p>
+                </td>
+                <td>
+                  <p>Target Heart Rate Calculator</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Estimate a possible ovulation date</p>
+                </td>
+                <td>
+                  <p>Ovulation Calculator</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Estimate pregnancy progress</p>
+                </td>
+                <td>
+                  <p>Pregnancy Calculator</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Estimate kidney filtration rate</p>
+                </td>
+                <td>
+                  <p>GFR Calculator</p>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h2><strong>How Do Fitness and Health Calculators Work?</strong></h2>
+        <p>Fitness and health calculators use mathematical formulas, measurement standards, or published estimation methods to process the information entered by a user.</p>
+        <p>The calculation method depends on the tool. For example, BMI uses weight relative to height, while a calorie calculator may use age, height, weight, sex-related formula inputs, and activity level to estimate energy requirements.</p>
+        <p>A typical calculation follows these steps:</p>
+        <ol>
+          <li><strong>Select a calculator:</strong> Choose a tool that matches the measurement or estimate you need.</li>
+          <li><strong>Enter the required information:</strong> Provide the requested measurements, dates, or activity details.</li>
+          <li><strong>Check the units:</strong> Confirm that you have selected the correct units, such as kilograms, pounds, centimeters, or inches.</li>
+          <li><strong>Calculate the result:</strong> The calculator applies its specified formula or estimation method.</li>
+          <li><strong>Review the explanation:</strong> Read the result, assumptions, limitations, and any relevant guidance.</li>
+        </ol>
+        <p>Different calculators use different formulas. Therefore, results from two tools may not match if they use different equations, reference standards, or assumptions.</p>
+        <h2><strong>Understanding Accuracy and Limitations</strong></h2>
+        <p>A calculator can perform a mathematical calculation correctly while still producing an estimate that does not fully represent an individual's health.</p>
+        <p>For example, BMI is a screening measure based on height and weight. It does not directly measure body fat or diagnose a health condition. Similarly, calorie and macro estimates depend on the selected formula and activity assumptions.</p>
+        <p>Pregnancy and ovulation dates are also estimates. Menstrual cycles can vary, and a calendar-based calculation cannot confirm ovulation or pregnancy.</p>
+        <p>For more reliable results:</p>
+        <ul>
+          <li>Enter accurate measurements and dates.</li>
+          <li>Select the correct measurement units.</li>
+          <li>Check which formula or reference standard the calculator uses.</li>
+          <li>Review the age range and population for which the method is intended.</li>
+          <li>Treat estimated results as general information rather than a diagnosis.</li>
+          <li>Consult a qualified healthcare professional when a result relates to a medical condition, pregnancy, medication, or treatment decision.</li>
+        </ul>
+        <section class="cp-accordion-section cp-accordion-faq" aria-labelledby="cp-apr-faq-section-title">
+          <h2 class="cp-doc-faq-heading" id="cp-apr-faq-section-title"><strong>Frequently Asked Questions</strong></h2>
+          <div class="cp-accordion-list">
+            <div class="cp-accordion-item" data-open="false">
+              <h3 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-faq-1-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-1-panel"><h3 class="cp-accordion-question-text">What is a fitness and health calculator?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h3>
+              <div class="cp-accordion-panel" id="cp-apr-faq-1-panel" role="region" aria-labelledby="cp-apr-faq-1-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-faq-answer">A fitness and health calculator is an online tool that uses personal measurements or other inputs to estimate health and fitness-related values. Examples include BMI, body fat percentage, daily calorie requirements, macronutrient targets, and target heart rate.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cp-accordion-item" data-open="false">
+              <h3 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-faq-2-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-2-panel"><h3 class="cp-accordion-question-text">Which health calculator should I use first?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h3>
+              <div class="cp-accordion-panel" id="cp-apr-faq-2-panel" role="region" aria-labelledby="cp-apr-faq-2-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-faq-answer">It depends on your goal. Use a BMI Calculator for a height-and-weight-based screening value, a Calorie Calculator for estimated daily energy requirements, a Body Fat Calculator for an estimated body fat percentage, or a Pregnancy Calculator for pregnancy-related date estimates.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cp-accordion-item" data-open="false">
+              <h3 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-faq-3-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-3-panel"><h3 class="cp-accordion-question-text">Are online fitness calculators accurate?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h3>
+              <div class="cp-accordion-panel" id="cp-apr-faq-3-panel" role="region" aria-labelledby="cp-apr-faq-3-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-faq-answer">They can calculate results consistently when the correct formula and inputs are used. However, many fitness and health results are estimates. Accuracy depends on the formula, input quality, intended population, and individual circumstances.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cp-accordion-item" data-open="false">
+              <h3 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-faq-4-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-4-panel"><h3 class="cp-accordion-question-text">What is the difference between BMI, BMR, and TDEE?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h3>
+              <div class="cp-accordion-panel" id="cp-apr-faq-4-panel" role="region" aria-labelledby="cp-apr-faq-4-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-faq-answer">BMI compares weight with height and is used as a screening measure. BMR estimates the energy the body uses at rest. TDEE estimates total daily energy expenditure, including activity. These measurements describe different things and should not be treated as interchangeable.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cp-accordion-item" data-open="false">
+              <h3 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-faq-5-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-5-panel"><h3 class="cp-accordion-question-text">Can a BMI calculator diagnose obesity?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h3>
+              <div class="cp-accordion-panel" id="cp-apr-faq-5-panel" role="region" aria-labelledby="cp-apr-faq-5-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-faq-answer">No. BMI is a screening measure, not a diagnosis. A healthcare professional may consider other information, including medical history, physical examination, and additional measurements, when assessing health.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cp-accordion-item" data-open="false">
+              <h3 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-faq-6-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-6-panel"><h3 class="cp-accordion-question-text">Can a calorie calculator tell me exactly how much to eat?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h3>
+              <div class="cp-accordion-panel" id="cp-apr-faq-6-panel" role="region" aria-labelledby="cp-apr-faq-6-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-faq-answer">No. A calorie calculator provides an estimate based on the formula and information entered. Individual energy needs can vary, so the result should be treated as a starting estimate rather than an exact dietary prescription.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cp-accordion-item" data-open="false">
+              <h3 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-faq-7-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-7-panel"><h3 class="cp-accordion-question-text">Can an ovulation calculator confirm my fertile days?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h3>
+              <div class="cp-accordion-panel" id="cp-apr-faq-7-panel" role="region" aria-labelledby="cp-apr-faq-7-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-faq-answer">No. An ovulation calculator estimates a possible fertile window from menstrual cycle information. Cycle variation means the estimate may not match actual ovulation, and it should not be relied on as contraception.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cp-accordion-item" data-open="false">
+              <h3 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-faq-8-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-8-panel"><h3 class="cp-accordion-question-text">Are pregnancy calculators a substitute for medical care?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h3>
+              <div class="cp-accordion-panel" id="cp-apr-faq-8-panel" role="region" aria-labelledby="cp-apr-faq-8-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-faq-answer">No. Pregnancy calculators provide estimates of dates or pregnancy progress. They cannot confirm pregnancy or replace prenatal care, clinical assessment, or ultrasound dating when appropriate.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cp-accordion-item" data-open="false">
+              <h3 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-faq-9-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-9-panel"><h3 class="cp-accordion-question-text">Are these calculators suitable for children?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h3>
+              <div class="cp-accordion-panel" id="cp-apr-faq-9-panel" role="region" aria-labelledby="cp-apr-faq-9-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-faq-answer">Not automatically. Many adult health formulas are not designed for children or teenagers. Use a calculator only when its stated age range and reference method are appropriate for the person being assessed.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cp-accordion-item" data-open="false">
+              <h3 class="cp-accordion-item-heading">
+                <button class="cp-accordion-trigger" id="cp-apr-faq-10-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-faq-10-panel"><h3 class="cp-accordion-question-text">Should I use a health calculator to make medical decisions?</h3><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+              </h3>
+              <div class="cp-accordion-panel" id="cp-apr-faq-10-panel" role="region" aria-labelledby="cp-apr-faq-10-toggle" aria-hidden="true" inert>
+                <div class="cp-accordion-panel-inner">
+                  <div class="cp-accordion-panel-content">
+                    <p class="cp-doc-faq-answer">No. Online calculators are intended to provide general estimates and information. Do not use them alone to diagnose a condition, change medication, determine treatment, or make urgent medical decisions.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <h2><strong>Health Information and Calculation Standards</strong></h2>
+        <p>SmartCalculator aims to make its health and fitness tools understandable by explaining the purpose of each calculation, the information required, and the limitations of the result.</p>
+        <p>Health-related pages should identify the formula or reference standard used, explain relevant assumptions, and link to reliable sources where applicable. Clinical calculators such as GFR and pregnancy-related tools require particular care because incorrect interpretation may affect health decisions.</p>
+        <p>For additional information, consult established health references:</p>
+        <ul>
+          <li><a href="https://www.cdc.gov/bmi/adult-calculator/">Centers for Disease Control and Prevention (CDC) – Adult BMI Calculator</a></li>
+          <li><a href="https://www.cdc.gov/bmi/about/index.html">CDC – About Body Mass Index</a></li>
+          <li><a href="https://www.nhs.uk/pregnancy/finding-out/due-date-calculator/">National Health Service (NHS) – Pregnancy Due Date Calculator</a></li>
+          <li><a href="https://www.nhsinform.scot/healthy-living/womens-health/girls-and-young-women-puberty-to-around-25/periods-and-menstrual-health/periods-and-pregnancy/">NHS Inform – Periods and Pregnancy</a></li>
+        </ul>
+        <p>The methods and recommendations on these external resources may apply to specific populations or healthcare systems. Always check the source's stated scope.</p>
+        <h2><strong>Explore More Calculators</strong></h2>
+        <p>SmartCalculator also provides tools for other calculation needs. Explore the related collections:</p>
+        <ul>
+          <li><a href="https://smartcalculator.io/math-calculator/">Math Calculators</a> – Calculations for everyday mathematics, numbers, and problem-solving.</li>
+          <li><a href="https://smartcalculator.io/financial-calculator/">Financial Calculators</a> – Tools for loans, mortgages, savings, investments, and personal finance.</li>
+          <li><a href="https://smartcalculator.io/other-calculator/">Other Calculators</a> – Practical tools for measurements, technology, science, and everyday calculations.</li>
+        </ul>
+        <p>Choose a calculator from the collection above to get started with your next fitness or health-related estimate.</p>
+      </article>
+        </div>
+    </div>
+
+    <aside class="directory-sidebar" aria-label="Advertisement and calculator directory">
+      <section class="cp-ad-area" aria-label="Advertisement">
+        <div class="cp-ad-slot" id="cp-ad-slot">
+          <span>Advertisement</span>
+          <!-- AD CODE INSERT HERE. Keep the outer ad slot. -->
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a class="footer-brand" href="../"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>SmartCalculator.io</a>
+      <nav class="footer-links" aria-label="Footer"><a href="../">Home</a><a href="../all-calculators/">All Calculators</a><a href="../fitness-and-health-calculator/">Fitness &amp; Health Calculators</a><a href="../about/">About Us</a></nav>
+    </div>
+  </footer>
+  <script defer src="../assets/js/category-directory.js?v=20261207-1"></script>
+  <script defer src="../assets/js/data.js"></script>
+  <script defer src="../assets/js/style.js?v=20261207-1"></script>
+</body>
+</html>

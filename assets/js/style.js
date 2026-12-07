@@ -41,10 +41,10 @@
     ]
   };
   var categoryUrls = {
-    'Financial': 'https://calpro.com/financial-calculator/',
-    'Fitness & Health': 'https://calpro.com/fitness-and-health-calculator/',
-    'Math': 'https://calpro.com/math-calculator/',
-    'Other': 'https://calpro.com/other-calculator/'
+    'Math': '../math-calculator/',
+    'Financial': '../financial-calculator/',
+    'Fitness & Health': '../fitness-and-health-calculator/',
+    'Other': '../other-calculator/'
   };
   var specialNames = {
     '401k': '401(k)', 'apr': 'APR', 'btu': 'BTU', 'gdp': 'GDP', 'gfr': 'GFR',
@@ -106,6 +106,7 @@
 
   function toolHref(tool) {
     var folder = toolFolder(tool);
+    if (window.location.protocol === 'file:') return '../' + folder + '/';
     var pathParts = decodeURIComponent(window.location.pathname).split('/').filter(Boolean);
     if (pathParts[pathParts.length - 1] && /^index\.html$/i.test(pathParts[pathParts.length - 1])) {
       pathParts.pop();
@@ -230,7 +231,9 @@
     var aside = document.querySelector('.cp-sidebar, .calpro401-sidebar, .calcpro-dice-standalone-rail, .calpro-pace-demo-sidebar, aside');
     if (!aside || aside.querySelector('.cp-tool-discovery')) return;
     var current = currentTool();
-    if (!current) return;
+    var isDirectoryPage = Boolean(document.querySelector('.directory-layout, .math-layout'));
+    if (!current && !isDirectoryPage) return;
+    var currentCategory = current ? current.category : null;
     aside.setAttribute('aria-label', 'Advertisement and calculator directory');
 
     Array.prototype.slice.call(aside.children).forEach(function (child) {
@@ -269,9 +272,9 @@
 
     var categoryBoxes = [];
     var categories = Object.keys(categoryUrls);
-    if (categories.indexOf(current.category) !== -1) {
-      categories.splice(categories.indexOf(current.category), 1);
-      categories.unshift(current.category);
+    if (currentCategory && categories.indexOf(currentCategory) !== -1) {
+      categories.splice(categories.indexOf(currentCategory), 1);
+      categories.unshift(currentCategory);
     }
 
     categories.forEach(function (category) {
@@ -279,14 +282,14 @@
       if (!categoryTools.length) return;
 
       var categoryBox = make('details', 'cp-tool-discovery-category');
-      categoryBox.open = category === current.category;
+      categoryBox.open = category === currentCategory;
       var categoryTitle = make('summary', '', category + ' Calculators');
       categoryBox.appendChild(categoryTitle);
       var categoryLinks = make('ul', 'cp-tool-discovery-list cp-tool-discovery-category-links');
       categoryTools.slice(0, 12).forEach(function (tool) {
         var item = make('li');
         var link = linkFor(tool);
-        if (tool.slug === current.slug) {
+        if (current && tool.slug === current.slug) {
           link.setAttribute('aria-current', 'page');
           link.appendChild(make('small', '', 'Current tool'));
         }
