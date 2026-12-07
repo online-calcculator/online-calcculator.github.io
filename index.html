@@ -33,7 +33,7 @@
     .searchbox{display:flex;width:535px;max-width:100%;height:44px}
     .searchbox .field{flex:1;display:flex;align-items:center;gap:10px;padding:0 14px;border:1px solid #a8bbca;border-right:0;border-radius:6px 0 0 6px;background:#f4f9f9}
     .mini-search{font-size:20px;color:#087d82}
-    .searchbox input{width:100%;border:0;outline:0;background:transparent;font-size:12px}
+    .searchbox input{width:100%;border:0;outline:0;background:transparent;font-size:16px}
     .searchbox button{width:105px;border:0;border-radius:0 6px 6px 0;background:#087d82;color:#fff;font-size:13px;font-weight:700;cursor:pointer}
     .search-message{min-height:17px;margin-top:6px;color:#b42318;font-size:12px}
 
@@ -41,6 +41,7 @@
     .calc-display{height:80px;border:1px solid #dce7e9;border-radius:8px;padding:8px 12px 9px;text-align:right;background:#f7fbfb}
     .calc-display input{width:100%;height:41px;border:0;outline:0;text-align:right;color:#091b29;background:transparent;font-size:30px;font-weight:800;font-family:Arial,Helvetica,sans-serif}
     .calc-message{height:17px;margin:2px 1px 0;color:#536779;font-size:11px;text-align:right}
+    .calc-message.preview{font-size:12px;font-weight:700}
     .calc-message.error{color:#b42318}
     .angle-controls{min-height:27px;display:flex;align-items:center;justify-content:flex-end;gap:14px;padding-right:4px;font-size:12px;color:#536779}
     .angle-controls label{display:flex;align-items:center}
@@ -61,12 +62,12 @@
     .section-title:before{content:"";width:5px;height:28px;border-radius:4px;background:#087d82}
     .category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:27px}
     .category-card{min-height:179px;border:1px solid #f0f3f4;border-radius:9px;background:#f1f7f8;padding:16px 15px 12px;box-shadow:0 1px 3px rgba(0,0,0,.025)}
-    .category-head{display:flex;align-items:flex-start;gap:9px;min-height:55px;font-size:13px;line-height:1.22;font-weight:800}
+    .category-head{display:flex;align-items:flex-start;gap:9px;min-height:55px;font-size:19px;line-height:1.22;font-weight:800}
     .category-head svg{width:31px;height:31px;flex:0 0 31px;color:#087d82;stroke:currentColor;fill:none;stroke-width:1.8}
     .category-card ul{list-style:none;margin:2px 0 8px;padding:0}
-    .category-card li{margin:7px 0;font-size:12px}
+    .category-card li{margin:7px 0;font-size:15px}
     .category-card li:before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;border-right:2px solid #087d82;border-bottom:2px solid #087d82;transform:rotate(-45deg)}
-    .category-card .view-all{display:block;text-align:right;font-size:11px;font-weight:800;color:#087d82;margin-top:9px}
+    .category-card .view-all{display:block;text-align:left;font-size:13px;font-weight:800;color:#087d82;margin-top:9px}
 
     .popular-title{margin-bottom:12px}
     .popular-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:13px;margin-bottom:30px}
@@ -75,10 +76,23 @@
     .popular-card svg{width:32px;height:32px;margin:2px 0 7px;color:#087d82;stroke:currentColor;fill:none;stroke-width:1.7}
     .popular-card:nth-last-child(-n+6){height:94px}
 
-    .features{width:1048px;max-width:100%;height:82px;margin:0 auto;border-radius:8px;background:#edf5f6;display:grid;grid-template-columns:repeat(3,1fr);align-items:center;padding:0 28px}
-    .feature{display:flex;align-items:center;justify-content:center;gap:12px;font-size:13px;font-weight:800}
-    .feature svg{width:34px;height:34px;color:#087d82;stroke:currentColor;fill:none;stroke-width:1.8}
-    .feature small{display:block;color:#536779;font-size:10px;font-weight:400;margin-top:3px}
+    .all-calculators{margin:28px 0 32px}
+    .all-calculators-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 16px}
+    .all-calculators-heading h2{margin:0;font-size:22px;line-height:1.2;color:#09233a}
+    .all-calculators-heading p{margin:0;color:#536779;font-size:13px}
+    .all-calculators details{overflow:hidden;margin:0 0 10px;border:1px solid #d5e0e3;border-radius:8px;background:#fff}
+    .all-calculators summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;padding:12px 16px;color:#075c3a;font-size:18px;font-weight:700;cursor:pointer;list-style:none}
+    .all-calculators summary::-webkit-details-marker{display:none}
+    .all-calculators summary::after{content:"";width:8px;height:8px;flex:none;border-right:2px solid #075c3a;border-bottom:2px solid #075c3a;transform:rotate(45deg);transition:transform .15s ease}
+    .all-calculators details[open] summary::after{transform:rotate(225deg)}
+    .all-calculators summary span{display:flex;align-items:baseline;gap:9px}
+    .all-calculators summary small{color:#536779;font-size:16px;font-weight:400}
+    .all-calculators ul{columns:4;column-gap:24px;list-style:none;margin:0;padding:12px 16px 15px;border-top:1px solid #e4eaec}
+    .all-calculators li{break-inside:avoid;margin:0 0 9px}
+    .all-calculators li[hidden]{display:none}
+    .all-calculators li a{display:inline-block;color:#006bb6;font-size:16px;line-height:1.35}
+    .all-calculators li a:hover{text-decoration:underline}
+    .all-calculators summary:focus-visible,.all-calculators a:focus-visible{outline:2px solid #087d82;outline-offset:2px}
 
     footer{height:70px;background:#092a3a;color:#fff}
     .footer-inner{width:min(1168px,calc(100% - 48px));height:70px;margin:auto;display:flex;align-items:center;gap:0}
@@ -89,10 +103,10 @@
     .footer-links{width:100%;display:flex;justify-content:center;gap:30px;font-size:11px;font-weight:700}
 
     @media(max-width:900px){
-      .nav{width:calc(100% - 32px)}.navlinks a:not(.active){display:none}.hero{grid-template-columns:1fr}.calculator{width:min(560px,100%);max-width:100%;margin:auto}.category-grid{grid-template-columns:repeat(2,1fr)}.popular-grid{grid-template-columns:repeat(3,1fr)}.container{width:calc(100% - 32px)}.features{width:100%}.footer-links{gap:14px}
+      .nav{width:calc(100% - 32px)}.navlinks a:not(.active){display:none}.hero{grid-template-columns:1fr}.calculator{width:min(560px,100%);max-width:100%;margin:auto}.category-grid{grid-template-columns:repeat(2,1fr)}.popular-grid{grid-template-columns:repeat(3,1fr)}.container{width:calc(100% - 32px)}.footer-links{gap:14px}
     }
     @media(max-width:560px){
-      .topbar,.nav{height:62px}.navlinks{gap:10px}.navlinks a{display:none}.navlinks .active{display:block}.brand{font-size:16px}.hero h1{font-size:31px}.searchbox{height:42px}.category-grid{grid-template-columns:1fr}.popular-grid{grid-template-columns:repeat(2,1fr)}.features{height:auto;grid-template-columns:1fr;padding:16px;gap:16px}.feature{justify-content:flex-start}.footer-inner{width:calc(100% - 32px)}.footer-links a:nth-last-child(-n+3){display:none}
+      .topbar,.nav{height:62px}.navlinks{gap:10px}.navlinks a{display:none}.navlinks .active{display:block}.brand{font-size:16px}.hero h1{font-size:31px}.searchbox{height:42px}.category-grid{grid-template-columns:1fr}.popular-grid{grid-template-columns:repeat(2,1fr)}.footer-inner{width:calc(100% - 32px)}.footer-links a:nth-last-child(-n+3){display:none}
     }
     @media(min-width:901px) and (max-width:1100px){
       .nav,.container,.footer-inner{width:calc(100% - 40px)}
@@ -112,8 +126,7 @@
       .calculator{width:min(560px,100%)}
       .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
       .popular-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-      .features{height:auto;min-height:82px;padding:14px 16px}
-      .feature{font-size:12px}
+      .all-calculators ul{columns:2}
       footer{height:auto;min-height:70px}
       .footer-inner{min-height:70px}
       .footer-brand{padding-right:16px}
@@ -137,8 +150,8 @@
       .category-card{min-height:170px}
       .popular-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
       .popular-card{height:88px}
-      .features{grid-template-columns:1fr;gap:14px;padding:18px}
-      .feature{justify-content:flex-start}
+      .all-calculators-heading{align-items:flex-start;flex-direction:column;gap:5px}
+      .all-calculators ul{columns:1}
       .footer-inner{display:flex;flex-wrap:wrap;height:auto;padding:10px 0}
       .footer-brand{border-right:0;padding-right:0}
       .footer-links{justify-content:flex-start}
@@ -233,43 +246,267 @@
       <h2 class="section-title">Explore Calculator Categories</h2>
       <section class="category-grid">
         <article class="category-card">
-          <div class="category-head"><svg viewBox="0 0 32 32"><rect x="4" y="3" width="24" height="26" rx="2"/><rect x="7" y="7" width="18" height="6"/><path d="M8 17h3M15 17h3M22 17h2M8 22h3M15 22h3M22 22h2M8 27h3M15 27h3M22 27h2"/></svg><div>Math Calculators</div></div>
-          <ul><li>Percentage Calculator</li><li>Fraction Calculator</li><li>Square Root Calculator</li><li>Scientific Calculator</li></ul><a class="view-all" href="math-calculator/">View All Math Calculators →</a>
+          <div class="category-head"><img src="/assets/images/math.svg" alt="Math Calculators" width="38"><div>Math Calculators</div></div>
+          <ul><li>Percentage Calculator</li><li>Fraction Calculator</li><li>Square Root Calculator</li><li>Scientific Calculator</li></ul><a class="view-all" href="/math-calculator/">View All Math Calculators<img src="/assets/images/arrow-right.svg" alt="Right Arrow" width="20" style="vertical-align: middle;margin-bottom:4px;"></a>
         </article>
         <article class="category-card">
-          <div class="category-head"><svg viewBox="0 0 32 32"><ellipse cx="11" cy="8" rx="7" ry="3"/><path d="M4 8v16c0 2 3 3 7 3M18 8v16c0 2-3 3-7 3M18 12c5 0 7-2 7-4M18 12v16c0 2 3 3 7 3M18 16c5 0 7-2 7-4M18 20c5 0 7-2 7-4"/></svg><div>Financial Calculators</div></div>
-          <ul><li>Loan Calculator</li><li>Mortgage Calculator</li><li>Interest Calculator</li><li>Investment Calculator</li></ul><a class="view-all" href="financial-calculator/">View All Financial Calculators →</a>
+          <div class="category-head"><img src="/assets/images/financial.svg" alt="Financial Calculators" width="50"><div>Financial Calculators</div></div>
+          <ul><li>Loan Calculator</li><li>Mortgage Calculator</li><li>Interest Calculator</li><li>Investment Calculator</li></ul><a class="view-all" href="/financial-calculator/">View All Financial Calculators<img src="/assets/images/arrow-right.svg" alt="Right Arrow" width="20" style="vertical-align: middle;margin-bottom:4px;"></a>
         </article>
         <article class="category-card">
-          <div class="category-head"><svg viewBox="0 0 32 32"><path d="M16 27S3 20 3 10c0-5 7-7 13-1 6-6 13-4 13 1 0 10-13 17-13 17z"/><path d="M2 16h7l3-5 4 10 3-5h11"/></svg><div>Fitness &amp; Health<br>Calculators</div></div>
-          <ul><li>BMI Calculator</li><li>Calorie Calculator</li><li>Body Fat Calculator</li><li>BMR Calculator</li></ul><a class="view-all" href="fitness-and-health-calculator/">View All Fitness &amp; Health →</a>
+          <div class="category-head"><img src="/assets/images/fitness.svg" alt="Fitness & Health Calculators" width="40"><div>Fitness &amp; Health<br>Calculators</div></div>
+          <ul><li>BMI Calculator</li><li>Calorie Calculator</li><li>Body Fat Calculator</li><li>BMR Calculator</li></ul><a class="view-all" href="/fitness-and-health-calculator/">View All Fitness &amp; Health<img src="/assets/images/arrow-right.svg" alt="Right Arrow" width="20" style="vertical-align: middle;margin-bottom:4px;"></a>
         </article>
         <article class="category-card">
-          <div class="category-head"><svg viewBox="0 0 32 32"><rect x="3" y="3" width="11" height="11" rx="1"/><rect x="18" y="3" width="11" height="11" rx="1"/><rect x="3" y="18" width="11" height="11" rx="1"/><rect x="18" y="18" width="11" height="11" rx="1"/></svg><div>Other Calculators</div></div>
-          <ul><li>Age Calculator</li><li>Time Calculator</li><li>Date Calculator</li><li>Unit Converter</li></ul><a class="view-all" href="other-calculator/">View All Other Calculators →</a>
+          <div class="category-head"><img src="/assets/images/all-items.svg" alt="Other Calculators" width="50"><div>Other Calculators</div></div>
+          <ul><li>Age Calculator</li><li>Time Calculator</li><li>Date Calculator</li><li>Unit Converter</li></ul><a class="view-all" href="/other-calculator/">View All Other Calculators<img src="/assets/images/arrow-right.svg" alt="Right Arrow" width="20" style="vertical-align: middle;margin-bottom:4px;"></a>
         </article>
       </section>
 
       <h2 class="section-title popular-title">Popular Calculators</h2>
       <section class="popular-grid" id="popularGrid">
-        <a class="popular-card" href="percent-calculator/"><svg viewBox="0 0 32 32"><path d="M7 25l18-18M7 8a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm18 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>Percentage<br>Calculator</a>
-        <a class="popular-card" href="age-calculator/"><svg viewBox="0 0 32 32"><rect x="5" y="7" width="22" height="20" rx="2"/><path d="M5 12h22M10 4v6M22 4v6"/></svg>Age<br>Calculator</a>
-        <a class="popular-card" href="bmi-calculator/"><svg viewBox="0 0 32 32"><path d="M16 26S5 20 5 12c0-6 8-7 11-2 3-5 11-4 11 2 0 8-11 14-11 14z"/></svg>BMI<br>Calculator</a>
-        <a class="popular-card" href="loan-calculator/"><svg viewBox="0 0 32 32"><ellipse cx="16" cy="7" rx="10" ry="3"/><path d="M6 7v15c0 2 4 4 10 4M26 7v15c0 2-4 4-10 4M16 7v19"/></svg>Loan<br>Calculator</a>
-        <a class="popular-card" href="gpa-calculator/"><svg viewBox="0 0 32 32"><path d="M3 12l13-7 13 7-13 7zM8 15v8c5 4 11 4 16 0v-8"/></svg>GPA<br>Calculator</a>
-        <a class="popular-card" href="discount-calculator/"><svg viewBox="0 0 32 32"><path d="M4 5h15l9 9-15 15L4 20z"/><circle cx="10" cy="11" r="2"/></svg>Discount<br>Calculator</a>
-        <a class="popular-card" href="fraction-calculator/"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M10 16h12M16 6v5M16 21v5"/></svg>Fraction<br>Calculator</a>
-        <a class="popular-card" href="square-footage-calculator/"><svg viewBox="0 0 32 32"><path d="M6 27V11l13-6 7 4v18M6 27h20M19 5v22"/></svg>Square Root<br>Calculator</a>
-        <a class="popular-card" href="average-calculator/"><svg viewBox="0 0 32 32"><circle cx="16" cy="8" r="4"/><path d="M16 12v15M8 17h16"/></svg>Average<br>Calculator</a>
-        <a class="popular-card" href="exponent-calculator/"><svg viewBox="0 0 32 32"><path d="M7 25L17 9l8 16M11 18h10M21 4h6l-3 7"/></svg>Exponent<br>Calculator</a>
-        <a class="popular-card" href="lcm-calculator/"><svg viewBox="0 0 32 32"><text x="5" y="21" font-size="15" fill="currentColor" stroke="none">LCM</text></svg>LCM<br>Calculator</a>
-        <a class="popular-card" href="gcf-calculator/"><svg viewBox="0 0 32 32"><text x="5" y="21" font-size="15" fill="currentColor" stroke="none">GCD</text></svg>GCD<br>Calculator</a>
+        <a class="popular-card" href="/percent-calculator/"><img src="/assets/images/percentage.svg" alt="Percentage Calculator" width="30" height="94px">Percentage<br>Calculator</a>
+        <a class="popular-card" href="/age-calculator/"><img src="/assets/images/calendar.svg" alt="Age Calculator" width="30" height="94px">Age<br>Calculator</a>
+        <a class="popular-card" href="/bmi-calculator/"><img src="/assets/images/bmi.svg" alt="BMI Calculator" width="30" height="94px">BMI<br>Calculator</a>
+        <a class="popular-card" href="/loan-calculator/"><img src="/assets/images/loan.svg" alt="Loan Calculator" width="30" height="94px">Loan<br>Calculator</a>
+        <a class="popular-card" href="/gpa-calculator/"><img src="/assets/images/gpa.svg" alt="GPA Calculator" width="30" height="94px">GPA<br>Calculator</a>
+        <a class="popular-card" href="/discount-calculator/"><img src="/assets/images/discount.svg" alt="Discount Calculator" width="30" height="94px">Discount<br>Calculator</a>
+        <a class="popular-card" href="/fraction-calculator/"><img src="/assets/images/fraction.svg" alt="Fraction Calculator" width="30" height="94px">Fraction<br>Calculator</a>
+        <a class="popular-card" href="/square-footage-calculator/"><img src="/assets/images/square-footage.svg" alt="Square Footage Calculator" width="30" height="94px">Square Footage<br>Calculator</a>
+        <a class="popular-card" href="/average-calculator/"><img src="/assets/images/average.svg" alt="Average Calculator" width="30" height="94px">Average<br>Calculator</a>
+        <a class="popular-card" href="/exponent-calculator/"><img src="/assets/images/exponent.svg" alt="Exponent Calculator" width="30" height="94px">Exponent<br>Calculator</a>
+        <a class="popular-card" href="/lcm-calculator/"><img src="/assets/images/lcm.svg" alt="LCM Calculator" width="30" height="94px">LCM<br>Calculator</a>
+        <a class="popular-card" href="/gcf-calculator/"><img src="/assets/images/gcf.svg" alt="GCF Calculator" width="30" height="94px">GCF<br>Calculator</a>
       </section>
 
-      <section class="features">
-        <div class="feature"><svg viewBox="0 0 32 32"><path d="M18 2L7 18h9l-2 12 11-16h-9z"/></svg><div>Instant Results<small>Get accurate answers in seconds.</small></div></div>
-        <div class="feature"><svg viewBox="0 0 32 32"><rect x="3" y="5" width="24" height="17" rx="2"/><path d="M10 26h10M15 22v4M7 9h16v9H7z"/></svg><div>Works on All Devices<small>Desktop, tablet and mobile friendly.</small></div></div>
-        <div class="feature"><svg viewBox="0 0 32 32"><path d="M16 2l11 5v8c0 8-11 15-11 15S5 23 5 15V7z"/><path d="M10 16l4 4 8-9"/></svg><div>100% Free to Use<small>No sign-up and no hidden fees.</small></div></div>
+      <section class="all-calculators" id="allCalculators" aria-labelledby="allCalculatorsTitle">
+        <div class="all-calculators-heading">
+          <h2 id="allCalculatorsTitle">All Calculators</h2>
+          <p>Full A–Z list by category</p>
+        </div>
+        <details open>
+          <summary><span>Math Calculators <small>47</small></span></summary>
+          <ul>
+            <li><a href="/area-calculator/">Area Calculator</a></li>
+            <li><a href="/average-calculator/">Average Calculator</a></li>
+            <li><a href="/basic-calculator/">Basic Calculator</a></li>
+            <li><a href="/big-number-calculator/">Big Number Calculator</a></li>
+            <li><a href="/binary-calculator/">Binary Calculator</a></li>
+            <li><a href="/circle-calculator/">Circle Calculator</a></li>
+            <li><a href="/common-factor-calculator/">Common Factor Calculator</a></li>
+            <li><a href="/confidence-interval-calculator/">Confidence Interval Calculator</a></li>
+            <li><a href="/dice-roller/">Dice Roller</a></li>
+            <li><a href="/distance-calculator/">Distance Calculator</a></li>
+            <li><a href="/exponent-calculator/">Exponent Calculator</a></li>
+            <li><a href="/factor-calculator/">Factor Calculator</a></li>
+            <li><a href="/fraction-calculator/">Fraction Calculator</a></li>
+            <li><a href="/gpa-calculator/">GPA Calculator</a></li>
+            <li><a href="/grade-calculator/">Grade Calculator</a></li>
+            <li><a href="/gcf-calculator/">Greatest Common Factor Calculator</a></li>
+            <li><a href="/half-life-calculator/">Half-Life Calculator</a></li>
+            <li><a href="/hex-calculator/">Hex Calculator</a></li>
+            <li><a href="/lcm-calculator/">Least Common Multiple Calculator</a></li>
+            <li><a href="/log-calculator/">Log Calculator</a></li>
+            <li><a href="/long-division-calculator/">Long Division Calculator</a></li>
+            <li><a href="/matrix-calculator/">Matrix Calculator</a></li>
+            <li><a href="/mean-median-mode-range-calculator/">Mean, Median, Mode, Range Calculator</a></li>
+            <li><a href="/number-sequence-calculator/">Number Sequence Calculator</a></li>
+            <li><a href="/p-value-calculator/">P-Value Calculator</a></li>
+            <li><a href="/percent-error-calculator/">Percent Error Calculator</a></li>
+            <li><a href="/percent-calculator/">Percentage Calculator</a></li>
+            <li><a href="/permutation-and-combination-calculator/">Permutation and Combination Calculator</a></li>
+            <li><a href="/prime-factorization-calculator/">Prime Factorization Calculator</a></li>
+            <li><a href="/probability-calculator/">Probability Calculator</a></li>
+            <li><a href="/pythagorean-theorem-calculator/">Pythagorean Theorem Calculator</a></li>
+            <li><a href="/quadratic-formula-calculator/">Quadratic Formula Calculator</a></li>
+            <li><a href="/random-number-generator/">Random Number Generator</a></li>
+            <li><a href="/ratio-calculator/">Ratio Calculator</a></li>
+            <li><a href="/right-triangle-calculator/">Right Triangle Calculator</a></li>
+            <li><a href="/root-calculator/">Root Calculator</a></li>
+            <li><a href="/rounding-calculator/">Rounding Calculator</a></li>
+            <li><a href="/sample-size-calculator/">Sample Size Calculator</a></li>
+            <li><a href="/scientific-calculator/">Scientific Calculator</a></li>
+            <li><a href="/scientific-notation-calculator/">Scientific Notation Calculator</a></li>
+            <li><a href="/slope-calculator/">Slope Calculator</a></li>
+            <li><a href="/standard-deviation-calculator/">Standard Deviation Calculator</a></li>
+            <li><a href="/statistics-calculator/">Statistics Calculator</a></li>
+            <li><a href="/surface-area-calculator/">Surface Area Calculator</a></li>
+            <li><a href="/triangle-calculator/">Triangle Calculator</a></li>
+            <li><a href="/volume-calculator/">Volume Calculator</a></li>
+            <li><a href="/z-score-calculator/">Z-Score Calculator</a></li>
+          </ul>
+        </details>
+        <details open>
+          <summary><span>Financial Calculators <small>76</small></span></summary>
+          <ul>
+            <li><a href="/401k-calculator/">401(k) Calculator</a></li>
+            <li><a href="/amortization-calculator/">Amortization Calculator</a></li>
+            <li><a href="/annuity-calculator/">Annuity Calculator</a></li>
+            <li><a href="/annuity-payout-calculator/">Annuity Payout Calculator</a></li>
+            <li><a href="/apr-calculator/">APR Calculator</a></li>
+            <li><a href="/auto-lease-calculator/">Auto Lease Calculator</a></li>
+            <li><a href="/auto-loan-calculator/">Auto Loan Calculator</a></li>
+            <li><a href="/average-return-calculator/">Average Return Calculator</a></li>
+            <li><a href="/boat-loan-calculator/">Boat Loan Calculator</a></li>
+            <li><a href="/bond-calculator/">Bond Calculator</a></li>
+            <li><a href="/budget-calculator/">Budget Calculator</a></li>
+            <li><a href="/business-loan-calculator/">Business Loan Calculator</a></li>
+            <li><a href="/canadian-mortgage-calculator/">Canadian Mortgage Calculator</a></li>
+            <li><a href="/cash-back-or-low-interest-calculator/">Cash Back or Low Interest Calculator</a></li>
+            <li><a href="/cd-calculator/">CD Calculator</a></li>
+            <li><a href="/college-cost-calculator/">College Cost Calculator</a></li>
+            <li><a href="/commission-calculator/">Commission Calculator</a></li>
+            <li><a href="/compound-interest-calculator/">Compound Interest Calculator</a></li>
+            <li><a href="/credit-card-calculator/">Credit Card Calculator</a></li>
+            <li><a href="/credit-card-payoff-calculator/">Credit Card Payoff Calculator</a></li>
+            <li><a href="/currency-calculator/">Currency Calculator</a></li>
+            <li><a href="/debt-consolidation-calculator/">Debt Consolidation Calculator</a></li>
+            <li><a href="/debt-payoff-calculator/">Debt Payoff Calculator</a></li>
+            <li><a href="/debt-ratio-calculator/">Debt-to-Income (DTI) Ratio Calculator</a></li>
+            <li><a href="/depreciation-calculator/">Depreciation Calculator</a></li>
+            <li><a href="/discount-calculator/">Discount Calculator</a></li>
+            <li><a href="/down-payment-calculator/">Down Payment Calculator</a></li>
+            <li><a href="/estate-tax-calculator/">Estate Tax Calculator</a></li>
+            <li><a href="/fha-loan-calculator/">FHA Loan Calculator</a></li>
+            <li><a href="/finance-calculator/">Finance Calculator</a></li>
+            <li><a href="/fuel-cost-calculator/">Fuel Cost Calculator</a></li>
+            <li><a href="/future-value-calculator/">Future Value Calculator</a></li>
+            <li><a href="/gdp-calculator/">GDP Calculator</a></li>
+            <li><a href="/heloc-calculator/">HELOC Calculator</a></li>
+            <li><a href="/home-equity-loan-calculator/">Home Equity Loan Calculator</a></li>
+            <li><a href="/house-affordability-calculator/">House Affordability Calculator</a></li>
+            <li><a href="/tax-calculator/">Income Tax Calculator</a></li>
+            <li><a href="/inflation-calculator/">Inflation Calculator</a></li>
+            <li><a href="/interest-calculator/">Interest Calculator</a></li>
+            <li><a href="/interest-rate-calculator/">Interest Rate Calculator</a></li>
+            <li><a href="/ira-calculator/">IRA Calculator</a></li>
+            <li><a href="/irr-calculator/">IRR Calculator</a></li>
+            <li><a href="/lease-calculator/">Lease Calculator</a></li>
+            <li><a href="/loan-calculator/">Loan Calculator</a></li>
+            <li><a href="/margin-calculator/">Margin Calculator</a></li>
+            <li><a href="/marriage-calculator/">Marriage Tax Calculator</a></li>
+            <li><a href="/mortgage-amortization-calculator/">Mortgage Amortization Calculator</a></li>
+            <li><a href="/mortgage-calculator/">Mortgage Calculator</a></li>
+            <li><a href="/mortgage-calculator-uk/">Mortgage Calculator UK</a></li>
+            <li><a href="/mortgage-payoff-calculator/">Mortgage Payoff Calculator</a></li>
+            <li><a href="/mutual-fund-calculator/">Mutual Fund Calculator</a></li>
+            <li><a href="/payback-period-calculator/">Payback Period Calculator</a></li>
+            <li><a href="/payment-calculator/">Payment Calculator</a></li>
+            <li><a href="/pension-calculator/">Pension Calculator</a></li>
+            <li><a href="/percent-off-calculator/">Percent Off Calculator</a></li>
+            <li><a href="/personal-loan-calculator/">Personal Loan Calculator</a></li>
+            <li><a href="/present-value-calculator/">Present Value Calculator</a></li>
+            <li><a href="/real-estate-calculator/">Real Estate Calculator</a></li>
+            <li><a href="/refinance-calculator/">Refinance Calculator</a></li>
+            <li><a href="/rent-calculator/">Rent Calculator</a></li>
+            <li><a href="/rent-vs-buy-calculator/">Rent vs. Buy Calculator</a></li>
+            <li><a href="/rental-property-calculator/">Rental Property Calculator</a></li>
+            <li><a href="/repayment-calculator/">Repayment Calculator</a></li>
+            <li><a href="/retirement-calculator/">Retirement Calculator</a></li>
+            <li><a href="/rmd-calculator/">RMD Calculator</a></li>
+            <li><a href="/roi-calculator/">ROI Calculator</a></li>
+            <li><a href="/roth-ira-calculator/">Roth IRA Calculator</a></li>
+            <li><a href="/salary-calculator/">Salary Calculator</a></li>
+            <li><a href="/sales-tax-calculator/">Sales Tax Calculator</a></li>
+            <li><a href="/savings-calculator/">Savings Calculator</a></li>
+            <li><a href="/simple-interest-calculator/">Simple Interest Calculator</a></li>
+            <li><a href="/social-security-calculator/">Social Security Calculator</a></li>
+            <li><a href="/student-loan-calculator/">Student Loan Calculator</a></li>
+            <li><a href="/take-home-pay-calculator/">Take-Home Pay Calculator</a></li>
+            <li><a href="/va-mortgage-calculator/">VA Mortgage Calculator</a></li>
+            <li><a href="/vat-calculator/">VAT Calculator</a></li>
+          </ul>
+        </details>
+        <details open>
+          <summary><span>Fitness &amp; Health Calculators <small>34</small></span></summary>
+          <ul>
+            <li><a href="/anorexic-bmi-calculator/">Anorexic BMI Calculator</a></li>
+            <li><a href="/army-body-fat-calculator/">Army Body Fat Calculator</a></li>
+            <li><a href="/bac-calculator/">BAC Calculator</a></li>
+            <li><a href="/bmi-calculator/">BMI Calculator</a></li>
+            <li><a href="/bmr-calculator/">BMR Calculator</a></li>
+            <li><a href="/body-fat-calculator/">Body Fat Calculator</a></li>
+            <li><a href="/body-surface-area-calculator/">Body Surface Area Calculator</a></li>
+            <li><a href="/body-type-calculator/">Body Type Calculator</a></li>
+            <li><a href="/bra-size-calculator/">Bra Size Calculator</a></li>
+            <li><a href="/calorie-calculator/">Calorie Calculator</a></li>
+            <li><a href="/calories-burned-calculator/">Calories Burned Calculator</a></li>
+            <li><a href="/carbohydrate-calculator/">Carbohydrate Calculator</a></li>
+            <li><a href="/conception-calculator/">Conception Calculator</a></li>
+            <li><a href="/due-date-calculator/">Due Date Calculator</a></li>
+            <li><a href="/fat-intake-calculator/">Fat Intake Calculator</a></li>
+            <li><a href="/gfr-calculator/">GFR Calculator</a></li>
+            <li><a href="/golf-handicap-calculator/">Golf Handicap Calculator</a></li>
+            <li><a href="/healthy-weight-calculator/">Healthy Weight Calculator</a></li>
+            <li><a href="/ideal-weight-calculator/">Ideal Weight Calculator</a></li>
+            <li><a href="/lean-body-mass-calculator/">Lean Body Mass Calculator</a></li>
+            <li><a href="/macro-calculator/">Macro Calculator</a></li>
+            <li><a href="/one-rep-max-calculator/">One Rep Max Calculator</a></li>
+            <li><a href="/overweight-calculator/">Overweight Calculator</a></li>
+            <li><a href="/ovulation-calculator/">Ovulation Calculator</a></li>
+            <li><a href="/pace-calculator/">Pace Calculator</a></li>
+            <li><a href="/period-calculator/">Period Calculator</a></li>
+            <li><a href="/pregnancy-calculator/">Pregnancy Calculator</a></li>
+            <li><a href="/pregnancy-conception-calculator/">Pregnancy Conception Calculator</a></li>
+            <li><a href="/pregnancy-weight-gain-calculator/">Pregnancy Weight Gain Calculator</a></li>
+            <li><a href="/protein-calculator/">Protein Calculator</a></li>
+            <li><a href="/sleep-calculator/">Sleep Calculator</a></li>
+            <li><a href="/target-heart-rate-calculator/">Target Heart Rate Calculator</a></li>
+            <li><a href="/tdee-calculator/">TDEE Calculator</a></li>
+            <li><a href="/weight-watchers-points-calculator/">Weight Watchers Points Calculator</a></li>
+          </ul>
+        </details>
+        <details open>
+          <summary><span>Other Calculators <small>46</small></span></summary>
+          <ul>
+            <li><a href="/age-calculator/">Age Calculator</a></li>
+            <li><a href="/bandwidth-calculator/">Bandwidth Calculator</a></li>
+            <li><a href="/base64-encode-decode/">Base64 Encode / Decode</a></li>
+            <li><a href="/btu-calculator/">BTU Calculator</a></li>
+            <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+            <li><a href="/conversion-calculator/">Conversion Calculator</a></li>
+            <li><a href="/date-calculator/">Date Calculator</a></li>
+            <li><a href="/day-counter/">Day Counter</a></li>
+            <li><a href="/day-of-the-week-calculator/">Day of the Week Calculator</a></li>
+            <li><a href="/density-calculator/">Density Calculator</a></li>
+            <li><a href="/dew-point-calculator/">Dew Point Calculator</a></li>
+            <li><a href="/electricity-calculator/">Electricity Calculator</a></li>
+            <li><a href="/engine-horsepower-calculator/">Engine Horsepower Calculator</a></li>
+            <li><a href="/gas-mileage-calculator/">Gas Mileage Calculator</a></li>
+            <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+            <li><a href="/heat-index-calculator/">Heat Index Calculator</a></li>
+            <li><a href="/height-calculator/">Height Calculator</a></li>
+            <li><a href="/horsepower-calculator/">Horsepower Calculator</a></li>
+            <li><a href="/hours-calculator/">Hours Calculator</a></li>
+            <li><a href="/ip-subnet-calculator/">IP Subnet Calculator</a></li>
+            <li><a href="/love-calculator/">Love Calculator</a></li>
+            <li><a href="/mass-calculator/">Mass Calculator</a></li>
+            <li><a href="/mileage-calculator/">Mileage Calculator</a></li>
+            <li><a href="/molarity-calculator/">Molarity Calculator</a></li>
+            <li><a href="/molecular-weight-calculator/">Molecular Weight Calculator</a></li>
+            <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+            <li><a href="/ohms-law-calculator/">Ohm's Law Calculator</a></li>
+            <li><a href="/password-generator/">Random Password Generator</a></li>
+            <li><a href="/resistor-calculator/">Resistor Calculator</a></li>
+            <li><a href="/roman-numeral-converter/">Roman Numeral Converter</a></li>
+            <li><a href="/roofing-calculator/">Roofing Calculator</a></li>
+            <li><a href="/shoe-size-conversion/">Shoe Size Conversion</a></li>
+            <li><a href="/speed-calculator/">Speed Calculator</a></li>
+            <li><a href="/square-footage-calculator/">Square Footage Calculator</a></li>
+            <li><a href="/stair-calculator/">Stair Calculator</a></li>
+            <li><a href="/tile-calculator/">Tile Calculator</a></li>
+            <li><a href="/time-calculator/">Time Calculator</a></li>
+            <li><a href="/time-card-calculator/">Time Card Calculator</a></li>
+            <li><a href="/time-duration-calculator/">Time Duration Calculator</a></li>
+            <li><a href="/time-zone-calculator/">Time Zone Calculator</a></li>
+            <li><a href="/tip-calculator/">Tip Calculator</a></li>
+            <li><a href="/tire-size-calculator/">Tire Size Calculator</a></li>
+            <li><a href="/url-encode-decode/">URL Encode / Decode</a></li>
+            <li><a href="/voltage-drop-calculator/">Voltage Drop Calculator</a></li>
+            <li><a href="/weight-calculator/">Weight Calculator</a></li>
+            <li><a href="/wind-chill-calculator/">Wind Chill Calculator</a></li>
+          </ul>
+        </details>
       </section>
     </div>
   </main>
@@ -286,14 +523,26 @@
       e.preventDefault();
       var q=document.getElementById('searchInput').value.trim().toLowerCase();
       var cards=[].slice.call(document.querySelectorAll('.popular-card'));
+      var calculatorItems=[].slice.call(document.querySelectorAll('#allCalculators li'));
+      var categories=[].slice.call(document.querySelectorAll('#allCalculators details'));
       var matches=0;
       cards.forEach(function(card){
         var match=!q||card.textContent.toLowerCase().indexOf(q)>-1;
         card.hidden=!match;
         if(match)matches++;
       });
+      calculatorItems.forEach(function(item){
+        var match=!q||item.textContent.toLowerCase().indexOf(q)>-1;
+        item.hidden=!match;
+        if(match)matches++;
+      });
+      categories.forEach(function(category){
+        var hasMatch=category.querySelector('li:not([hidden])')!==null;
+        category.hidden=!!q&&!hasMatch;
+        if(q&&hasMatch)category.open=true;
+      });
       var message=document.getElementById('searchMessage');
-      message.textContent=q&&!matches?'No popular calculators matched your search. Try another term.':'';
+      message.textContent=q&&!matches?'No calculators matched your search. Try another term.':'';
     });
     document.getElementById('searchFocusButton').addEventListener('click',function(){
       document.getElementById('searchInput').focus();
@@ -305,7 +554,7 @@
       var angle='deg';
       var calculator=document.getElementById('homeCalculator');
       document.querySelectorAll('input[name="angle"]').forEach(function(radio){
-        radio.addEventListener('change',function(){angle=radio.value});
+        radio.addEventListener('change',function(){angle=radio.value;updatePreview()});
       });
       var justCalculated=false;
       function insert(text){
@@ -314,8 +563,7 @@
         }
         input.value+=text;
         justCalculated=false;
-        message.textContent='';
-        message.classList.remove('error');
+        updatePreview();
         input.focus();
       }
       function format(value){
@@ -424,6 +672,20 @@
         if(!Number.isFinite(result))throw new Error('This expression does not have a finite result.');
         return result;
       }
+      function updatePreview(){
+        message.classList.remove('error');
+        message.classList.remove('preview');
+        if(!input.value.trim()){
+          message.textContent='';
+          return;
+        }
+        try{
+          message.textContent='= '+format(evaluate(input.value));
+          message.classList.add('preview');
+        }catch(error){
+          message.textContent='';
+        }
+      }
       calculator.querySelectorAll('.key').forEach(function(key){
         key.addEventListener('click',function(){
           var action=key.getAttribute('data-action'),value=key.getAttribute('data-value');
@@ -432,9 +694,11 @@
               input.value=format(evaluate(input.value));
               message.textContent='';
               message.classList.remove('error');
+              message.classList.remove('preview');
               justCalculated=true;
             }catch(error){
               message.textContent=error.message;
+              message.classList.remove('preview');
               message.classList.add('error');
               justCalculated=false;
             }
@@ -442,12 +706,12 @@
             return;
           }
           if(action==='clear'){
-            input.value='0';message.textContent='';message.classList.remove('error');justCalculated=false;input.focus();return;
+            input.value='0';message.textContent='';message.classList.remove('error');message.classList.remove('preview');justCalculated=false;input.focus();return;
           }
           if(action==='backspace'){
             if(justCalculated||input.value==='Error')input.value='0';
             else input.value=input.value.slice(0,-1)||'0';
-            message.textContent='';message.classList.remove('error');justCalculated=false;input.focus();return;
+            justCalculated=false;updatePreview();input.focus();return;
           }
           if(value!==null)insert(value);
         });
@@ -460,7 +724,7 @@
         if(e.key==='Escape')calculator.querySelector('[data-action="clear"]').click();
         if(e.key==='Backspace'||e.key.length===1)justCalculated=false;
       });
-      input.addEventListener('input',function(){message.textContent='';message.classList.remove('error');justCalculated=false});
+      input.addEventListener('input',function(){justCalculated=false;updatePreview()});
     })();
   </script>
 </body>
