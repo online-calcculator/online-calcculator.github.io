@@ -49,6 +49,16 @@
     });
   }
 
+  var focusButton=document.getElementById('searchFocusButton');
+  if(focusButton)focusButton.addEventListener('click',function(){
+    var searchInput=document.getElementById('cp-tool-search')||
+      document.getElementById('mathSearch')||
+      document.getElementById('directorySearch');
+    if(!searchInput)return;
+    searchInput.scrollIntoView({behavior:'smooth',block:'center'});
+    searchInput.focus();
+  });
+
   var input=document.getElementById('mathSearch')||document.getElementById('directorySearch');
   if(!input)return;
   var status=document.getElementById('mathSearchStatus')||document.getElementById('directorySearchStatus');
@@ -56,8 +66,6 @@
   var cards=Array.prototype.slice.call(document.querySelectorAll('.math-card,.directory-card'));
   var groups=Array.prototype.slice.call(document.querySelectorAll('.math-group,.directory-group'));
   var total=cards.length;
-  var focusButton=document.getElementById('searchFocusButton');
-  if(focusButton)focusButton.addEventListener('click',function(){input.focus()});
   input.addEventListener('input',function(){
     var query=input.value.trim().toLowerCase();
     var visible=0;

@@ -14,14 +14,14 @@
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
   <title>Online Calculators for Math, Finance &amp; Health | SmartCalculator</title><meta name="title" content="Online Calculators for Math, Finance &amp; Health | SmartCalculator"><meta name="description" content="Explore 204 online calculators for math, finance, health, fitness, measurements, and everyday tasks. Find useful calculation tools at SmartCalculator.io."><link rel="canonical" href="https://smartcalculator.io/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/"><meta property="og:title" content="Online Calculators for Math, Finance &amp; Health | SmartCalculator"><meta property="og:description" content="Explore 204 online calculators for math, finance, health, fitness, measurements, and everyday tasks. Find useful calculation tools at SmartCalculator.io."><meta property="og:site_name" content="Online Calculators for Math, Finance &amp; Health"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/"><meta name="twitter:title" content="Online Calculators for Math, Finance &amp; Health | SmartCalculator"><meta name="twitter:description" content="Explore 204 online calculators for math, finance, health, fitness, measurements, and everyday tasks. Find useful calculation tools at SmartCalculator.io.">
  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://smartcalculator.io/#organization","name":"SmartCalculator.io","url":"https://smartcalculator.io/"},{"@type":"WebSite","@id":"https://smartcalculator.io/#website","url":"https://smartcalculator.io/","name":"SmartCalculator.io","publisher":{"@id":"https://smartcalculator.io/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://smartcalculator.io/#webpage","url":"https://smartcalculator.io/","name":"SmartCalculator.io - Free Online Calculators","description":"Use online calculators for math, financial, fitness and health, and other everyday calculations.","isPartOf":{"@id":"https://smartcalculator.io/#website"},"about":{"@id":"https://smartcalculator.io/#organization"},"mainEntity":{"@id":"https://smartcalculator.io/#calculator-categories"},"inLanguage":"en"},{"@type":"ItemList","@id":"https://smartcalculator.io/#calculator-categories","name":"Calculator Categories","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":4,"itemListElement":[{"@type":"ListItem","position":1,"name":"Math Calculators","item":"https://smartcalculator.io/math-calculator/"},{"@type":"ListItem","position":2,"name":"Financial Calculators","item":"https://smartcalculator.io/financial-calculator/"},{"@type":"ListItem","position":3,"name":"Fitness and Health Calculators","item":"https://smartcalculator.io/fitness-and-health-calculator/"},{"@type":"ListItem","position":4,"name":"Other Calculators","item":"https://smartcalculator.io/other-calculator/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/css/main.css?v=20261117-1">
+  <link rel="stylesheet" href="assets/css/main.css?v=20261208-1">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1">
 </head>
 <body>
   <header class="topbar">
     <nav class="nav" aria-label="Main navigation">
       <a class="brand" href="#"><img src="/favicon.png" alt="" width="50"><strong>Smart<span>Calculator.io</span></strong></a>
-      <div class="navlinks"><a class="active" href="#">Home</a><a href="/all-calculators/">All Calculators</a><div class="nav-category-menu" id="navCategoryMenu"><button class="nav-category-trigger" id="navCategoryToggle" type="button" aria-expanded="false" aria-controls="navCategoryPanel">Categories</button><div class="nav-category-panel" id="navCategoryPanel"><a href="/math-calculator/">Math Calculators</a><a href="/financial-calculator/">Financial Calculators</a><a href="/fitness-and-health-calculator/">Fitness &amp; Health Calculators</a><a href="/other-calculator/">Other Calculators</a></div></div><a href="/about/">About Us</a><button type="button" class="search-icon" id="searchFocusButton" aria-label="Focus calculator search"></button></div>
+      <div class="navlinks"><a class="active" href="#">Home</a><a href="/all-calculators/">All Calculators</a><div class="nav-category-menu" id="navCategoryMenu"><button class="nav-category-trigger" id="navCategoryToggle" type="button" aria-expanded="false" aria-controls="navCategoryPanel">Categories</button><div class="nav-category-panel" id="navCategoryPanel"><a href="/math-calculator/">Math Calculators</a><a href="/financial-calculator/">Financial Calculators</a><a href="/fitness-and-health-calculator/">Fitness &amp; Health Calculators</a><a href="/other-calculator/">Other Calculators</a></div></div><a href="/about-us/">About Us</a><button type="button" class="search-icon" id="searchFocusButton" aria-label="Focus calculator search"></button></div>
     </nav>
   </header>
 
@@ -32,10 +32,11 @@
           <h1>Free Online Calculators</h1>
           <p>A comprehensive collection of free calculators for<br>math, finance, health and everyday use.</p>
           <form class="searchbox" id="siteSearch">
-            <div class="field"><span class="mini-search">⌕</span><input id="searchInput" type="search" placeholder="Search calculators... (e.g., BMI, Loan, Percentage)" aria-label="Search calculators"></div>
+            <div class="field"><span class="mini-search">⌕</span><input id="searchInput" type="search" placeholder="Search calculators... (e.g., BMI, Loan, Percentage)" aria-label="Search calculators" aria-controls="searchResults"></div>
             <button type="submit">Search</button>
           </form>
           <div id="searchMessage" class="search-message" role="status" aria-live="polite"></div>
+          <ul id="searchResults" class="search-results" aria-label="Calculator search results" hidden></ul>
         </div>
         <section class="calculator" id="homeCalculator" aria-label="Scientific calculator">
           <div class="calc-display">
@@ -657,13 +658,9 @@
     </div>
   </main>
 
-  <footer>
-    <div class="footer-inner">
-      <nav class="footer-links" aria-label="Footer"><a href="/">Home</a><a href="/about-us/">About Us</a><a href="/contact-us/">Contact Us</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-and-condtions/">Terms &amp; Conditions</a></nav>
-    </div>
-  </footer>
+  <footer><div class="footer-inner"><nav class="footer-links" aria-label="Footer"><a href="/">Home</a><a href="/about-us/">About Us</a><a href="/contact-us/">Contact Us</a><a href="/disclaimer/">Disclaimer</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-and-condtions/">Terms &amp; Conditions</a></nav></div></footer>
 
-    <script defer src="assets/js/main.js?v=20261117-2"></script>
-  <script defer src="assets/js/style.js?v=20261117-2"></script>
+    <script defer src="assets/js/main.js?v=20261208-1"></script>
+  <script defer src="assets/js/style.js?v=20261208-1"></script>
 </body>
 </html>

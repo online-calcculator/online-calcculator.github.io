@@ -331,15 +331,30 @@
       var matches = tools.filter(function (tool) {
         return (tool.title + ' ' + tool.slug + ' ' + tool.category).toLowerCase().indexOf(term) !== -1;
       });
-      matches.forEach(function (tool) {
+      var visibleMatches = matches.slice(0, 20);
+      visibleMatches.forEach(function (tool) {
         var item = make('li');
         var link = linkFor(tool);
         link.appendChild(make('small', '', '  ·  ' + tool.category));
         item.appendChild(link);
         results.appendChild(item);
       });
+      if (matches.length > 20) {
+        var seeAll = make('a', 'cp-tool-discovery-see-all', 'See all ' + matches.length + ' matching calculators');
+        var pathParts = decodeURIComponent(window.location.pathname).split('/').filter(Boolean);
+        if (pathParts[pathParts.length - 1] && /^index\.html$/i.test(pathParts[pathParts.length - 1])) {
+          pathParts.pop();
+        }
+        seeAll.href = window.location.protocol === 'file:'
+          ? '../calculator-search/?q=' + encodeURIComponent(query.trim())
+          : '../'.repeat(pathParts.length) + 'calculator-search/?q=' + encodeURIComponent(query.trim());
+        results.appendChild(make('li', 'cp-tool-discovery-see-all-item'));
+        results.lastChild.appendChild(seeAll);
+      }
       status.textContent = matches.length
-        ? 'Found ' + matches.length + ' tool' + (matches.length === 1 ? '' : 's') + '. All matches are shown.'
+        ? matches.length > 20
+          ? 'Found ' + matches.length + ' tools. Showing the first 20.'
+          : 'Found ' + matches.length + ' tool' + (matches.length === 1 ? '' : 's') + '. All matches are shown.'
         : 'No matching calculators found. Try a different keyword.';
     }
 

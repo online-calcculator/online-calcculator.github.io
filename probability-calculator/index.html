@@ -11,12 +11,12 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261117-2" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
-  <link rel="stylesheet" href="/assets/css/side_style.css" crossorigin="anonymous" data-n-g=""> 
-  <title>Probability Calculator: Events, Repeated Trials, and Normal Distribution</title><meta name="title" content="Probability Calculator: Events, Repeated Trials, and Normal Distribution"><meta name="description" content="Calculate event probabilities, independent trials, and normal curve areas. Learn AND, OR, XOR, complements, z-scores, and worked examples."><link rel="canonical" href="https://www.calculator.net/probability-calculator.html/"><meta property="og:type" content="website"><meta property="og:url" content="https://www.calculator.net/probability-calculator.html/"><meta property="og:title" content="Probability Calculator: Events, Repeated Trials, and Normal Distribution"><meta property="og:description" content="Calculate event probabilities, independent trials, and normal curve areas. Learn AND, OR, XOR, complements, z-scores, and worked examples."><meta property="og:site_name" content="Probability Calculator: Events, Repeated Trials, and Normal Distribution"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://www.calculator.net/probability-calculator.html/"><meta name="twitter:title" content="Probability Calculator: Events, Repeated Trials, and Normal Distribution"><meta name="twitter:description" content="Calculate event probabilities, independent trials, and normal curve areas. Learn AND, OR, XOR, complements, z-scores, and worked examples.">
+  <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
+  <title>Probability Calculator: Events, Repeated Trials, and Normal Distribution</title><meta name="title" content="Probability Calculator: Events, Repeated Trials, and Normal Distribution"><meta name="description" content="Calculate event probabilities, independent trials, and normal curve areas. Learn AND, OR, XOR, complements, z-scores, and worked examples."><link rel="canonical" href="https://smartcalculator.io/probability-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/probability-calculator/"><meta property="og:title" content="Probability Calculator: Events, Repeated Trials, and Normal Distribution"><meta property="og:description" content="Calculate event probabilities, independent trials, and normal curve areas. Learn AND, OR, XOR, complements, z-scores, and worked examples."><meta property="og:site_name" content="Probability Calculator: Events, Repeated Trials, and Normal Distribution"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/probability-calculator/"><meta name="twitter:title" content="Probability Calculator: Events, Repeated Trials, and Normal Distribution"><meta name="twitter:description" content="Calculate event probabilities, independent trials, and normal curve areas. Learn AND, OR, XOR, complements, z-scores, and worked examples.">
 
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://calpro.com/probability-calculator/#webpage","url":"https://calpro.com/probability-calculator/","name":"Probability Calculator","breadcrumb":{"@id":"https://calpro.com/probability-calculator/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://calpro.com/probability-calculator/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://calpro.com/"},{"@type":"ListItem","position":2,"name":"Math Calculators","item":"https://calpro.com/math-calculator/"},{"@type":"ListItem","position":3,"name":"Probability Calculator","item":"https://calpro.com/probability-calculator/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://smartcalculator.io/probability-calculator/#webpage","url":"https://smartcalculator.io/probability-calculator/","name":"Probability Calculator","breadcrumb":{"@id":"https://smartcalculator.io/probability-calculator/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://smartcalculator.io/probability-calculator/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://smartcalculator.io/"},{"@type":"ListItem","position":2,"name":"Math Calculators","item":"https://smartcalculator.io/math-calculator/"},{"@type":"ListItem","position":3,"name":"Probability Calculator","item":"https://smartcalculator.io/probability-calculator/"}]}]}</script>
 <style>
 .calcpro-prob-root{--calcpro-prob-blue:#225988;--calcpro-prob-green:#4b8126;--calcpro-prob-border:#d5dde5;--calcpro-prob-muted:#526273;font:14px/1.48 Arial,Helvetica,sans-serif;color:#202934;width:100%;max-width:728px}
 .calcpro-prob-root *{box-sizing:border-box}
@@ -81,7 +81,12 @@
 </style>
 </head>
 <body>
-<div class="cp-site"><header class="cp-header"><div class="cp-header-inner"><a class="cp-brand" href="https://calpro.com/">CalcPro</a></div></header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://calpro.com/">Home</a> / <a href="https://calpro.com/math-calculator/">Math</a> / Probability Calculator</nav><h1 class="cp-page-title">Probability Calculator</h1><p class="cp-intro">Probability tells you how likely an outcome is, on a scale from 0 (impossible) to 1 (certain). Use the calculator to find probabilities for two independent events, solve for related event probabilities, evaluate repeated independent events, or find an area under a normal distribution. The guide below explains what each calculation means, how to choose suitable inputs, and when an assumption changes the answer.</p><section aria-label="Calculator" class="cp-tool-area">
+<div class="cp-site"><header class="topbar">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="../"><img src="../favicon.png" alt="" width="50"><strong>Smart<span>Calculator.io</span></strong></a>
+      <div class="navlinks"><a href="../">Home</a><a href="../all-calculators/">All Calculators</a><div class="nav-category-menu" id="navCategoryMenu"><button class="nav-category-trigger" id="navCategoryToggle" type="button" aria-expanded="false" aria-controls="navCategoryPanel">Categories</button><div class="nav-category-panel" id="navCategoryPanel"><a href="../math-calculator/">Math Calculators</a><a href="../financial-calculator/">Financial Calculators</a><a href="../fitness-and-health-calculator/">Fitness &amp; Health Calculators</a><a href="../other-calculator/">Other Calculators</a></div></div><a href="../about-us/">About Us</a><button type="button" class="search-icon" id="searchFocusButton" aria-label="Focus calculator search"></button></div>
+    </nav>
+  </header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://smartcalculator.io/">Home</a> / <a href="https://smartcalculator.io/math-calculator/">Math</a> / Probability Calculator</nav><h1 class="cp-page-title">Probability Calculator</h1><p class="cp-intro">Probability tells you how likely an outcome is, on a scale from 0 (impossible) to 1 (certain). Use the calculator to find probabilities for two independent events, solve for related event probabilities, evaluate repeated independent events, or find an area under a normal distribution. The guide below explains what each calculation means, how to choose suitable inputs, and when an assumption changes the answer.</p><section aria-label="Calculator" class="cp-tool-area">
 <div class="calcpro-prob-root" id="calcpro-prob-root">
   <section class="calcpro-prob-section" aria-labelledby="calcpro-prob-two-heading">
     <h2 class="calcpro-prob-heading" id="calcpro-prob-two-heading">Probability of Two Events</h2>
@@ -90,8 +95,8 @@
     <div class="calcpro-prob-result" id="calcpro-prob-two-result" aria-live="polite" hidden></div>
     <form class="calcpro-prob-panel" id="calcpro-prob-two-form" novalidate>
       <div class="calcpro-prob-input-grid">
-        <label for="calcpro-prob-two-a">Probability of A: <strong>P(A)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-two-a" type="text" inputmode="decimal" value="0.5" autocomplete="off" />
-        <label for="calcpro-prob-two-b">Probability of B: <strong>P(B)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-two-b" type="text" inputmode="decimal" value="0.4" autocomplete="off" />
+        <label for="calcpro-prob-two-a">Probability of A: <strong>P(A)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-two-a" type="text" inputmode="decimal" value="0.6" autocomplete="off" />
+        <label for="calcpro-prob-two-b">Probability of B: <strong>P(B)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-two-b" type="text" inputmode="decimal" value="0.5" autocomplete="off" />
       </div>
       <div class="calcpro-prob-buttons"><button class="calcpro-prob-button" type="submit">Calculate</button><button class="calcpro-prob-button calcpro-prob-button-secondary" type="button" data-calcpro-prob-clear="two">Clear</button></div>
     </form>
@@ -103,11 +108,11 @@
     <div class="calcpro-prob-error" id="calcpro-prob-solver-error" role="alert" hidden></div>
     <div class="calcpro-prob-result" id="calcpro-prob-solver-result" aria-live="polite" hidden></div>
     <form class="calcpro-prob-panel" id="calcpro-prob-solver-form" novalidate>
-      <div class="calcpro-prob-input-grid"><label for="calcpro-prob-solver-a">Probability of A: <strong>P(A)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-solver-a" data-calcpro-prob-key="a" type="text" inputmode="decimal" autocomplete="off" value="0.5" />
+      <div class="calcpro-prob-input-grid"><label for="calcpro-prob-solver-a">Probability of A: <strong>P(A)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-solver-a" data-calcpro-prob-key="a" type="text" inputmode="decimal" autocomplete="off" value="0.6" />
 <label for="calcpro-prob-solver-b">Probability of B: <strong>P(B)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-solver-b" data-calcpro-prob-key="b" type="text" inputmode="decimal" autocomplete="off" value="" />
 <label for="calcpro-prob-solver-na">Probability of A NOT occurring: <strong>P(A′)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-solver-na" data-calcpro-prob-key="na" type="text" inputmode="decimal" autocomplete="off" value="" />
 <label for="calcpro-prob-solver-nb">Probability of B NOT occurring: <strong>P(B′)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-solver-nb" data-calcpro-prob-key="nb" type="text" inputmode="decimal" autocomplete="off" value="" />
-<label for="calcpro-prob-solver-and">Probability of A and B both occurring: <strong>P(A ∩ B)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-solver-and" data-calcpro-prob-key="and" type="text" inputmode="decimal" autocomplete="off" value="0.4" />
+<label for="calcpro-prob-solver-and">Probability of A and B both occurring: <strong>P(A ∩ B)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-solver-and" data-calcpro-prob-key="and" type="text" inputmode="decimal" autocomplete="off" value="0.5" />
 <label for="calcpro-prob-solver-or">Probability that A or B or both occur: <strong>P(A ∪ B)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-solver-or" data-calcpro-prob-key="or" type="text" inputmode="decimal" autocomplete="off" value="" />
 <label for="calcpro-prob-solver-xor">Probability that A or B occurs but NOT both: <strong>P(A Δ B)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-solver-xor" data-calcpro-prob-key="xor" type="text" inputmode="decimal" autocomplete="off" value="" />
 <label for="calcpro-prob-solver-none">Probability of neither A nor B occurring: <strong>P((A ∪ B)′)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-solver-none" data-calcpro-prob-key="none" type="text" inputmode="decimal" autocomplete="off" value="" /></div>
@@ -123,8 +128,8 @@
     <form class="calcpro-prob-panel" id="calcpro-prob-series-form" novalidate>
       <div class="calcpro-prob-series-grid">
         <span></span><span class="calcpro-prob-series-head">Probability</span><span class="calcpro-prob-series-head">Repeat times</span>
-        <label for="calcpro-prob-series-a">Event A</label><input class="calcpro-prob-input" id="calcpro-prob-series-a" type="text" inputmode="decimal" value="0.6" autocomplete="off"/><input class="calcpro-prob-input" id="calcpro-prob-series-na" aria-label="Number of repeats for event A" type="text" inputmode="numeric" value="5" autocomplete="off" />
-        <label for="calcpro-prob-series-b">Event B</label><input class="calcpro-prob-input" id="calcpro-prob-series-b" type="text" inputmode="decimal" value="0.3" autocomplete="off"/><input class="calcpro-prob-input" id="calcpro-prob-series-nb" aria-label="Number of repeats for event B" type="text" inputmode="numeric" value="3" autocomplete="off" />
+        <label for="calcpro-prob-series-a">Event A</label><input class="calcpro-prob-input" id="calcpro-prob-series-a" type="text" inputmode="decimal" value="0.7" autocomplete="off"/><input class="calcpro-prob-input" id="calcpro-prob-series-na" aria-label="Number of repeats for event A" type="text" inputmode="numeric" value="5" autocomplete="off" />
+        <label for="calcpro-prob-series-b">Event B</label><input class="calcpro-prob-input" id="calcpro-prob-series-b" type="text" inputmode="decimal" value="0.4" autocomplete="off"/><input class="calcpro-prob-input" id="calcpro-prob-series-nb" aria-label="Number of repeats for event B" type="text" inputmode="numeric" value="3" autocomplete="off" />
       </div>
       <div class="calcpro-prob-buttons"><button class="calcpro-prob-button" type="submit">Calculate</button><button class="calcpro-prob-button calcpro-prob-button-secondary" type="button" data-calcpro-prob-clear="series">Clear</button></div>
     </form>
@@ -142,7 +147,7 @@
         <label for="calcpro-prob-normal-mean"><strong>Mean (μ)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-normal-mean" type="text" inputmode="decimal" value="0" autocomplete="off"/>
         <label for="calcpro-prob-normal-sd"><strong>Standard deviation (σ)</strong></label><input class="calcpro-prob-input" id="calcpro-prob-normal-sd" type="text" inputmode="decimal" value="1" autocomplete="off"/>
         <label for="calcpro-prob-normal-left"><strong>Left bound (L)</strong> <span class="calcpro-prob-small">(-inf permitted)</span></label><input class="calcpro-prob-input" id="calcpro-prob-normal-left" type="text" inputmode="decimal" value="-1" autocomplete="off"/>
-        <label for="calcpro-prob-normal-right"><strong>Right bound (R)</strong> <span class="calcpro-prob-small">(inf permitted)</span></label><input class="calcpro-prob-input" id="calcpro-prob-normal-right" type="text" inputmode="decimal" value="1" autocomplete="off"/>
+        <label for="calcpro-prob-normal-right"><strong>Right bound (R)</strong> <span class="calcpro-prob-small">(inf permitted)</span></label><input class="calcpro-prob-input" id="calcpro-prob-normal-right" type="text" inputmode="decimal" value="2" autocomplete="off"/>
       </div>
       <div class="calcpro-prob-buttons"><button class="calcpro-prob-button" type="submit">Calculate</button><button class="calcpro-prob-button calcpro-prob-button-secondary" type="button" data-calcpro-prob-clear="normal">Clear</button></div>
     </form>
@@ -528,7 +533,7 @@
             </div>
           </div>
         </section>
-      </article></main></div><script>
+      </article></main><footer class="site-footer"><div class="footer-inner"><nav class="footer-links" aria-label="Footer"><a href="/">Home</a><a href="/about-us/">About Us</a><a href="/contact-us/">Contact Us</a><a href="/disclaimer/">Disclaimer</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-and-condtions/">Terms &amp; Conditions</a></nav></div></footer></div><script>
 
 (function () {
   'use strict';
@@ -805,5 +810,6 @@
 })();
 </script>
 <script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261117-2"></script>
+<script defer src="/assets/js/style.js?v=20261208-1"></script>
+  <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

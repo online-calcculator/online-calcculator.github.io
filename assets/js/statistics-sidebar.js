@@ -36,10 +36,10 @@
     'url-encode-decode': 'url-encode-decode'
   };
   var categoryUrls = {
-    Financial: 'https://calpro.com/financial-calculator/',
-    'Fitness & Health': 'https://calpro.com/fitness-and-health-calculator/',
-    Math: 'https://calpro.com/math-calculator/',
-    Other: 'https://calpro.com/other-calculator/'
+    Financial: 'https://smartcalculator.io/financial-calculator/',
+    'Fitness & Health': 'https://smartcalculator.io/fitness-and-health-calculator/',
+    Math: 'https://smartcalculator.io/math-calculator/',
+    Other: 'https://smartcalculator.io/other-calculator/'
   };
   var current = tools.find(function (tool) {
     return tool.slug === 'statistics-calculator';

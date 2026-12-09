@@ -1,28 +1,64 @@
-document.getElementById('siteSearch').addEventListener('submit', function(e){
-      e.preventDefault();
-      var q=document.getElementById('searchInput').value.trim().toLowerCase();
-      var cards=[].slice.call(document.querySelectorAll('.popular-card'));
-      var calculatorItems=[].slice.call(document.querySelectorAll('#allCalculators li'));
-      var categories=[].slice.call(document.querySelectorAll('#allCalculators details'));
-      var matches=0;
-      cards.forEach(function(card){
-        var match=!q||card.textContent.toLowerCase().indexOf(q)>-1;
-        card.hidden=!match;
-        if(match)matches++;
-      });
-      calculatorItems.forEach(function(item){
-        var match=!q||item.textContent.toLowerCase().indexOf(q)>-1;
-        item.hidden=!match;
-        if(match)matches++;
-      });
-      categories.forEach(function(category){
-        var hasMatch=category.querySelector('li:not([hidden])')!==null;
-        category.hidden=!!q&&!hasMatch;
-        if(q&&hasMatch)category.open=true;
-      });
-      var message=document.getElementById('searchMessage');
-      message.textContent=q&&!matches?'No calculators matched your search. Try another term.':'';
-    });
+var searchForm=document.getElementById('siteSearch');
+var searchInput=document.getElementById('searchInput');
+var searchMessage=document.getElementById('searchMessage');
+var searchResults=document.getElementById('searchResults');
+var popularCards=[].slice.call(document.querySelectorAll('.popular-card'));
+var calculatorItems=[].slice.call(document.querySelectorAll('#allCalculators li'));
+var calculatorCategories=[].slice.call(document.querySelectorAll('#allCalculators details'));
+
+function updateCalculatorSearch(){
+  var query=searchInput.value.trim().toLowerCase();
+  var matches=[];
+  searchResults.textContent='';
+  searchResults.hidden=!query;
+
+  popularCards.forEach(function(card){
+    card.hidden=!!query&&card.textContent.toLowerCase().indexOf(query)===-1;
+  });
+  calculatorItems.forEach(function(item){
+    var link=item.querySelector('a');
+    var category=item.closest('details').querySelector('summary').textContent.replace(/\s+\d+\s*$/,'').trim();
+    var title=link.textContent.trim();
+    var matched=!query||(title+' '+category).toLowerCase().indexOf(query)!==-1;
+    item.hidden=!matched;
+    if(matched&&query)matches.push({title:title,href:link.getAttribute('href'),category:category});
+  });
+  calculatorCategories.forEach(function(category){
+    var hasMatch=category.querySelector('li:not([hidden])')!==null;
+    category.hidden=!!query&&!hasMatch;
+    if(query&&hasMatch)category.open=true;
+  });
+
+  matches.forEach(function(match){
+    var item=document.createElement('li');
+    var link=document.createElement('a');
+    var title=document.createElement('span');
+    var category=document.createElement('small');
+    link.href=window.location.protocol==='file:'&&match.href.charAt(0)==='/'
+      ?match.href.slice(1)
+      :match.href;
+    title.textContent=match.title;
+    category.textContent=match.category;
+    link.appendChild(title);
+    link.appendChild(category);
+    item.appendChild(link);
+    searchResults.appendChild(item);
+  });
+
+  if(!query){
+    searchMessage.textContent='';
+  }else if(matches.length){
+    searchMessage.textContent=matches.length+' calculator'+(matches.length===1?'':'s')+' found';
+  }else{
+    searchMessage.textContent='No calculators matched your search. Try another term.';
+  }
+}
+
+searchInput.addEventListener('input',updateCalculatorSearch);
+searchForm.addEventListener('submit',function(event){
+  event.preventDefault();
+  updateCalculatorSearch();
+});
     document.getElementById('searchFocusButton').addEventListener('click',function(){
       document.getElementById('searchInput').focus();
     });
