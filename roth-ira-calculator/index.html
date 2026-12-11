@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>Roth IRA Calculator: Project Growth, Taxes &amp; 2026 Limits</title><meta name="title" content="Roth IRA Calculator: Project Growth, Taxes &amp; 2026 Limits"><meta name="description" content="Estimate Roth IRA growth, compare a taxable account, understand contributions, withdrawals, tax trade-offs, and 2026 IRS limits."><link rel="canonical" href="https://smartcalculator.io/roth-ira-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/roth-ira-calculator/"><meta property="og:title" content="Roth IRA Calculator: Project Growth, Taxes &amp; 2026 Limits"><meta property="og:description" content="Estimate Roth IRA growth, compare a taxable account, understand contributions, withdrawals, tax trade-offs, and 2026 IRS limits."><meta property="og:site_name" content="Roth IRA Calculator: Project Growth, Taxes &amp; 2026 Limits"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/roth-ira-calculator/"><meta name="twitter:title" content="Roth IRA Calculator: Project Growth, Taxes &amp; 2026 Limits"><meta name="twitter:description" content="Estimate Roth IRA growth, compare a taxable account, understand contributions, withdrawals, tax trade-offs, and 2026 IRS limits.">
@@ -120,10 +120,10 @@
     <form class="calcpro-roth-ira-form" id="calcpro-roth-ira-form" novalidate>
       <div class="calcpro-roth-ira-fields">
         <label for="calcpro-roth-ira-current">Current balance</label>
-        <div class="calcpro-roth-ira-unit"><span aria-hidden="true">$</span><input id="calcpro-roth-ira-current" type="text" inputmode="decimal" autocomplete="off" value="30,000" aria-label="Current balance in US dollars" required></div>
+        <div class="calcpro-roth-ira-unit"><span aria-hidden="true">$</span><input id="calcpro-roth-ira-current" type="text" inputmode="decimal" autocomplete="off" value="40,000" aria-label="Current balance in US dollars" required></div>
 
         <label for="calcpro-roth-ira-contribution" title="Amount added at the end of each year. Select Yes below to use 2026 maximum contribution limits.">Annual contribution <span class="calcpro-roth-ira-help" aria-hidden="true">?</span></label>
-        <div class="calcpro-roth-ira-unit" id="calcpro-roth-ira-manual-wrap"><span aria-hidden="true">$</span><input id="calcpro-roth-ira-contribution" type="text" inputmode="decimal" autocomplete="off" value="7,500" aria-label="Annual contribution in US dollars" required></div>
+        <div class="calcpro-roth-ira-unit" id="calcpro-roth-ira-manual-wrap"><span aria-hidden="true">$</span><input id="calcpro-roth-ira-contribution" type="text" inputmode="decimal" autocomplete="off" value="8,500" aria-label="Annual contribution in US dollars" required></div>
         <span class="calcpro-roth-ira-max-label" id="calcpro-roth-ira-max-label" hidden>Maxing out</span>
 
         <div class="calcpro-roth-ira-full calcpro-roth-ira-radio-row">
@@ -135,16 +135,16 @@
         </div>
 
         <label for="calcpro-roth-ira-return" title="Assumed constant annual investment return before taxable-account taxes.">Expected rate of return <span class="calcpro-roth-ira-help" aria-hidden="true">?</span></label>
-        <div class="calcpro-roth-ira-unit calcpro-roth-ira-suffix"><input id="calcpro-roth-ira-return" type="number" inputmode="decimal" value="6" step="any" min="-100" max="100" aria-label="Expected annual rate of return in percent" required><span aria-hidden="true">%</span></div>
+        <div class="calcpro-roth-ira-unit calcpro-roth-ira-suffix"><input id="calcpro-roth-ira-return" type="number" inputmode="decimal" value="7" step="any" min="-100" max="100" aria-label="Expected annual rate of return in percent" required><span aria-hidden="true">%</span></div>
 
         <label for="calcpro-roth-ira-age">Current age</label>
-        <input class="calcpro-roth-ira-plain" id="calcpro-roth-ira-age" type="number" inputmode="numeric" value="30" step="1" min="0" max="119" required>
+        <input class="calcpro-roth-ira-plain" id="calcpro-roth-ira-age" type="number" inputmode="numeric" value="35" step="1" min="0" max="119" required>
 
         <label for="calcpro-roth-ira-retire">Retirement age</label>
         <input class="calcpro-roth-ira-plain" id="calcpro-roth-ira-retire" type="number" inputmode="numeric" value="65" step="1" min="1" max="120" required>
 
         <label for="calcpro-roth-ira-tax" title="Simple model: taxes are applied annually to positive growth in the taxable account.">Marginal tax rate <span class="calcpro-roth-ira-help" aria-hidden="true">?</span></label>
-        <div class="calcpro-roth-ira-unit calcpro-roth-ira-suffix"><input id="calcpro-roth-ira-tax" type="number" inputmode="decimal" value="25" step="any" min="0" max="100" aria-label="Marginal tax rate in percent" required><span aria-hidden="true">%</span></div>
+        <div class="calcpro-roth-ira-unit calcpro-roth-ira-suffix"><input id="calcpro-roth-ira-tax" type="number" inputmode="decimal" value="28" step="any" min="0" max="100" aria-label="Marginal tax rate in percent" required><span aria-hidden="true">%</span></div>
       </div>
 
       <p class="calcpro-roth-ira-error" id="calcpro-roth-ira-error" role="alert" hidden></p>
@@ -511,6 +511,6 @@
 })();
 
 </script><script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

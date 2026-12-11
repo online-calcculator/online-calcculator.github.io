@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>Resistor Calculator: Color Codes, Series, Parallel &amp; Wire Resistance</title><meta name="title" content="Resistor Calculator: Color Codes, Series, Parallel &amp; Wire Resistance"><meta name="description" content="Decode 4-, 5-, and 6-band resistor colors, calculate series or parallel resistance, and estimate round-wire resistance with formulas and examples."><link rel="canonical" href="https://smartcalculator.io/resistor-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/resistor-calculator/"><meta property="og:title" content="Resistor Calculator: Color Codes, Series, Parallel &amp; Wire Resistance"><meta property="og:description" content="Decode 4-, 5-, and 6-band resistor colors, calculate series or parallel resistance, and estimate round-wire resistance with formulas and examples."><meta property="og:site_name" content="Resistor Calculator: Color Codes, Series, Parallel &amp; Wire Resistance"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/resistor-calculator/"><meta name="twitter:title" content="Resistor Calculator: Color Codes, Series, Parallel &amp; Wire Resistance"><meta name="twitter:description" content="Decode 4-, 5-, and 6-band resistor colors, calculate series or parallel resistance, and estimate round-wire resistance with formulas and examples.">
@@ -119,7 +119,7 @@
     </div><p class="calcpro-resistor-error" id="calcpro-resistor-parallel-error" role="alert" hidden></p>
     <form id="calcpro-resistor-parallel-form" class="calcpro-resistor-simple-form" novalidate>
       <label class="calcpro-resistor-visually-hidden" for="calcpro-resistor-parallel-values">Resistance values in ohms separated by commas</label>
-      <textarea id="calcpro-resistor-parallel-values" rows="3" spellcheck="false">10,2,38,23,38,23,21</textarea>
+      <textarea id="calcpro-resistor-parallel-values" rows="3" spellcheck="false">22,4,55,34,65,44,11</textarea>
       <div class="calcpro-resistor-input-hint">Values in Ω. Optional suffixes: k, M, G (example: 220, 4.7k, 1M).</div>
       <div class="calcpro-resistor-actions"><button type="submit" class="calcpro-resistor-primary">Calculate <span aria-hidden="true">▶</span></button><button type="button" class="calcpro-resistor-secondary" id="calcpro-resistor-reset-parallel">Clear</button></div>
     </form>
@@ -133,7 +133,7 @@
     </div><p class="calcpro-resistor-error" id="calcpro-resistor-series-error" role="alert" hidden></p>
     <form id="calcpro-resistor-series-form" class="calcpro-resistor-simple-form" novalidate>
       <label class="calcpro-resistor-visually-hidden" for="calcpro-resistor-series-values">Resistance values in ohms separated by commas</label>
-      <textarea id="calcpro-resistor-series-values" rows="3" spellcheck="false">10,2,38,23,38,23,21</textarea>
+      <textarea id="calcpro-resistor-series-values" rows="3" spellcheck="false">22,4,55,34,65,44,11</textarea>
       <div class="calcpro-resistor-input-hint">Nonnegative values in Ω; a zero-ohm resistor shorts a parallel branch.</div>
       <div class="calcpro-resistor-actions"><button type="submit" class="calcpro-resistor-primary">Calculate <span aria-hidden="true">▶</span></button><button type="button" class="calcpro-resistor-secondary" id="calcpro-resistor-reset-series">Clear</button></div>
     </form>
@@ -146,9 +146,9 @@
       <div class="calcpro-resistor-result-body" id="calcpro-resistor-conductor-output"></div>
     </div><p class="calcpro-resistor-error" id="calcpro-resistor-conductor-error" role="alert" hidden></p>
     <form id="calcpro-resistor-conductor-form" class="calcpro-resistor-conductor-form" novalidate>
-      <div class="calcpro-resistor-conductor-row"><label for="calcpro-resistor-length">Length:</label><input type="number" step="any" min="0" id="calcpro-resistor-length" value="100" required>
+      <div class="calcpro-resistor-conductor-row"><label for="calcpro-resistor-length">Length:</label><input type="number" step="any" min="0" id="calcpro-resistor-length" value="130" required>
       <select id="calcpro-resistor-length-unit" aria-label="Length units"><option value="foot" selected>feet</option><option value="yard">yards</option><option value="inch">inches</option><option value="mile">miles</option><option value="meter">meters</option><option value="kilometer">kilometers</option><option value="centimeter">centimeters</option></select></div>
-      <div class="calcpro-resistor-conductor-row"><label for="calcpro-resistor-diameter">Diameter:</label><input type="number" step="any" min="0" id="calcpro-resistor-diameter" value="0.05" required>
+      <div class="calcpro-resistor-conductor-row"><label for="calcpro-resistor-diameter">Diameter:</label><input type="number" step="any" min="0" id="calcpro-resistor-diameter" value="0.06" required>
       <select id="calcpro-resistor-diameter-unit" aria-label="Diameter units"><option value="inch" selected>inches</option><option value="foot">feet</option><option value="yard">yards</option><option value="millimeter">millimeters</option><option value="centimeter">centimeters</option><option value="meter">meters</option></select></div>
       <div class="calcpro-resistor-conductor-row calcpro-resistor-conductivity-row"><label for="calcpro-resistor-conductivity">Conductivity:</label><input type="number" step="any" min="0" id="calcpro-resistor-conductivity" value="59600000" required>
       <span class="calcpro-resistor-unit">S/m</span><label for="calcpro-resistor-material" class="calcpro-resistor-material-label">Or Select Material</label>
@@ -400,6 +400,6 @@
 })();
 </script>
 <script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

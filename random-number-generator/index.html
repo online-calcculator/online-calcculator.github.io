@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>Random Number Generator – Integers, Decimals &amp; Unique Draws</title><meta name="title" content="Random Number Generator – Integers, Decimals &amp; Unique Draws"><meta name="description" content="Generate random integers or decimals within chosen limits. Learn how quantity, duplicates, sorting, and precision change the results."><link rel="canonical" href="https://smartcalculator.io/random-number-generator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/random-number-generator/"><meta property="og:title" content="Random Number Generator – Integers, Decimals &amp; Unique Draws"><meta property="og:description" content="Generate random integers or decimals within chosen limits. Learn how quantity, duplicates, sorting, and precision change the results."><meta property="og:site_name" content="Random Number Generator"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/random-number-generator/"><meta name="twitter:title" content="Random Number Generator – Integers, Decimals &amp; Unique Draws"><meta name="twitter:description" content="Generate random integers or decimals within chosen limits. Learn how quantity, duplicates, sorting, and precision change the results.">
@@ -34,7 +34,7 @@
 .calcpro-rng .calcpro-rng-question { font-size:15px; padding:8px 0 5px; }
 .calcpro-rng .calcpro-rng-choice-line { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:10px; font-size:15px; margin:3px 0 5px; }
 .calcpro-rng .calcpro-rng-choice-line label { display:inline-flex; align-items:center; gap:5px; cursor:pointer; white-space:nowrap; }
-.calcpro-rng .calcpro-rng-choice-line input { width:18px; height:18px; margin:0; accent-color:#336699; cursor:pointer; }
+.calcpro-rng .calcpro-rng-choice-line input { width:18px; height:18px; margin:0; accent-color:#125217; cursor:pointer; }
 .calcpro-rng .calcpro-rng-precision-row { justify-content:center; margin-top:4px; }
 .calcpro-rng .calcpro-rng-precision-row .calcpro-rng-field-label { flex:0 0 auto; width:auto; }
 .calcpro-rng .calcpro-rng-actions { display:flex; align-items:center; justify-content:center; gap:5px; margin-top:12px; }
@@ -85,8 +85,8 @@
     </div>
     <div class="calcpro-rng-error" id="calcpro-rng-simple-error" role="alert" hidden></div>
     <form class="calcpro-rng-form" id="calcpro-rng-simple-form" novalidate>
-      <div class="calcpro-rng-field-row"><label class="calcpro-rng-field-label" for="calcpro-rng-simple-lower">Lower Limit</label><input class="calcpro-rng-number-input" id="calcpro-rng-simple-lower" name="lower" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" value="1" aria-describedby="calcpro-rng-simple-hint"></div>
-      <div class="calcpro-rng-field-row"><label class="calcpro-rng-field-label" for="calcpro-rng-simple-upper">Upper Limit</label><input class="calcpro-rng-number-input" id="calcpro-rng-simple-upper" name="upper" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" value="100"></div>
+      <div class="calcpro-rng-field-row"><label class="calcpro-rng-field-label" for="calcpro-rng-simple-lower">Lower Limit</label><input class="calcpro-rng-number-input" id="calcpro-rng-simple-lower" name="lower" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" value="20" aria-describedby="calcpro-rng-simple-hint"></div>
+      <div class="calcpro-rng-field-row"><label class="calcpro-rng-field-label" for="calcpro-rng-simple-upper">Upper Limit</label><input class="calcpro-rng-number-input" id="calcpro-rng-simple-upper" name="upper" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" value="95"></div>
       <div class="calcpro-rng-actions"><button class="calcpro-rng-btn calcpro-rng-generate" type="submit">Generate  <img src="/assets/images/circule.svg" alt="" width="20px" style="vertical-align: middle;"></button><button class="calcpro-rng-btn calcpro-rng-clear" type="button" id="calcpro-rng-simple-clear">Clear</button></div>
     </form>
     <span id="calcpro-rng-simple-hint" hidden>Whole-number limits are inclusive and may contain up to 5000 digits.</span>
@@ -100,8 +100,8 @@
     </div>
     <div class="calcpro-rng-error" id="calcpro-rng-full-error" role="alert" hidden></div>
     <form class="calcpro-rng-form" id="calcpro-rng-full-form" novalidate>
-      <div class="calcpro-rng-field-row"><label class="calcpro-rng-field-label" for="calcpro-rng-full-lower">Lower Limit</label><input class="calcpro-rng-number-input" id="calcpro-rng-full-lower" name="lower" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="0.2"></div>
-      <div class="calcpro-rng-field-row"><label class="calcpro-rng-field-label" for="calcpro-rng-full-upper">Upper Limit</label><input class="calcpro-rng-number-input" id="calcpro-rng-full-upper" name="upper" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="112.5"></div>
+      <div class="calcpro-rng-field-row"><label class="calcpro-rng-field-label" for="calcpro-rng-full-lower">Lower Limit</label><input class="calcpro-rng-number-input" id="calcpro-rng-full-lower" name="lower" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="0.3"></div>
+      <div class="calcpro-rng-field-row"><label class="calcpro-rng-field-label" for="calcpro-rng-full-upper">Upper Limit</label><input class="calcpro-rng-number-input" id="calcpro-rng-full-upper" name="upper" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="123.5"></div>
       <div class="calcpro-rng-field-row"><label class="calcpro-rng-field-label" for="calcpro-rng-full-count">Generate</label><input class="calcpro-rng-number-input calcpro-rng-short-input" id="calcpro-rng-full-count" name="count" type="text" inputmode="numeric" maxlength="3" autocomplete="off" value="1"><span class="calcpro-rng-suffix">numbers</span></div>
       <div id="calcpro-rng-duplicate-sort" hidden>
         <fieldset class="calcpro-rng-options"><legend class="calcpro-rng-question">Allow duplication in results?</legend>
@@ -393,6 +393,6 @@
 })();
 </script>
 <script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

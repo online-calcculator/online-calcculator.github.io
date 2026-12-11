@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>Sales Tax Calculator: Add, Remove, or Find Sales Tax</title><meta name="title" content="Sales Tax Calculator: Add, Remove, or Find Sales Tax"><meta name="description" content="Calculate sales tax, find the pre-tax price, or work backward from a tax-included total. Learn the formulas, examples, and U.S. rate rules."><link rel="canonical" href="https://smartcalculator.io/sales-tax-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/sales-tax-calculator/"><meta property="og:title" content="Sales Tax Calculator: Add, Remove, or Find Sales Tax"><meta property="og:description" content="Calculate sales tax, find the pre-tax price, or work backward from a tax-included total. Learn the formulas, examples, and U.S. rate rules."><meta property="og:site_name" content="Sales Tax Calculator: Add, Remove, or Find Sales Tax"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/sales-tax-calculator/"><meta name="twitter:title" content="Sales Tax Calculator: Add, Remove, or Find Sales Tax"><meta name="twitter:description" content="Calculate sales tax, find the pre-tax price, or work backward from a tax-included total. Learn the formulas, examples, and U.S. rate rules.">
@@ -23,7 +23,7 @@
 .calcpro-sales-tax-tool .calcpro-sales-tax-results[hidden],
 .calcpro-sales-tax-tool .calcpro-sales-tax-error[hidden]{display:none!important}
 .calcpro-sales-tax-tool .calcpro-sales-tax-results{margin:13px 0 10px;width:100%}
-.calcpro-sales-tax-tool .calcpro-sales-tax-result-header{min-height:36px;background:#528a25;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 8px;font-size:18px;font-weight:700}
+.calcpro-sales-tax-tool .calcpro-sales-tax-result-header{min-height:36px;background:#125217;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 8px;font-size:18px;font-weight:700}
 .calcpro-sales-tax-tool .calcpro-sales-tax-save{border:0;border-radius:2px;background:transparent;color:#fff;cursor:pointer;min-width:38px;padding:2px 3px;display:flex;align-items:center;flex-direction:column;justify-content:center;font-size:8px;line-height:1.05;font-weight:700}
 .calcpro-sales-tax-tool .calcpro-sales-tax-save:hover{background:rgba(255,255,255,.15)}
 .calcpro-sales-tax-tool .calcpro-sales-tax-save svg{width:16px;height:16px;display:block}
@@ -35,8 +35,8 @@
 .calcpro-sales-tax-tool .calcpro-sales-tax-results:not([hidden])~.calcpro-sales-tax-form .calcpro-sales-tax-panel{margin-top:10px}
 .calcpro-sales-tax-tool .calcpro-sales-tax-form-grid{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:2px 4px;max-width:289px;margin:0 auto;align-items:center}
 .calcpro-sales-tax-tool .calcpro-sales-tax-form-grid label{text-align:right;white-space:nowrap;font-size:16px;line-height:1.4}
-.calcpro-sales-tax-tool .calcpro-sales-tax-field{height:29px;position:relative;background:#fff;border:1px solid #0d396a;border-radius:2px;display:flex;align-items:center;box-shadow:0 1px 2px rgba(0,0,0,.16)}
-.calcpro-sales-tax-tool .calcpro-sales-tax-field:focus-within{box-shadow:0 0 0 2px rgba(51,102,153,.25)}
+.calcpro-sales-tax-tool .calcpro-sales-tax-field{height:29px;position:relative;background:#fff;border:1px solid #125217;border-radius:2px;display:flex;align-items:center;box-shadow:0 1px 2px rgba(0,0,0,.16)}
+.calcpro-sales-tax-tool .calcpro-sales-tax-field:focus-within{outline:2px solid #125217;outline-offset:-2px}
 .calcpro-sales-tax-tool .calcpro-sales-tax-field span{position:absolute;top:50%;transform:translateY(-50%);pointer-events:none;font-size:15px;color:#111}
 .calcpro-sales-tax-tool .calcpro-sales-tax-field .calcpro-sales-tax-prefix{left:5px}
 .calcpro-sales-tax-tool .calcpro-sales-tax-field .calcpro-sales-tax-suffix{right:5px}
@@ -63,8 +63,7 @@
 @media print{
   .calcpro-sales-tax-tool .calcpro-sales-tax-actions,.calcpro-sales-tax-tool .calcpro-sales-tax-save{display:none!important}
   .calcpro-sales-tax-tool .calcpro-sales-tax-results{break-inside:avoid}
-}
-.info-bar{margin-bottom:5px!important;}
+} 
 </style>
 </head>
 <body>
@@ -74,7 +73,7 @@
       <div class="navlinks"><a href="../">Home</a><a href="../all-calculators/">All Calculators</a><div class="nav-category-menu" id="navCategoryMenu"><button class="nav-category-trigger" id="navCategoryToggle" type="button" aria-expanded="false" aria-controls="navCategoryPanel">Categories</button><div class="nav-category-panel" id="navCategoryPanel"><a href="../math-calculator/">Math Calculators</a><a href="../financial-calculator/">Financial Calculators</a><a href="../fitness-and-health-calculator/">Fitness &amp; Health Calculators</a><a href="../other-calculator/">Other Calculators</a></div></div><a href="../about-us/">About Us</a><button type="button" class="search-icon" id="searchFocusButton" aria-label="Focus calculator search"></button></div>
     </nav>
   </header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://smartcalculator.io/">Home</a> / <a href="https://smartcalculator.io/financial-calculator/">Financial</a> / Sales Tax Calculator</nav><h1 class="cp-page-title">Sales Tax Calculator</h1><p class="cp-intro">Use this sales tax calculator to connect three amounts: the price before tax, the sales tax rate, and the price after tax. When two are known, the third can be calculated. You can add tax to a listed price, remove tax from a tax-inclusive total, or determine the effective rate shown by a receipt.<br>
-The arithmetic uses one percentage applied to one taxable base. The calculator does not determine which items are taxable, look up your address-specific rate, prepare a tax return, or decide whether a purchase qualifies for an exemption.</p><section aria-label="Calculator" class="cp-tool-area"><div class="calcpro-sales-tax-tool" id="calcpro-sales-tax-tool">
+The arithmetic uses one percentage applied to one taxable base. The calculator does not determine which items are taxable, look up your address-specific rate, prepare a tax return, or decide whether a purchase qualifies for an exemption.</p><section aria-label="Calculator" class="cp-tool-area" data-hide-info-bar><div class="calcpro-sales-tax-tool" id="calcpro-sales-tax-tool">
   <section class="calcpro-sales-tax-results" id="calcpro-sales-tax-results" aria-label="Calculation results" aria-live="polite" hidden>
     <div class="calcpro-sales-tax-result-header"><span>Result</span>
       <button class="calcpro-sales-tax-save" id="calcpro-sales-tax-save" type="button" title="Save the calculation as a text file" aria-label="Save results">
@@ -92,9 +91,9 @@ The arithmetic uses one percentage applied to one taxable base. The calculator d
     <div class="calcpro-sales-tax-panel">
       <div class="calcpro-sales-tax-form-grid">
         <label for="calcpro-sales-tax-before">Before Tax Price</label>
-        <div class="calcpro-sales-tax-field"><span class="calcpro-sales-tax-prefix" aria-hidden="true">$</span><input id="calcpro-sales-tax-before" name="before" type="text" inputmode="decimal" autocomplete="off" aria-label="Before tax price in dollars" value="100"></div>
+        <div class="calcpro-sales-tax-field"><span class="calcpro-sales-tax-prefix" aria-hidden="true">$</span><input id="calcpro-sales-tax-before" name="before" type="text" inputmode="decimal" autocomplete="off" aria-label="Before tax price in dollars" value="150"></div>
         <label for="calcpro-sales-tax-rate">Sales Tax Rate</label>
-        <div class="calcpro-sales-tax-field"><input id="calcpro-sales-tax-rate" class="calcpro-sales-tax-rate-input" name="rate" type="text" inputmode="decimal" autocomplete="off" aria-label="Sales tax rate in percent" value="6.5"><span class="calcpro-sales-tax-suffix" aria-hidden="true">%</span></div>
+        <div class="calcpro-sales-tax-field"><input id="calcpro-sales-tax-rate" class="calcpro-sales-tax-rate-input" name="rate" type="text" inputmode="decimal" autocomplete="off" aria-label="Sales tax rate in percent" value="7.5"><span class="calcpro-sales-tax-suffix" aria-hidden="true">%</span></div>
         <label for="calcpro-sales-tax-after">After Tax Price</label>
         <div class="calcpro-sales-tax-field"><span class="calcpro-sales-tax-prefix" aria-hidden="true">$</span><input id="calcpro-sales-tax-after" name="after" type="text" inputmode="decimal" autocomplete="off" aria-label="After tax price in dollars" value=""></div>
       </div>
@@ -212,6 +211,6 @@ The arithmetic uses one percentage applied to one taxable base. The calculator d
   });
 })();
 </script><script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

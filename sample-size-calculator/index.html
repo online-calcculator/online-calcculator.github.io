@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>Sample Size Calculator: Survey Size &amp; Margin of Error</title><meta name="title" content="Sample Size Calculator: Survey Size &amp; Margin of Error"><meta name="description" content="Calculate survey sample size or margin of error using confidence level, expected proportion, and optional population size. Learn the formulas and limitations."><link rel="canonical" href="https://smartcalculator.io/sample-size-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/sample-size-calculator/"><meta property="og:title" content="Sample Size Calculator: Survey Size &amp; Margin of Error"><meta property="og:description" content="Calculate survey sample size or margin of error using confidence level, expected proportion, and optional population size. Learn the formulas and limitations."><meta property="og:site_name" content="Sample Size Calculator: Survey Size &amp; Margin of Error"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/sample-size-calculator/"><meta name="twitter:title" content="Sample Size Calculator: Survey Size &amp; Margin of Error"><meta name="twitter:description" content="Calculate survey sample size or margin of error using confidence level, expected proportion, and optional population size. Learn the formulas and limitations.">
@@ -36,7 +36,7 @@
 .calcpro-samplesize .calcpro-samplesize-input-shell:has(.calcpro-samplesize-suffix) input{padding-right:28px}
 .calcpro-samplesize .calcpro-samplesize-suffix{position:absolute;right:1px;top:1px;bottom:1px;display:flex;align-items:center;justify-content:center;width:24px;background:#f8fafc;border-left:1px solid #d2d7dc;font-size:12px;color:#5a6975;border-radius:0 2px 2px 0;pointer-events:none}
 .calcpro-samplesize .calcpro-samplesize-field-note{font-size:16px;line-height:1.32;color:#3e4347;overflow-wrap:anywhere}
-.calcpro-samplesize .calcpro-samplesize-help-trigger{border:1px solid #8a9da8;border-radius:50%;width:15px;height:15px;line-height:12px;background:#fff;color:#5a6c80;font:bold 10px Arial,sans-serif;cursor:pointer;padding:0;flex:0 0 15px}
+.calcpro-samplesize .calcpro-samplesize-help-trigger{border:1px solid #125217;border-radius:50%;width:15px;height:15px;line-height:12px;background:#fff;color:#125217;font:bold 10px Arial,sans-serif;cursor:pointer;padding:0;flex:0 0 15px}
 .calcpro-samplesize .calcpro-samplesize-help-trigger:hover{background:#dde9f5}
 .calcpro-samplesize .calcpro-samplesize-help-trigger:focus-visible{outline:2px solid #17518d;outline-offset:2px}
 .calcpro-samplesize .calcpro-samplesize-help-popover{position:absolute;z-index:9;top:calc(100% + 7px);left:0;width:min(300px,80vw);max-width:300px;background:#fff;border:1px solid #9cacc2;border-radius:4px;box-shadow:0 6px 18px #0002;padding:10px;text-align:left;font-size:12px;line-height:1.5;color:#1c2c3a}
@@ -44,11 +44,11 @@
 .calcpro-samplesize .calcpro-samplesize-actions{padding-left:188px;display:flex;gap:6px;margin-top:11px;flex-wrap:wrap}
 .calcpro-samplesize .calcpro-samplesize-btn{min-height:40px;padding:6px 12px;border-radius:2px;color:#fff;font:bold 18px Arial,Helvetica,sans-serif;border:0;cursor:pointer}
 .calcpro-samplesize .calcpro-samplesize-calculate{background:#125217;display:flex;align-items:center;gap:2px}
-.calcpro-samplesize .calcpro-samplesize-calculate:hover{background:#34610e}
+.calcpro-samplesize .calcpro-samplesize-calculate:hover{background:#125217}
 .calcpro-samplesize .calcpro-samplesize-play{border-radius:50%;background:#a6c49b;color:#fff;font-size:10px;width:16px;height:16px;text-align:center;line-height:16px;padding-left:2px}
 .calcpro-samplesize .calcpro-samplesize-clear{background:#a4a4a4;font-weight:400}
 .calcpro-samplesize .calcpro-samplesize-clear:hover{background:#838383}
-.calcpro-samplesize .calcpro-samplesize-btn:focus-visible{outline:2px solid #104b89;outline-offset:2px}
+.calcpro-samplesize .calcpro-samplesize-btn:focus-visible{outline:2px solid #125217;outline-offset:2px}
 .calcpro-samplesize .calcpro-samplesize-result{margin:10px 0 16px;width:min(100%,670px)}
 .calcpro-samplesize .calcpro-samplesize-result-heading{background:var(--calcpro-samplesize-green);display:flex;justify-content:space-between;align-items:center;font-weight:700;color:#fff;font-size:15px;min-height:30px;padding:3px 8px}
 .calcpro-samplesize .calcpro-samplesize-save{border:0;background:transparent;color:#fff;padding:3px;display:flex;align-items:center;cursor:pointer}
@@ -110,8 +110,8 @@
 <option value="80">80%</option>
 <option value="85">85%</option>
 <option value="90">90%</option>
-<option value="95" selected>95%</option>
-<option value="98">98%</option>
+<option value="95">95%</option>
+<option value="98" selected>98%</option>
 <option value="99">99%</option>
 <option value="99.9">99.9%</option>
 <option value="99.99">99.99%</option>
@@ -120,12 +120,12 @@
     </div><div class="calcpro-samplesize-row">
       <div class="calcpro-samplesize-label"><label for="calcpro-samplesize-size-error">Margin of Error:</label>
       <button type="button" class="calcpro-samplesize-help-trigger" aria-label="Help: Margin of Error" aria-expanded="false">?</button><span class="calcpro-samplesize-help-popover" hidden>The desired maximum absolute error, in percentage points. For example, enter 5 for ±5 percentage points.</span></div>
-      <div class="calcpro-samplesize-field"><span class="calcpro-samplesize-input-shell"><input id="calcpro-samplesize-size-error" name="error" type="text" inputmode="decimal" autocomplete="off" aria-label="Margin of error in percentage points" value="5" required placeholder="" /><span class="calcpro-samplesize-suffix" aria-hidden="true">%</span></span></div>
+      <div class="calcpro-samplesize-field"><span class="calcpro-samplesize-input-shell"><input id="calcpro-samplesize-size-error" name="error" type="text" inputmode="decimal" autocomplete="off" aria-label="Margin of error in percentage points" value="6" required placeholder="" /><span class="calcpro-samplesize-suffix" aria-hidden="true">%</span></span></div>
       <div class="calcpro-samplesize-field-note"></div>
     </div><div class="calcpro-samplesize-row">
       <div class="calcpro-samplesize-label"><label for="calcpro-samplesize-size-proportion">Population Proportion:</label>
       <button type="button" class="calcpro-samplesize-help-trigger" aria-label="Help: Population Proportion" aria-expanded="false">?</button><span class="calcpro-samplesize-help-popover" hidden>The expected percentage with the characteristic being studied. Choose 50% when it is unknown for a conservative sample size.</span></div>
-      <div class="calcpro-samplesize-field"><span class="calcpro-samplesize-input-shell"><input id="calcpro-samplesize-size-proportion" name="proportion" type="text" inputmode="decimal" autocomplete="off" aria-label="Estimated population proportion in percent" value="50" required placeholder="" /><span class="calcpro-samplesize-suffix" aria-hidden="true">%</span></span></div>
+      <div class="calcpro-samplesize-field"><span class="calcpro-samplesize-input-shell"><input id="calcpro-samplesize-size-proportion" name="proportion" type="text" inputmode="decimal" autocomplete="off" aria-label="Estimated population proportion in percent" value="60" required placeholder="" /><span class="calcpro-samplesize-suffix" aria-hidden="true">%</span></span></div>
       <div class="calcpro-samplesize-field-note">Use 50% if not sure</div>
     </div><div class="calcpro-samplesize-row">
       <div class="calcpro-samplesize-label"><label for="calcpro-samplesize-size-population">Population Size:</label>
@@ -157,8 +157,8 @@
 <option value="80">80%</option>
 <option value="85">85%</option>
 <option value="90">90%</option>
-<option value="95" selected>95%</option>
-<option value="98">98%</option>
+<option value="95">95%</option>
+<option value="98" selected>98%</option>
 <option value="99">99%</option>
 <option value="99.9">99.9%</option>
 <option value="99.99">99.99%</option>
@@ -167,12 +167,12 @@
     </div><div class="calcpro-samplesize-row">
       <div class="calcpro-samplesize-label"><label for="calcpro-samplesize-margin-sample">Sample Size:</label>
       <button type="button" class="calcpro-samplesize-help-trigger" aria-label="Help: Sample Size" aria-expanded="false">?</button><span class="calcpro-samplesize-help-popover" hidden>The number of observations or completed survey responses, entered as a whole number.</span></div>
-      <div class="calcpro-samplesize-field"><span class="calcpro-samplesize-input-shell"><input id="calcpro-samplesize-margin-sample" name="sample" type="text" inputmode="numeric" autocomplete="off" aria-label="Sample size in respondents" value="100" required placeholder="" /></span></div>
+      <div class="calcpro-samplesize-field"><span class="calcpro-samplesize-input-shell"><input id="calcpro-samplesize-margin-sample" name="sample" type="text" inputmode="numeric" autocomplete="off" aria-label="Sample size in respondents" value="150" required placeholder="" /></span></div>
       <div class="calcpro-samplesize-field-note"></div>
     </div><div class="calcpro-samplesize-row">
       <div class="calcpro-samplesize-label"><label for="calcpro-samplesize-margin-proportion">Population Proportion:</label>
       <button type="button" class="calcpro-samplesize-help-trigger" aria-label="Help: Population Proportion" aria-expanded="false">?</button><span class="calcpro-samplesize-help-popover" hidden>The expected percentage with the characteristic being studied. Choose 50% when it is unknown for a conservative sample size.</span></div>
-      <div class="calcpro-samplesize-field"><span class="calcpro-samplesize-input-shell"><input id="calcpro-samplesize-margin-proportion" name="proportion" type="text" inputmode="decimal" autocomplete="off" aria-label="Estimated population proportion in percent" value="60" required placeholder="" /><span class="calcpro-samplesize-suffix" aria-hidden="true">%</span></span></div>
+      <div class="calcpro-samplesize-field"><span class="calcpro-samplesize-input-shell"><input id="calcpro-samplesize-margin-proportion" name="proportion" type="text" inputmode="decimal" autocomplete="off" aria-label="Estimated population proportion in percent" value="70" required placeholder="" /><span class="calcpro-samplesize-suffix" aria-hidden="true">%</span></span></div>
       <div class="calcpro-samplesize-field-note"></div>
     </div><div class="calcpro-samplesize-row">
       <div class="calcpro-samplesize-label"><label for="calcpro-samplesize-margin-population">Population Size:</label>
@@ -401,6 +401,6 @@
 })();
 </script>
 <script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>ROI Calculator: Calculate Return on Investment and Annualized ROI</title><meta name="title" content="ROI Calculator: Calculate Return on Investment and Annualized ROI"><meta name="description" content="Calculate investment gain, ROI percentage, and annualized ROI using invested and returned amounts with a holding period in dates or years."><link rel="canonical" href="https://smartcalculator.io/roi-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/roi-calculator/"><meta property="og:title" content="ROI Calculator: Calculate Return on Investment and Annualized ROI"><meta property="og:description" content="Calculate investment gain, ROI percentage, and annualized ROI using invested and returned amounts with a holding period in dates or years."><meta property="og:site_name" content="ROI Calculator: Calculate Return on Investment and Annualized ROI"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/roi-calculator/"><meta name="twitter:title" content="ROI Calculator: Calculate Return on Investment and Annualized ROI"><meta name="twitter:description" content="Calculate investment gain, ROI percentage, and annualized ROI using invested and returned amounts with a holding period in dates or years.">
@@ -31,11 +31,11 @@
 .calcpro-roi-time-heading{font-weight:400;margin-top:12px;margin-bottom:4px;padding-left:8px}
 .calcpro-roi-mode{border:0;margin:0 0 7px;padding:0;min-width:0;display:flex;gap:8px;align-items:center;justify-content:center}
 .calcpro-roi-radio-label{display:inline-flex;align-items:center;gap:3px;white-space:nowrap;cursor:pointer}
-.calcpro-roi-radio-label input{appearance:auto;accent-color:#3977bb;width:13px;height:13px;margin:0}
+.calcpro-roi-radio-label input{appearance:auto;accent-color:#125217;width:13px;height:13px;margin:0}
 .calcpro-roi-period-group{min-height:52px}
 .calcpro-roi-date-row,.calcpro-roi-length-row{display:grid;grid-template-columns:46px minmax(0,1fr);align-items:center;gap:4px;margin:3px 0;padding-left:20px}
 .calcpro-roi-date-row label,.calcpro-roi-length-row label{text-align:right}
-.calcpro-roi-date{height:26px;border:1px solid #215a98;border-radius:0;padding:2px 3px;background:white;color:#111;min-width:0;width:100%;max-width:137px;font-size:12px}
+.calcpro-roi-date{height:26px;border:1px solid #125217;border-radius:0;padding:2px 3px;background:white;color:#111;min-width:0;width:100%;max-width:137px;box-shadow: 1px 1px 2px #666;font-size:12px}
 .calcpro-roi-length-row{grid-template-columns:101px minmax(0,1fr);padding-left:0}
 .calcpro-roi-length-row .calcpro-roi-length-value{display:flex;align-items:center;position:relative;max-width:109px}
 .calcpro-roi-length-row .calcpro-roi-text-input{padding-right:38px}
@@ -80,8 +80,8 @@
   </header><main class="cp-layout"><div class="cp-main"><nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://smartcalculator.io/">Home</a> / <a href="https://smartcalculator.io/financial-calculator/">Financial</a> / Return on Investment (ROI) Calculator</nav><h1 class="cp-page-title">Return on Investment (ROI) Calculator</h1><p class="cp-intro">Return on investment (ROI) shows how much an investment gained or lost relative to the money put into it. Enter the original investment, the amount ultimately returned, and the holding period to estimate the total ROI and its equivalent annualized rate. Use the results to compare outcomes, not as a guarantee of future performance.</p><section aria-label="Calculator" class="cp-tool-area"><div class="calcpro-roi-tool" id="calcpro-roi-tool">
   <div class="calcpro-roi-layout">
     <form id="calcpro-roi-form" class="calcpro-roi-form" novalidate>
-      <div class="calcpro-roi-money-row"><label for="calcpro-roi-invested">Amount Invested</label><input id="calcpro-roi-invested" name="roi-invested" class="calcpro-roi-text-input" type="text" inputmode="decimal" autocomplete="off" value="1,000" aria-required="true" /></div>
-      <div class="calcpro-roi-money-row"><label for="calcpro-roi-returned">Amount Returned</label><input id="calcpro-roi-returned" name="roi-returned" class="calcpro-roi-text-input" type="text" inputmode="decimal" autocomplete="off" value="2,000" aria-required="true" /></div>
+      <div class="calcpro-roi-money-row"><label for="calcpro-roi-invested">Amount Invested</label><input id="calcpro-roi-invested" name="roi-invested" class="calcpro-roi-text-input" type="text" inputmode="decimal" autocomplete="off" value="2,000" aria-required="true" /></div>
+      <div class="calcpro-roi-money-row"><label for="calcpro-roi-returned">Amount Returned</label><input id="calcpro-roi-returned" name="roi-returned" class="calcpro-roi-text-input" type="text" inputmode="decimal" autocomplete="off" value="4,000" aria-required="true" /></div>
       <div class="calcpro-roi-time-heading" id="calcpro-roi-time-label">Investment Time:</div>
       <fieldset class="calcpro-roi-mode" aria-labelledby="calcpro-roi-time-label">
         <label class="calcpro-roi-radio-label"><input id="calcpro-roi-mode-dates" type="radio" name="calcpro-roi-mode" value="dates" checked />Use Dates</label>
@@ -337,6 +337,6 @@
   switchMode();
   calculate();
 })();</script><script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

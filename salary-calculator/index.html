@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>Salary Calculator: Hourly, Monthly, Biweekly &amp; Annual Pay</title><meta name="title" content="Salary Calculator: Hourly, Monthly, Biweekly &amp; Annual Pay"><meta name="description" content="Convert gross salary between hourly, daily, weekly, biweekly, semimonthly, monthly, quarterly and annual pay, with clear time-off assumptions."><link rel="canonical" href="https://smartcalculator.io/salary-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/salary-calculator/"><meta property="og:title" content="Salary Calculator: Hourly, Monthly, Biweekly &amp; Annual Pay"><meta property="og:description" content="Convert gross salary between hourly, daily, weekly, biweekly, semimonthly, monthly, quarterly and annual pay, with clear time-off assumptions."><meta property="og:site_name" content="Salary Calculator: Hourly, Monthly, Biweekly &amp; Annual Pay"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/salary-calculator/"><meta name="twitter:title" content="Salary Calculator: Hourly, Monthly, Biweekly &amp; Annual Pay"><meta name="twitter:description" content="Convert gross salary between hourly, daily, weekly, biweekly, semimonthly, monthly, quarterly and annual pay, with clear time-off assumptions.">
@@ -29,8 +29,10 @@
 .calcpro-salary .calcpro-salary-label{display:block;font-size:16px;margin-bottom:3px;line-height:1.3}
 .calcpro-salary .calcpro-salary-rate-row{display:flex;align-items:center;gap:5px;min-width:0}
 .calcpro-salary .calcpro-salary-money{height:30px;border:1px solid #125217;background:#fff;box-shadow:1px 1px 2px #666;display:flex;align-items:center;flex:0 0 124px;min-width:0}
-.calcpro-salary .calcpro-salary-dollar{padding-left:4px;font-size:15px;flex:0 0 auto}
-.calcpro-salary .calcpro-salary-money input{width:100%;min-width:0;border:0!important;box-shadow:none!important;padding:3px 3px 3px 0!important;height:25px!important;outline-offset:1px}
+.calcpro-salary .calcpro-salary-money:focus-within{outline:2px solid #125217;outline-offset:1px}
+.calcpro-salary .calcpro-salary-dollar{padding-left:4px;font-size:16px;flex:0 0 auto}
+.calcpro-salary .calcpro-salary-money input{width:100%;min-width:0;border:0!important;box-shadow:none!important;padding:3px 3px 3px 0!important;height:25px!important;outline:0;font-size:16px;}
+.calcpro-salary .calcpro-salary-money input:focus-visible{outline:0}
 .calcpro-salary .calcpro-salary-per{font-size:14px;flex:none}
 .calcpro-salary .calcpro-salary-rate-row select{width:100%;min-width:0;flex:1 1 110px}
 .calcpro-salary .calcpro-salary-field-row{display:grid;grid-template-columns:minmax(0,1fr) 90px;align-items:center;gap:7px;margin:6px 0}
@@ -39,10 +41,10 @@
 .calcpro-salary input:focus-visible,.calcpro-salary select:focus-visible,.calcpro-salary button:focus-visible{outline:2px solid #125217;outline-offset:-2px}
 .calcpro-salary input[aria-invalid="true"]{border-color:#be2935!important;background:#fff9f9}
 .calcpro-salary .calcpro-salary-buttons{display:flex;justify-content:center;gap:5px;margin-top:20px;align-items:center}
-.calcpro-salary .calcpro-salary-calculate{border:0;background:#4c8426;color:#fff;padding:0 9px 0 15px;font-size:18px;font-weight:700;min-height:40px;cursor:pointer;display:inline-flex;align-items:center;gap:1px;justify-content:center}
+.calcpro-salary .calcpro-salary-calculate{border:0;background:#125217;color:#fff;padding:0 9px 0 15px;font-size:18px;font-weight:700;min-height:40px;cursor:pointer;display:inline-flex;align-items:center;gap:1px;justify-content:center}
 .calcpro-salary .calcpro-salary-arrow{font-size:14px;background:#9abc89;border-radius:50%;color:#fff;width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center}
 .calcpro-salary .calcpro-salary-clear{border:0;background:#a7aaad;color:#fff;min-height:40px;padding:0 10px;cursor:pointer;font-size:18px}
-.calcpro-salary .calcpro-salary-calculate:hover{background:#376a17}
+.calcpro-salary .calcpro-salary-calculate:hover{background:#125217}
 .calcpro-salary .calcpro-salary-clear:hover{background:#777f87}
 .calcpro-salary .calcpro-salary-error{color:#9a1122;background:#fff4f5;border:1px solid #d59aa2;padding:8px;margin:12px 0 0;font-size:13px}
 .calcpro-salary [hidden]{display:none!important}
@@ -62,7 +64,7 @@
 .calcpro-salary .calcpro-salary-result-table tbody td{padding:4px 5px;text-align:right;border:1px solid #cacaca;white-space:nowrap;background:#fff}
 .calcpro-salary .calcpro-salary-result-table tbody tr:nth-child(even) td{background:#ececec}
 .calcpro-salary .calcpro-salary-result-table tbody td:first-child{font-size:16px}
-.calcpro-salary .calcpro-salary-saved-feedback{margin:7px 0 0;font-size:12px;color:#315f20}
+.calcpro-salary .calcpro-salary-saved-feedback{margin:7px 0 0;font-size:12px;color:#125217}
 .calcpro-salary .calcpro-salary-assumptions{margin:10px 0 4px;font-size:14px;line-height:1.32}
 @media(max-width:700px){.calcpro-salary .calcpro-salary-grid{grid-template-columns:minmax(0,1fr);gap:15px}.calcpro-salary .calcpro-salary-input-panel{width:100%;max-width:420px}.calcpro-salary .calcpro-salary-field-row{grid-template-columns:minmax(0,1fr) 100px}.calcpro-salary .calcpro-salary-result{width:100%}}
 @media(max-width:380px){.calcpro-salary .calcpro-salary-banner{font-size:13px;gap:7px;padding:7px}.calcpro-salary .calcpro-salary-result-table{font-size:13px}.calcpro-salary .calcpro-salary-result-table thead th{font-size:12px}.calcpro-salary .calcpro-salary-field-row{grid-template-columns:minmax(0,1fr) 90px}}
@@ -84,14 +86,14 @@
     <div class="calcpro-salary-input-panel">
       <form class="calcpro-salary-form" id="calcpro-salary-form" novalidate>
         <div class="calcpro-salary-amount-group"><label class="calcpro-salary-label" for="calcpro-salary-amount">Salary amount</label>
-          <div class="calcpro-salary-rate-row"><div class="calcpro-salary-money"><span class="calcpro-salary-dollar" aria-hidden="true">$</span><input id="calcpro-salary-amount" name="salaryAmount" type="text" inputmode="decimal" autocomplete="off" value="50" aria-label="Salary amount in US dollars" required></div>
+          <div class="calcpro-salary-rate-row"><div class="calcpro-salary-money"><span class="calcpro-salary-dollar" aria-hidden="true">$</span><input id="calcpro-salary-amount" name="salaryAmount" type="text" inputmode="decimal" autocomplete="off" value="65" aria-label="Salary amount in US dollars" required></div>
             <span class="calcpro-salary-per">per</span><select id="calcpro-salary-frequency" name="frequency" aria-label="Salary payment frequency">
               <option value="Hourly" selected>Hour</option><option value="Daily">Day</option><option value="Weekly">Week</option><option value="Bi-weekly">Bi-week</option><option value="Semi-monthly">Semi-month</option><option value="Monthly">Month</option><option value="Quarterly">Quarter</option><option value="Annual">Year</option>
             </select></div></div>
-        <div class="calcpro-salary-field-row"><label for="calcpro-salary-hours">Hours per week</label><input id="calcpro-salary-hours" name="hoursPerWeek" type="text" inputmode="decimal" value="40" required></div>
-        <div class="calcpro-salary-field-row"><label for="calcpro-salary-days">Days per week</label><input id="calcpro-salary-days" name="daysPerWeek" type="text" inputmode="decimal" value="5" required></div>
-        <div class="calcpro-salary-field-row"><label for="calcpro-salary-holidays">Holidays per year</label><input id="calcpro-salary-holidays" name="holidays" type="text" inputmode="decimal" value="10" required></div>
-        <div class="calcpro-salary-field-row"><label for="calcpro-salary-vacation">Vacation days per year</label><input id="calcpro-salary-vacation" name="vacation" type="text" inputmode="decimal" value="15" required></div>
+        <div class="calcpro-salary-field-row"><label for="calcpro-salary-hours">Hours per week</label><input id="calcpro-salary-hours" name="hoursPerWeek" type="text" inputmode="decimal" value="50" required></div>
+        <div class="calcpro-salary-field-row"><label for="calcpro-salary-days">Days per week</label><input id="calcpro-salary-days" name="daysPerWeek" type="text" inputmode="decimal" value="6" required></div>
+        <div class="calcpro-salary-field-row"><label for="calcpro-salary-holidays">Holidays per year</label><input id="calcpro-salary-holidays" name="holidays" type="text" inputmode="decimal" value="15" required></div>
+        <div class="calcpro-salary-field-row"><label for="calcpro-salary-vacation">Vacation days per year</label><input id="calcpro-salary-vacation" name="vacation" type="text" inputmode="decimal" value="20" required></div>
         <div class="calcpro-salary-buttons"><button type="submit" class="calcpro-salary-calculate">Calculate <span class="calcpro-salary-arrow" aria-hidden="true">▶</span></button><button type="button" class="calcpro-salary-clear" id="calcpro-salary-clear">Clear</button></div>
         <p class="calcpro-salary-error" id="calcpro-salary-error" role="alert" hidden></p>
       </form>
@@ -296,6 +298,6 @@
   }
 })();
 </script><script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

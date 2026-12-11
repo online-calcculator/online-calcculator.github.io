@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>Repayment Calculator – Monthly Payments, Loan Payoff Time &amp; Interest</title><meta name="title" content="Repayment Calculator – Monthly Payments, Loan Payoff Time &amp; Interest"><meta name="description" content="Estimate loan repayments or payoff time using a balance, interest rate, and repayment schedule. Learn how interest and early payments affect total cost."><link rel="canonical" href="https://smartcalculator.io/repayment-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/repayment-calculator/"><meta property="og:title" content="Repayment Calculator – Monthly Payments, Loan Payoff Time &amp; Interest"><meta property="og:description" content="Estimate loan repayments or payoff time using a balance, interest rate, and repayment schedule. Learn how interest and early payments affect total cost."><meta property="og:site_name" content="Repayment Calculator"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/repayment-calculator/"><meta name="twitter:title" content="Repayment Calculator – Monthly Payments, Loan Payoff Time &amp; Interest"><meta name="twitter:description" content="Estimate loan repayments or payoff time using a balance, interest rate, and repayment schedule. Learn how interest and early payments affect total cost.">
@@ -65,8 +65,8 @@
 .calcpro-repayment .calcpro-repayment-donut{--crp-share:78.44%;width:94px;height:94px;flex:0 0 94px;border-radius:50%;background:conic-gradient(var(--crp-blue) 0 var(--crp-share),var(--crp-green) var(--crp-share) 100%);position:relative;display:grid;place-items:center;transform:rotate(-90deg)}
 .calcpro-repayment .calcpro-repayment-donut:before{content:'';width:48px;height:48px;background:#fff;border-radius:50%;position:absolute;inset:23px}
 .calcpro-repayment .calcpro-repayment-donut-label{position:absolute;font-size:10px;line-height:1;font-weight:bold;color:#fff;transform:rotate(90deg);text-shadow:0 1px 2px rgba(0,0,0,.15)}
-.calcpro-repayment .calcpro-repayment-donut-principal{right:11px;top:45px}
-.calcpro-repayment .calcpro-repayment-donut-interest{left:10px;top:27px}
+.calcpro-repayment .calcpro-repayment-donut-principal{right:5px;top:45px}
+.calcpro-repayment .calcpro-repayment-donut-interest{left:10px;top:23px}
 .calcpro-repayment .calcpro-repayment-chart-key{display:grid;gap:4px;font-size:16px}
 .calcpro-repayment .calcpro-repayment-key-line{display:flex;align-items:center;gap:6px}
 .calcpro-repayment .calcpro-repayment-key-color{width:13px;height:12px;border-radius:2px;display:inline-block}
@@ -102,12 +102,12 @@
 <div class="calcpro-repayment" id="calcpro-repayment-root">
   <div class="calcpro-repayment-layout">
     <form class="calcpro-repayment-form-panel" id="calcpro-repayment-form" novalidate>
-      <div class="calcpro-repayment-field"><label for="calcpro-repayment-balance">Loan balance</label><input id="calcpro-repayment-balance" name="loanBalance" type="text" inputmode="decimal" autocomplete="off" value="10,000" aria-label="Loan balance in dollars" /></div>
-      <div class="calcpro-repayment-field"><label for="calcpro-repayment-apr">Interest rate</label><div class="calcpro-repayment-unit-wrap"><input id="calcpro-repayment-apr" name="annualRate" type="text" inputmode="decimal" autocomplete="off" value="10" aria-label="Annual interest rate, percent" /><span class="calcpro-repayment-unit" aria-hidden="true">%</span></div></div>
+      <div class="calcpro-repayment-field"><label for="calcpro-repayment-balance">Loan balance</label><input id="calcpro-repayment-balance" name="loanBalance" type="text" inputmode="decimal" autocomplete="off" value="20,000" aria-label="Loan balance in dollars" /></div>
+      <div class="calcpro-repayment-field"><label for="calcpro-repayment-apr">Interest rate</label><div class="calcpro-repayment-unit-wrap"><input id="calcpro-repayment-apr" name="annualRate" type="text" inputmode="decimal" autocomplete="off" value="7" aria-label="Annual interest rate, percent" /><span class="calcpro-repayment-unit" aria-hidden="true">%</span></div></div>
       <div class="calcpro-repayment-field"><label for="calcpro-repayment-compound">Compound</label><select id="calcpro-repayment-compound" name="compound"><option value="annually">annually (APY)</option><option value="semiannually">semi-annually</option><option value="quarterly">quarterly</option><option value="monthly" selected>monthly (APR)</option><option value="semimonthly">semi-monthly</option><option value="biweekly">biweekly</option><option value="weekly">weekly</option><option value="daily">daily</option><option value="continuously">continuously</option></select></div>
       <div class="calcpro-repayment-field"><label for="calcpro-repayment-payback">Pay back</label><select id="calcpro-repayment-payback" name="payFrequency"><option value="daily">every day</option><option value="weekly">every week</option><option value="biweekly">every 2 weeks</option><option value="halfmonth">every half month</option><option value="month" selected>every month</option><option value="quarter">every quarter</option><option value="halfyear">every 6 months</option><option value="year">every year</option></select></div>
       <label class="calcpro-repayment-choice"><input id="calcpro-repayment-way-term" name="repaymentMode" type="radio" value="term" checked /><span>Repay within a fixed time</span></label>
-      <div class="calcpro-repayment-subrow" id="calcpro-repayment-term-fields"><span>of</span><div class="calcpro-repayment-duration-control"><input id="calcpro-repayment-years" name="years" type="text" inputmode="numeric" value="5" aria-label="Loan term years" /><span>years</span></div><div class="calcpro-repayment-duration-control"><input id="calcpro-repayment-months" name="months" type="text" inputmode="numeric" value="0" aria-label="Additional loan term months" /><span>months</span></div></div>
+      <div class="calcpro-repayment-subrow" id="calcpro-repayment-term-fields"><span>of</span><div class="calcpro-repayment-duration-control"><input id="calcpro-repayment-years" name="years" type="text" inputmode="numeric" value="4" aria-label="Loan term years" /><span>years</span></div><div class="calcpro-repayment-duration-control"><input id="calcpro-repayment-months" name="months" type="text" inputmode="numeric" value="0" aria-label="Additional loan term months" /><span>months</span></div></div>
       <label class="calcpro-repayment-choice"><input id="calcpro-repayment-way-installment" name="repaymentMode" type="radio" value="installment" /><span>Repay with a fixed installment</span></label>
       <div class="calcpro-repayment-subrow calcpro-repayment-installment-row" id="calcpro-repayment-installment-fields" hidden><span>of</span><div class="calcpro-repayment-unit-wrap"><input id="calcpro-repayment-installment" name="installment" type="text" inputmode="decimal" autocomplete="off" value="200" aria-label="Installment amount in dollars" disabled /></div><span id="calcpro-repayment-frequency-label" class="calcpro-repayment-every">every month</span></div>
       <div class="calcpro-repayment-actions"><button class="calcpro-repayment-action calcpro-repayment-action-primary" type="submit">Calculate <span aria-hidden="true">▶</span></button><button class="calcpro-repayment-action calcpro-repayment-action-secondary" id="calcpro-repayment-clear" type="button">Clear</button></div>
@@ -342,6 +342,6 @@
   updateMode();syncFrequencyLabel();calculate();
 })();
 </script><script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>Savings Calculator: Estimate Growth, Contributions, and Interest</title><meta name="title" content="Savings Calculator: Estimate Growth, Contributions, and Interest"><meta name="description" content="Project your savings balance with an initial deposit, monthly or annual contributions, interest compounding, and tax assumptions. Understand the results."><link rel="canonical" href="https://smartcalculator.io/savings-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/savings-calculator/"><meta property="og:title" content="Savings Calculator: Estimate Growth, Contributions, and Interest"><meta property="og:description" content="Project your savings balance with an initial deposit, monthly or annual contributions, interest compounding, and tax assumptions. Understand the results."><meta property="og:site_name" content="Savings Calculator: Estimate Growth, Contributions, and Interest"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/savings-calculator/"><meta name="twitter:title" content="Savings Calculator: Estimate Growth, Contributions, and Interest"><meta name="twitter:description" content="Project your savings balance with an initial deposit, monthly or annual contributions, interest compounding, and tax assumptions. Understand the results.">
@@ -22,7 +22,7 @@
 .calcpro-savings-tool *{box-sizing:border-box}
 .calcpro-savings-tool button,.calcpro-savings-tool input,.calcpro-savings-tool select{font:inherit}
 .calcpro-savings-hint{display:flex;align-items:center;gap:11px;background:#366b9e;color:#fff;padding:7px 12px;margin:3px 0 7px;min-height:36px;font-size:14px}
-.calcpro-savings-hint-icon{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#fff;color:#366b9e;font-weight:bold;font-size:16px;height:23px;width:23px;flex:none}
+.calcpro-savings-hint-icon{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#fff;color:#125217;font-weight:bold;font-size:16px;height:23px;width:23px;flex:none}
 .calcpro-savings-top{display:grid;grid-template-columns:minmax(258px,290px) minmax(0,1fr);gap:25px;align-items:start}
 .calcpro-savings-input-panel{background:#eee;border:1px solid #c8c8c8;padding:8px 7px 8px 7px;min-width:0}
 .calcpro-savings-form-grid{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:4px 6px;align-items:center}
@@ -30,7 +30,7 @@
 .calcpro-savings-form-grid label.calcpro-savings-indent{text-align:right;padding-right:3px}
 .calcpro-savings-control{position:relative;min-width:0}
 .calcpro-savings-control input,.calcpro-savings-control select{display:block;width:100%;min-width:0;height:30px;padding:3px 6px;background:#fff;border:1px solid #125217;border-radius:2px;box-shadow:1px 1px 2px #666;font-size:16px;color:#111}
-.calcpro-savings-control input:focus,.calcpro-savings-control select:focus{outline:2px solid #1e6cb6;outline-offset:1px}
+.calcpro-savings-control input:focus,.calcpro-savings-control select:focus{outline:2px solid #125217;outline-offset:-2px}
 .calcpro-savings-control input[aria-invalid="true"]{border-color:#b00020;outline:1px solid #b00020}
 .calcpro-savings-control .calcpro-savings-unit-input{padding-right:45px}
 .calcpro-savings-control .calcpro-savings-unit-input.calcpro-savings-long-unit{padding-right:70px}
@@ -103,23 +103,23 @@
     <form class="calcpro-savings-input-panel" id="calcpro-savings-form" novalidate>
       <div class="calcpro-savings-form-grid">
         <label for="calcpro-savings-initial">Initial deposit</label>
-        <div class="calcpro-savings-control"><input id="calcpro-savings-initial" type="text" inputmode="decimal" autocomplete="off" value="20,000" aria-describedby="calcpro-savings-input-help"></div>
+        <div class="calcpro-savings-control"><input id="calcpro-savings-initial" type="text" inputmode="decimal" autocomplete="off" value="30,000" aria-describedby="calcpro-savings-input-help"></div>
         <label for="calcpro-savings-annual">Annual contribution</label>
-        <div class="calcpro-savings-control"><input id="calcpro-savings-annual" type="text" inputmode="decimal" autocomplete="off" value="5,000"></div>
+        <div class="calcpro-savings-control"><input id="calcpro-savings-annual" type="text" inputmode="decimal" autocomplete="off" value="6,000"></div>
         <label class="calcpro-savings-indent" for="calcpro-savings-annual-rise">increase</label>
-        <div class="calcpro-savings-control"><input class="calcpro-savings-unit-input calcpro-savings-long-unit" id="calcpro-savings-annual-rise" type="text" inputmode="decimal" value="3"><span class="calcpro-savings-unit">% /year</span></div>
+        <div class="calcpro-savings-control"><input class="calcpro-savings-unit-input calcpro-savings-long-unit" id="calcpro-savings-annual-rise" type="text" inputmode="decimal" value="4"><span class="calcpro-savings-unit">% /year</span></div>
         <label for="calcpro-savings-monthly">Monthly contribution</label>
         <div class="calcpro-savings-control"><input id="calcpro-savings-monthly" type="text" inputmode="decimal" autocomplete="off" value="0"></div>
         <label class="calcpro-savings-indent" for="calcpro-savings-monthly-rise">increase</label>
         <div class="calcpro-savings-control"><input class="calcpro-savings-unit-input calcpro-savings-long-unit" id="calcpro-savings-monthly-rise" type="text" inputmode="decimal" value="0"><span class="calcpro-savings-unit">% /year</span></div>
         <label for="calcpro-savings-rate">Interest rate</label>
-        <div class="calcpro-savings-control"><input class="calcpro-savings-unit-input" id="calcpro-savings-rate" type="text" inputmode="decimal" value="3"><span class="calcpro-savings-unit">%</span></div>
+        <div class="calcpro-savings-control"><input class="calcpro-savings-unit-input" id="calcpro-savings-rate" type="text" inputmode="decimal" value="4"><span class="calcpro-savings-unit">%</span></div>
         <label for="calcpro-savings-compound">Compound</label>
         <div class="calcpro-savings-control"><select id="calcpro-savings-compound" class="calcpro-savings-select">
           <option value="1">annually</option><option value="2">semiannually</option><option value="4">quarterly</option><option value="12">monthly</option><option value="24">semimonthly</option><option value="26">biweekly</option><option value="52">weekly</option><option value="365">daily</option><option value="continuous">continuously</option>
         </select></div>
         <label for="calcpro-savings-years">Years to save</label>
-        <div class="calcpro-savings-control"><input class="calcpro-savings-unit-input" id="calcpro-savings-years" type="text" inputmode="decimal" value="10"><span class="calcpro-savings-unit">years</span></div>
+        <div class="calcpro-savings-control"><input class="calcpro-savings-unit-input" id="calcpro-savings-years" type="text" inputmode="decimal" value="15"><span class="calcpro-savings-unit">years</span></div>
         <label for="calcpro-savings-tax">Tax rate <span class="calcpro-savings-tax-help" title="Marginal tax rate applied to interest earned. Enter 0 if interest is not taxable." aria-label="The tax rate applies only to interest">?</span></label>
         <div class="calcpro-savings-control"><input class="calcpro-savings-unit-input" id="calcpro-savings-tax" type="text" inputmode="decimal" value="0"><span class="calcpro-savings-unit">%</span></div>
       </div>
@@ -389,6 +389,6 @@
   recalculate();
 })();
 </script><script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

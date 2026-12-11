@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>Scientific Notation Calculator and Converter | Operations, E Notation &amp; Examples</title><meta name="title" content="Scientific Notation Calculator and Converter | Operations, E Notation &amp; Examples"><meta name="description" content="Convert numbers to scientific, engineering, and E notation, and learn addition, subtraction, multiplication, division, powers, roots, and precision."><link rel="canonical" href="https://smartcalculator.io/scientific-notation-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/scientific-notation-calculator/"><meta property="og:title" content="Scientific Notation Calculator and Converter | Operations, E Notation &amp; Examples"><meta property="og:description" content="Convert numbers to scientific, engineering, and E notation, and learn addition, subtraction, multiplication, division, powers, roots, and precision."><meta property="og:site_name" content="Scientific Notation Calculator and Converter"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/scientific-notation-calculator/"><meta name="twitter:title" content="Scientific Notation Calculator and Converter | Operations, E Notation &amp; Examples"><meta name="twitter:description" content="Convert numbers to scientific, engineering, and E notation, and learn addition, subtraction, multiplication, division, powers, roots, and precision.">
@@ -49,7 +49,7 @@
 .calcpro-sci__operations .calcpro-sci__button{padding:8px 10px;min-height:36px}
 .calcpro-sci__operations .calcpro-sci__button--gray{padding-left:9px;padding-right:9px}
 .calcpro-sci__result{width:100%;margin:5px 0 9px}
-.calcpro-sci__result-bar{background:#508527;min-height:35px;display:flex;justify-content:space-between;align-items:center;padding:3px 6px;color:#fff;font-size:20px}
+.calcpro-sci__result-bar{background:#125217;min-height:35px;display:flex;justify-content:space-between;align-items:center;padding:3px 6px;color:#fff;font-size:20px}
 .calcpro-sci__save{border:0;background:transparent;color:#fff;font:11px/1 Arial,Helvetica,sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:0;padding:1px 2px;min-width:30px}
 .calcpro-sci__save-icon{font-size:15px;line-height:1.1}
 .calcpro-sci__save:hover{text-decoration:underline}
@@ -105,7 +105,7 @@
     <form id="calcpro-sci-convert-form" novalidate>
       <div class="calcpro-sci__panel calcpro-sci__convert-panel">
         <label for="calcpro-sci-convert-number" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">Number to convert</label>
-        <input class="calcpro-sci__input calcpro-sci__convert-input" id="calcpro-sci-convert-number" name="number" type="text" inputmode="decimal" spellcheck="false" autocomplete="off" value="1568938"/>
+        <input class="calcpro-sci__input calcpro-sci__convert-input" id="calcpro-sci-convert-number" name="number" type="text" inputmode="decimal" spellcheck="false" autocomplete="off" value="4564785"/>
         <div class="calcpro-sci__convert-actions">
           <button type="submit" class="calcpro-sci__button calcpro-sci__button--green calcpro-sci__button--convert">Convert <span class="calcpro-sci__button-arrow" aria-hidden="true"><img src="/assets/images/circule.svg" alt="" width="16" height="16" style="vertical-align:middle;"></span></button>
           <button type="button" class="calcpro-sci__button calcpro-sci__button--gray" id="calcpro-sci-convert-clear">Clear</button>
@@ -128,12 +128,12 @@
     <form id="calcpro-sci-calc-form" novalidate>
       <div class="calcpro-sci__panel calcpro-sci__calc-panel">
         <div class="calcpro-sci__operand">
-          <label class="calcpro-sci__operand-letter" for="calcpro-sci-x">X=</label><input class="calcpro-sci__input calcpro-sci__coefficient" id="calcpro-sci-x" name="x" value="1.23" type="text" inputmode="decimal" autocomplete="off" aria-label="X coefficient"/>
-          <span class="calcpro-sci__times" aria-hidden="true">×10</span><label for="calcpro-sci-xexp" class="calcpro-sci__operand-letter" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">X exponent</label><input class="calcpro-sci__input calcpro-sci__exponent" id="calcpro-sci-xexp" name="xexp" value="7" type="text" inputmode="numeric" autocomplete="off"/>
+          <label class="calcpro-sci__operand-letter" for="calcpro-sci-x">X=</label><input class="calcpro-sci__input calcpro-sci__coefficient" id="calcpro-sci-x" name="x" value="1.24" type="text" inputmode="decimal" autocomplete="off" aria-label="X coefficient"/>
+          <span class="calcpro-sci__times" aria-hidden="true">×10</span><label for="calcpro-sci-xexp" class="calcpro-sci__operand-letter" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">X exponent</label><input class="calcpro-sci__input calcpro-sci__exponent" id="calcpro-sci-xexp" name="xexp" value="6" type="text" inputmode="numeric" autocomplete="off"/>
         </div>
         <div class="calcpro-sci__operand">
           <label class="calcpro-sci__operand-letter" for="calcpro-sci-y">Y=</label><input class="calcpro-sci__input calcpro-sci__coefficient" id="calcpro-sci-y" name="y" value="3.45" type="text" inputmode="decimal" autocomplete="off" aria-label="Y coefficient"/>
-          <span class="calcpro-sci__times" aria-hidden="true">×10</span><label for="calcpro-sci-yexp" class="calcpro-sci__operand-letter" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">Y exponent</label><input class="calcpro-sci__input calcpro-sci__exponent" id="calcpro-sci-yexp" name="yexp" value="2" type="text" inputmode="numeric" autocomplete="off"/>
+          <span class="calcpro-sci__times" aria-hidden="true">×10</span><label for="calcpro-sci-yexp" class="calcpro-sci__operand-letter" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">Y exponent</label><input class="calcpro-sci__input calcpro-sci__exponent" id="calcpro-sci-yexp" name="yexp" value="3" type="text" inputmode="numeric" autocomplete="off"/>
         </div>
         <div class="calcpro-sci__precision"><label for="calcpro-sci-precision">Precision:</label><input class="calcpro-sci__input calcpro-sci__precision-input" id="calcpro-sci-precision" name="precision" type="text" inputmode="numeric" value="20" maxlength="3"/> <span>digits after the decimal place in the result</span></div>
         <p class="calcpro-sci__instruction">Click the buttons below to calculate</p>
@@ -425,6 +425,6 @@
 })();
 </script>
 <script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

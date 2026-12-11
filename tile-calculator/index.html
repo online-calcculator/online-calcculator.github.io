@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>Tile Calculator: Estimate Tiles, Grout Gaps, Boxes &amp; Cost</title><meta name="title" content="Tile Calculator: Estimate Tiles, Grout Gaps, Boxes &amp; Cost"><meta name="description" content="Estimate tile quantities from room dimensions or area, account for grout joints or overlap, and plan boxes, material cost, cuts, and waste."><link rel="canonical" href="https://smartcalculator.io/tile-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/tile-calculator/"><meta property="og:title" content="Tile Calculator: Estimate Tiles, Grout Gaps, Boxes &amp; Cost"><meta property="og:description" content="Estimate tile quantities from room dimensions or area, account for grout joints or overlap, and plan boxes, material cost, cuts, and waste."><meta property="og:site_name" content="Tile Calculator: Estimate Tiles, Grout Gaps, Boxes &amp; Cost"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/tile-calculator/"><meta name="twitter:title" content="Tile Calculator: Estimate Tiles, Grout Gaps, Boxes &amp; Cost"><meta name="twitter:description" content="Estimate tile quantities from room dimensions or area, account for grout joints or overlap, and plan boxes, material cost, cuts, and waste.">
@@ -42,7 +42,7 @@
 .calcpro-tile .calcpro-tile-solo-num{width:103px}
 .calcpro-tile .calcpro-tile-radio-group{display:flex;gap:11px;flex-wrap:wrap;align-items:center;margin:0 0 4px;min-height:22px}
 .calcpro-tile .calcpro-tile-radio-label{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;cursor:pointer}
-.calcpro-tile .calcpro-tile-radio-label input{width:17px;height:17px;accent-color:#336699;margin:0 2px 0 0}
+.calcpro-tile .calcpro-tile-radio-label input{width:17px;height:17px;accent-color:#125217;margin:0 2px 0 0}
 .calcpro-tile .calcpro-tile-panel{padding-top:1px}
 .calcpro-tile .calcpro-tile-area-row{display:flex;align-items:center;gap:5px;min-height:31px}
 .calcpro-tile .calcpro-tile-area-name{min-width:48px;text-align:right}
@@ -55,7 +55,7 @@
 .calcpro-tile .calcpro-tile-btn-calc{background:#125217;border:1px solid #125217;color:white;font-weight:700;padding:8px 13px;min-height:37px}
 .calcpro-tile .calcpro-tile-arrow{display:inline-block;border-radius:50%;background:#91bb7d;color:#fff;margin-left:8px;width:20px;height:20px;line-height:19px;text-align:center}
 .calcpro-tile .calcpro-tile-btn-clear{background:#aaa;border:1px solid #aaa;color:#fff;padding:8px 11px;min-height:40px;margin-left:4px}
-.calcpro-tile .calcpro-tile-btn-calc:hover{background:#366a18}
+.calcpro-tile .calcpro-tile-btn-calc:hover{background:#125217}
 .calcpro-tile .calcpro-tile-btn-clear:hover{background:#888}
 .calcpro-tile input:focus-visible,.calcpro-tile select:focus-visible,.calcpro-tile button:focus-visible{outline:2px solid #125217;outline-offset:-2px}
 .calcpro-tile .calcpro-tile-error{background:#fff0ec;border-left:4px solid #c13420;color:#8d2617;padding:9px 12px;margin:0 0 7px}
@@ -131,8 +131,8 @@
   <form id="calcpro-tile-form" autocomplete="off" novalidate>
     <div class="calcpro-tile-group calcpro-tile-blue">
       <div class="calcpro-tile-group-label">Tile Size:</div><div class="calcpro-tile-input-col">
-        <div class="calcpro-tile-mini-row"><label for="calcpro-tile-tile-length" class="calcpro-tile-mini-label">Length</label><input id="calcpro-tile-tile-length" class="calcpro-tile-num" type="number" inputmode="decimal" step="any" value="12"><select class="calcpro-tile-select" id="calcpro-tile-tile-length-unit" aria-label="Tile length unit"><option value="inch">inches</option><option value="foot">feet</option><option value="meter">meters</option><option value="cm" selected>cm</option><option value="mm">mm</option><option value="yard">yards</option></select></div>
-        <div class="calcpro-tile-mini-row"><label for="calcpro-tile-tile-width" class="calcpro-tile-mini-label">Width</label><input id="calcpro-tile-tile-width" class="calcpro-tile-num" type="number" inputmode="decimal" step="any" value="12"><select class="calcpro-tile-select" id="calcpro-tile-tile-width-unit" aria-label="Tile width unit"><option value="inch">inches</option><option value="foot">feet</option><option value="meter">meters</option><option value="cm" selected>cm</option><option value="mm">mm</option><option value="yard">yards</option></select></div>
+        <div class="calcpro-tile-mini-row"><label for="calcpro-tile-tile-length" class="calcpro-tile-mini-label">Length</label><input id="calcpro-tile-tile-length" class="calcpro-tile-num" type="number" inputmode="decimal" step="any" value="14"><select class="calcpro-tile-select" id="calcpro-tile-tile-length-unit" aria-label="Tile length unit"><option value="inch">inches</option><option value="foot">feet</option><option value="meter">meters</option><option value="cm" selected>cm</option><option value="mm">mm</option><option value="yard">yards</option></select></div>
+        <div class="calcpro-tile-mini-row"><label for="calcpro-tile-tile-width" class="calcpro-tile-mini-label">Width</label><input id="calcpro-tile-tile-width" class="calcpro-tile-num" type="number" inputmode="decimal" step="any" value="14"><select class="calcpro-tile-select" id="calcpro-tile-tile-width-unit" aria-label="Tile width unit"><option value="inch">inches</option><option value="foot">feet</option><option value="meter">meters</option><option value="cm" selected>cm</option><option value="mm">mm</option><option value="yard">yards</option></select></div>
       </div>
     </div>
     <div class="calcpro-tile-group calcpro-tile-green">
@@ -142,8 +142,8 @@
           <label class="calcpro-tile-radio-label" for="calcpro-tile-mode-area"><input type="radio" id="calcpro-tile-mode-area" name="calcpro-tile-area-mode" value="a">Use Total Area</label>
         </div>
         <div class="calcpro-tile-panel" id="calcpro-tile-dimensions-panel">
-          <div class="calcpro-tile-area-row"><label class="calcpro-tile-area-name" for="calcpro-tile-area-length">Length</label><input class="calcpro-tile-num" id="calcpro-tile-area-length" type="number" inputmode="decimal" step="any" value="20"><select class="calcpro-tile-select" id="calcpro-tile-area-length-unit" aria-label="Area length unit"><option value="foot">feet</option><option value="meter" selected>meters</option><option value="inch">inches</option><option value="cm">cm</option><option value="mm">mm</option><option value="yard">yards</option></select></div>
-          <div class="calcpro-tile-area-row"><label class="calcpro-tile-area-name" for="calcpro-tile-area-width">Width</label><input class="calcpro-tile-num" id="calcpro-tile-area-width" type="number" inputmode="decimal" step="any" value="15"><select class="calcpro-tile-select" id="calcpro-tile-area-width-unit" aria-label="Area width unit"><option value="foot">feet</option><option value="meter" selected>meters</option><option value="inch">inches</option><option value="cm">cm</option><option value="mm">mm</option><option value="yard">yards</option></select></div>
+          <div class="calcpro-tile-area-row"><label class="calcpro-tile-area-name" for="calcpro-tile-area-length">Length</label><input class="calcpro-tile-num" id="calcpro-tile-area-length" type="number" inputmode="decimal" step="any" value="30"><select class="calcpro-tile-select" id="calcpro-tile-area-length-unit" aria-label="Area length unit"><option value="foot">feet</option><option value="meter" selected>meters</option><option value="inch">inches</option><option value="cm">cm</option><option value="mm">mm</option><option value="yard">yards</option></select></div>
+          <div class="calcpro-tile-area-row"><label class="calcpro-tile-area-name" for="calcpro-tile-area-width">Width</label><input class="calcpro-tile-num" id="calcpro-tile-area-width" type="number" inputmode="decimal" step="any" value="20"><select class="calcpro-tile-select" id="calcpro-tile-area-width-unit" aria-label="Area width unit"><option value="foot">feet</option><option value="meter" selected>meters</option><option value="inch">inches</option><option value="cm">cm</option><option value="mm">mm</option><option value="yard">yards</option></select></div>
         </div>
         <div class="calcpro-tile-panel" id="calcpro-tile-total-area-panel" hidden><div class="calcpro-tile-area-row"><label class="calcpro-tile-area-name" for="calcpro-tile-total-area" style="min-width:75px">Total Area</label><input class="calcpro-tile-num" id="calcpro-tile-total-area" type="number" inputmode="decimal" step="any" value=""><select class="calcpro-tile-select" id="calcpro-tile-total-area-unit" aria-label="Total area unit" style="width:138px"><option value="foot">square feet</option><option value="meter" selected>square meters</option><option value="yard">square yards</option><option value="inch">square inches</option><option value="cm">square centimeters</option></select></div></div>
       </div>
@@ -152,7 +152,7 @@
       <label class="calcpro-tile-group-label" for="calcpro-tile-gap">Gap Size:</label><div class="calcpro-tile-solo-row"><input class="calcpro-tile-num calcpro-tile-solo-num" id="calcpro-tile-gap" type="number" inputmode="decimal" step="any" value="0.25"><select class="calcpro-tile-select" id="calcpro-tile-gap-unit" aria-label="Gap unit"><option value="inch">inches</option><option value="cm" selected>cm</option><option value="mm">mm</option><option value="foot">feet</option><option value="meter">meters</option><option value="yard">yards</option></select><span class="calcpro-tile-explain">tile grout spacing, use negative value for overlaps.</span></div>
     </div>
     <div class="calcpro-tile-group calcpro-tile-green">
-      <label class="calcpro-tile-group-label" for="calcpro-tile-box">Box Size (optional):</label><div class="calcpro-tile-solo-row"><input class="calcpro-tile-num calcpro-tile-solo-num" id="calcpro-tile-box" type="number" inputmode="numeric" step="1" min="1" value="12"><span>tiles per box</span></div>
+      <label class="calcpro-tile-group-label" for="calcpro-tile-box">Box Size (optional):</label><div class="calcpro-tile-solo-row"><input class="calcpro-tile-num calcpro-tile-solo-num" id="calcpro-tile-box" type="number" inputmode="numeric" step="1" min="1" value="14"><span>tiles per box</span></div>
     </div>
     <div class="calcpro-tile-group calcpro-tile-blue">
       <label class="calcpro-tile-group-label" for="calcpro-tile-price">Price (optional):</label><div class="calcpro-tile-solo-row"><span class="calcpro-tile-currency-input"><span aria-hidden="true">$</span><input id="calcpro-tile-price" type="number" inputmode="decimal" step="any" min="0" aria-label="Price in dollars, optional"></span><select class="calcpro-tile-select calcpro-tile-price-select" id="calcpro-tile-price-unit" aria-label="Price unit"><option value="tile">per tile</option><option value="box">per box</option><option value="foot">per square foot</option><option value="inch">per square inch</option><option value="yard">per square yard</option><option value="meter">per square meter</option><option value="cm">per square cm</option></select></div>
@@ -305,6 +305,6 @@
   updateAreaMode();
 })();
 </script><script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

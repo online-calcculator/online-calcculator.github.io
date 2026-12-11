@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>Student Loan Calculator: Monthly Payments, Payoff &amp; College Loan Projection</title><meta name="title" content="Student Loan Calculator: Monthly Payments, Payoff &amp; College Loan Projection"><meta name="description" content="Estimate student loan payments, payoff time, interest savings from extra payments, and balances after graduation. Compare loan types and repayment choices."><link rel="canonical" href="https://smartcalculator.io/student-loan-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/student-loan-calculator/"><meta property="og:title" content="Student Loan Calculator: Monthly Payments, Payoff &amp; College Loan Projection"><meta property="og:description" content="Estimate student loan payments, payoff time, interest savings from extra payments, and balances after graduation. Compare loan types and repayment choices."><meta property="og:site_name" content="Student Loan Calculator: Monthly Payments, Payoff &amp; College Loan Projection"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/student-loan-calculator/"><meta name="twitter:title" content="Student Loan Calculator: Monthly Payments, Payoff &amp; College Loan Projection"><meta name="twitter:description" content="Estimate student loan payments, payoff time, interest savings from extra payments, and balances after graduation. Compare loan types and repayment choices.">
@@ -35,10 +35,10 @@
 #calcpro-student-loan-root .calcpro-student-loan-radios{border:0;margin:9px 0 6px;padding:0;min-width:0}
 #calcpro-student-loan-root .calcpro-student-loan-radios legend{font-size:16px;font-weight:700;padding:0;margin-bottom:5px}
 #calcpro-student-loan-root .calcpro-student-loan-option{display:flex;align-items:center;gap:6px;margin:5px 0;font-size:16px;cursor:pointer}
-#calcpro-student-loan-root .calcpro-student-loan-option input{accent-color:#2f74b4;margin:0;flex-shrink:0}
+#calcpro-student-loan-root .calcpro-student-loan-option input{accent-color:#125217;margin:0;flex-shrink:0}
 #calcpro-student-loan-root .calcpro-student-loan-extra{margin:5px 0 8px 21px;padding:7px 7px 2px 9px;border-left:2px solid #b4c5d4}
 #calcpro-student-loan-root .calcpro-student-loan-extra .calcpro-student-loan-row{grid-template-columns:minmax(0,1fr) 74px;gap:5px;font-size:16px}
-#calcpro-student-loan-root .calcpro-student-loan-extra .calcpro-student-loan-field input{font-size:13px;padding:4px 4px}
+#calcpro-student-loan-root .calcpro-student-loan-extra .calcpro-student-loan-field input{font-size:16px;padding:4px 4px}
 #calcpro-student-loan-root .calcpro-student-loan-extra[hidden]{display:none}
 #calcpro-student-loan-root .calcpro-student-loan-actions{display:flex;gap:8px;justify-content:center;margin-top:13px}
 #calcpro-student-loan-root .calcpro-student-loan-button{min-height:40px;padding:6px 15px;border:0;border-radius:2px;font-size:18px;font-weight:700;cursor:pointer}
@@ -96,9 +96,9 @@
     <p class="calcpro-student-loan-description">Enter any three values and leave the fourth blank to calculate the missing loan amount, repayment term, interest rate, or monthly payment.</p>
     <div class="calcpro-student-loan-columns">
       <form class="calcpro-student-loan-form" id="calcpro-student-loan-simple-form" novalidate>
-        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-s-balance">Loan Balance</label><span class="calcpro-student-loan-field calcpro-student-loan-no-unit"><input id="calcpro-student-loan-s-balance" inputmode="decimal" autocomplete="off" value="30,000" aria-label="Loan balance in dollars" /></span></div>
-        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-s-term">Remaining Term</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-s-term" inputmode="decimal" value="10" aria-label="Remaining term in years" /><span class="calcpro-student-loan-unit">years</span></span></div>
-        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-s-rate">Interest Rate</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-s-rate" inputmode="decimal" value="6.8" aria-label="Annual interest rate percent" /><span class="calcpro-student-loan-unit">%</span></span></div>
+        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-s-balance">Loan Balance</label><span class="calcpro-student-loan-field calcpro-student-loan-no-unit"><input id="calcpro-student-loan-s-balance" inputmode="decimal" autocomplete="off" value="45,000" aria-label="Loan balance in dollars" /></span></div>
+        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-s-term">Remaining Term</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-s-term" inputmode="decimal" value="15" aria-label="Remaining term in years" /><span class="calcpro-student-loan-unit">years</span></span></div>
+        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-s-rate">Interest Rate</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-s-rate" inputmode="decimal" value="7.8" aria-label="Annual interest rate percent" /><span class="calcpro-student-loan-unit">%</span></span></div>
         <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-s-payment">Monthly Payment</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-s-payment" inputmode="decimal" value="" aria-label="Monthly payment in dollars" /><span class="calcpro-student-loan-unit">/month</span></span></div>
         <p class="calcpro-student-loan-inline-tip">Leave exactly one field empty.</p>
         <div class="calcpro-student-loan-actions"><button type="submit" class="calcpro-student-loan-button calcpro-student-loan-calculate">Calculate</button><button type="button" class="calcpro-student-loan-button calcpro-student-loan-clear" id="calcpro-student-loan-simple-clear">Clear</button></div>
@@ -117,14 +117,14 @@
     <p class="calcpro-student-loan-description">Compare standard payments with an early payoff or extra monthly, yearly, and one-time payments to see how much interest and time you could save.</p>
     <div class="calcpro-student-loan-columns">
       <form class="calcpro-student-loan-form" id="calcpro-student-loan-repayment-form" novalidate>
-        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-r-balance">Loan Balance</label><span class="calcpro-student-loan-field calcpro-student-loan-no-unit"><input id="calcpro-student-loan-r-balance" inputmode="decimal" value="30,000" /></span></div>
-        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-r-payment">Monthly Payment</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-r-payment" inputmode="decimal" value="350" /><span class="calcpro-student-loan-unit">/month</span></span></div>
-        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-r-rate">Interest Rate</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-r-rate" inputmode="decimal" value="6.8" /><span class="calcpro-student-loan-unit">%</span></span></div>
+        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-r-balance">Loan Balance</label><span class="calcpro-student-loan-field calcpro-student-loan-no-unit"><input id="calcpro-student-loan-r-balance" inputmode="decimal" value="45,000" /></span></div>
+        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-r-payment">Monthly Payment</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-r-payment" inputmode="decimal" value="450" /><span class="calcpro-student-loan-unit">/month</span></span></div>
+        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-r-rate">Interest Rate</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-r-rate" inputmode="decimal" value="5.8" /><span class="calcpro-student-loan-unit">%</span></span></div>
         <fieldset class="calcpro-student-loan-radios"><legend>Repayment Options:</legend>
           <label class="calcpro-student-loan-option"><input type="radio" name="calcpro-student-loan-r-option" value="together" />Payoff altogether</label>
           <label class="calcpro-student-loan-option"><input type="radio" name="calcpro-student-loan-r-option" value="extra" checked />Repayment with extra payments</label>
           <div class="calcpro-student-loan-extra" id="calcpro-student-loan-r-extra">
-            <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-r-monthly">Extra per month ($)</label><span class="calcpro-student-loan-field calcpro-student-loan-no-unit"><input id="calcpro-student-loan-r-monthly" inputmode="decimal" value="150" /></span></div>
+            <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-r-monthly">Extra per month ($)</label><span class="calcpro-student-loan-field calcpro-student-loan-no-unit"><input id="calcpro-student-loan-r-monthly" inputmode="decimal" value="175" /></span></div>
             <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-r-yearly">Extra per year ($)</label><span class="calcpro-student-loan-field calcpro-student-loan-no-unit"><input id="calcpro-student-loan-r-yearly" inputmode="decimal" value="0" /></span></div>
             <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-r-onetime">One-time extra ($)</label><span class="calcpro-student-loan-field calcpro-student-loan-no-unit"><input id="calcpro-student-loan-r-onetime" inputmode="decimal" value="0" /></span></div>
           </div>
@@ -149,12 +149,12 @@
     <p class="calcpro-student-loan-description">Estimate total borrowing, the balance at graduation, interest added during a grace period, and the monthly payment once repayment begins.</p>
     <div class="calcpro-student-loan-columns">
       <form class="calcpro-student-loan-form" id="calcpro-student-loan-projection-form" novalidate>
-        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-p-graduate">To Graduate In</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-p-graduate" inputmode="decimal" value="2" /><span class="calcpro-student-loan-unit">years</span></span></div>
-        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-p-yearloan">Estimated Loan Amount</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-p-yearloan" inputmode="decimal" value="10,000" /><span class="calcpro-student-loan-unit">/year</span></span></div>
-        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-p-current">Current Balance</label><span class="calcpro-student-loan-field calcpro-student-loan-no-unit"><input id="calcpro-student-loan-p-current" inputmode="decimal" value="20,000" /></span></div>
-        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-p-term">Loan Term</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-p-term" inputmode="decimal" value="10" /><span class="calcpro-student-loan-unit">years</span></span></div>
-        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-p-grace">Grace Period</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-p-grace" inputmode="decimal" value="6" /><span class="calcpro-student-loan-unit">months</span></span></div>
-        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-p-rate">Interest Rate</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-p-rate" inputmode="decimal" value="6.8" /><span class="calcpro-student-loan-unit">%</span></span></div>
+        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-p-graduate">To Graduate In</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-p-graduate" inputmode="decimal" value="3" /><span class="calcpro-student-loan-unit">years</span></span></div>
+        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-p-yearloan">Estimated Loan Amount</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-p-yearloan" inputmode="decimal" value="15,000" /><span class="calcpro-student-loan-unit">/year</span></span></div>
+        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-p-current">Current Balance</label><span class="calcpro-student-loan-field calcpro-student-loan-no-unit"><input id="calcpro-student-loan-p-current" inputmode="decimal" value="25,000" /></span></div>
+        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-p-term">Loan Term</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-p-term" inputmode="decimal" value="12" /><span class="calcpro-student-loan-unit">years</span></span></div>
+        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-p-grace">Grace Period</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-p-grace" inputmode="decimal" value="7" /><span class="calcpro-student-loan-unit">months</span></span></div>
+        <div class="calcpro-student-loan-row"><label for="calcpro-student-loan-p-rate">Interest Rate</label><span class="calcpro-student-loan-field"><input id="calcpro-student-loan-p-rate" inputmode="decimal" value="7.8" /><span class="calcpro-student-loan-unit">%</span></span></div>
         <fieldset class="calcpro-student-loan-radios"><legend>Do you pay interest during school years?</legend>
           <label class="calcpro-student-loan-option" style="display:inline-flex;margin-right:22px"><input name="calcpro-student-loan-p-interest" type="radio" value="yes" />Yes</label>
           <label class="calcpro-student-loan-option" style="display:inline-flex"><input name="calcpro-student-loan-p-interest" type="radio" value="no" checked />No</label>
@@ -268,6 +268,6 @@
 })();
 </script>
 <script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>Standard Deviation Calculator: Population, Sample, Variance &amp; Examples</title><meta name="title" content="Standard Deviation Calculator: Population, Sample, Variance &amp; Examples"><meta name="description" content="Calculate population or sample standard deviation, variance, mean, and sum. Learn the formulas, see worked steps, and interpret error estimates."><link rel="canonical" href="https://smartcalculator.io/standard-deviation-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/standard-deviation-calculator/"><meta property="og:title" content="Standard Deviation Calculator: Population, Sample, Variance &amp; Examples"><meta property="og:description" content="Calculate population or sample standard deviation, variance, mean, and sum. Learn the formulas, see worked steps, and interpret error estimates."><meta property="og:site_name" content="Standard Deviation Calculator: Population, Sample, Variance &amp; Examples"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/standard-deviation-calculator/"><meta name="twitter:title" content="Standard Deviation Calculator: Population, Sample, Variance &amp; Examples"><meta name="twitter:description" content="Calculate population or sample standard deviation, variance, mean, and sum. Learn the formulas, see worked steps, and interpret error estimates.">
@@ -27,7 +27,7 @@
 .calcpro-sd .calcpro-sd-input:focus-visible{outline:2px solid #125217;outline-offset:-2px}
 .calcpro-sd .calcpro-sd-choice-row{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:7px;margin:6px 0 0;color:#0e0e0e}
 .calcpro-sd .calcpro-sd-choice-row label{display:inline-flex;align-items:center;gap:5px;cursor:pointer;white-space:nowrap}
-.calcpro-sd .calcpro-sd-choice-row input{width:17px;height:17px;margin:0;accent-color:#3474ae;cursor:pointer}
+.calcpro-sd .calcpro-sd-choice-row input{width:17px;height:17px;margin:0;accent-color:#125217;cursor:pointer}
 .calcpro-sd .calcpro-sd-help{display:inline-block;position:relative;vertical-align:middle}
 .calcpro-sd .calcpro-sd-help summary{display:grid;place-items:center;cursor:pointer;width:17px;height:17px;line-height:17px;border:1px solid #9da3a8;border-radius:50%;font-size:11px;font-weight:700;color:#777;background:#fafafa;list-style:none}
 .calcpro-sd .calcpro-sd-help summary::-webkit-details-marker{display:none}
@@ -35,14 +35,14 @@
 .calcpro-sd .calcpro-sd-helptext{z-index:10;position:absolute;top:25px;right:-6px;display:block;background:#fff;color:#242424;border:1px solid #aebdc9;box-shadow:0 5px 15px #0002;border-radius:5px;padding:10px;width:min(300px,80vw);font-size:12px;line-height:1.5;text-align:left}
 .calcpro-sd .calcpro-sd-actions{display:flex;align-items:center;justify-content:center;gap:5px;flex-wrap:wrap;margin-top:20px}
 .calcpro-sd .calcpro-sd-button{font:700 18px Arial,Helvetica,sans-serif;border:0;padding:11px 15px;min-height:39px;cursor:pointer}
-.calcpro-sd .calcpro-sd-calculate{background:#478322;color:#fff;display:inline-flex;align-items:center;gap:1px}
-.calcpro-sd .calcpro-sd-calculate:hover{background:#376d1a}
+.calcpro-sd .calcpro-sd-calculate{background:#125217;color:#fff;display:inline-flex;align-items:center;gap:1px}
+.calcpro-sd .calcpro-sd-calculate:hover{background:#125217}
 .calcpro-sd .calcpro-sd-play{width:20px;height:20px;display:grid;place-items:center;background:#ffffff53;border-radius:50%;font-size:14px}
 .calcpro-sd .calcpro-sd-clear{background:#adadad;color:#fff;font-weight:400;padding:11px 12px}
 .calcpro-sd .calcpro-sd-clear:hover{background:#888}
 .calcpro-sd .calcpro-sd-error{margin:0 auto 10px;width:min(100%,600px);border:1px solid #d48b8b;background:#fff4f4;color:#8e1a1a;padding:10px 13px;border-radius:3px;text-align:left;font-size:14px}
 .calcpro-sd .calcpro-sd-results{width:100%;max-width:100%;margin:0 0 20px;color:#151515;font-size:14px;text-align:left}
-.calcpro-sd .calcpro-sd-result-title{background:#48852c;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:4px 9px;font-size:22px;line-height:1.5}
+.calcpro-sd .calcpro-sd-result-title{background:#125217;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:4px 9px;font-size:22px;line-height:1.5}
 .calcpro-sd .calcpro-sd-print{appearance:none;background:transparent;border:1px solid #ffffff70;border-radius:3px;color:#fff;font-size:12px;font-weight:600;cursor:pointer;padding:3px 7px}
 .calcpro-sd .calcpro-sd-print:hover{background:#ffffff22}
 .calcpro-sd .calcpro-sd-primary{margin:15px 0 13px;color:#131313;font-size:16px;overflow-wrap:anywhere}
@@ -105,7 +105,7 @@
   <div class="calcpro-sd-error" id="calcpro-sd-error" role="alert" hidden></div>
   <form class="calcpro-sd-form" id="calcpro-sd-form" novalidate>
     <label class="calcpro-sd-label" for="calcpro-sd-numbers">Numbers separated by commas</label>
-    <textarea class="calcpro-sd-input" id="calcpro-sd-numbers" rows="3" aria-label="Numbers separated by commas, spaces, or new lines" spellcheck="false" autocomplete="off">10, 12, 23, 23, 16, 23, 21, 16</textarea>
+    <textarea class="calcpro-sd-input" id="calcpro-sd-numbers" rows="3" aria-label="Numbers separated by commas, spaces, or new lines" spellcheck="false" autocomplete="off">34, 56, 35, 23, 34, 16, 20, 12</textarea>
     <div class="calcpro-sd-choice-row"><span>It is a</span>
       <label><input type="radio" name="calcpro-sd-kind" value="population" checked>Population</label>
       <label><input type="radio" name="calcpro-sd-kind" value="sample">Sample</label>
@@ -294,6 +294,6 @@
   });
   root.querySelector('#calcpro-sd-print').addEventListener('click',()=>window.print());
 })();</script><script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>

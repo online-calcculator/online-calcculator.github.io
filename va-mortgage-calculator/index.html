@@ -11,7 +11,7 @@
   <meta name="author" content="Commingsoon">
   <meta name="publisher" content="Commingsoon">
   <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207-7" crossorigin="anonymous" data-n-g="">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
   <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
   <title>VA Mortgage Calculator: Payment, Funding Fee &amp; Total Cost</title><meta name="title" content="VA Mortgage Calculator: Payment, Funding Fee &amp; Total Cost"><meta name="description" content="Estimate a VA home loan payment, funding fee, total interest, taxes, insurance, and payoff schedule. Compare down payments and extra payments."><link rel="canonical" href="https://smartcalculator.io/va-mortgage-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/va-mortgage-calculator/"><meta property="og:title" content="VA Mortgage Calculator: Payment, Funding Fee &amp; Total Cost"><meta property="og:description" content="Estimate a VA home loan payment, funding fee, total interest, taxes, insurance, and payoff schedule. Compare down payments and extra payments."><meta property="og:site_name" content="VA Mortgage Calculator: Payment, Funding Fee &amp; Total Cost"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/va-mortgage-calculator/"><meta name="twitter:title" content="VA Mortgage Calculator: Payment, Funding Fee &amp; Total Cost"><meta name="twitter:description" content="Estimate a VA home loan payment, funding fee, total interest, taxes, insurance, and payoff schedule. Compare down payments and extra payments.">
@@ -51,7 +51,7 @@
 .calcpro-va-radio-stack{display:flex;flex-direction:column;gap:3px;clear:both;padding-left:7px}
 .calcpro-va-radio-row{display:flex;gap:18px;clear:both;padding-left:7px}
 .calcpro-va-radio{display:inline-flex;align-items:center;gap:4px;font-size:16px;line-height:1.2;cursor:pointer}
-.calcpro-va-radio input,.calcpro-va-checkbox input{width:14px;height:14px;margin:0;accent-color:#2064a1}
+.calcpro-va-radio input,.calcpro-va-checkbox input{width:14px;height:14px;margin:0;accent-color:#125217}
 .calcpro-va-hint{clear:both;margin:5px 0 0 7px;color:#4e6070;font-size:13px;line-height:1.35}
 .calcpro-va-toggle{display:block;margin:12px auto 8px;background:transparent;border:none;padding:4px;color:#125217;text-decoration:underline;font-weight:700}
 .calcpro-va-more{margin:4px 0 8px;padding:8px 5px;border:1px solid #cbd3d8;background:#f8f9fa}
@@ -154,13 +154,13 @@
       <form id="calcpro-va-form" class="calcpro-va-form" novalidate>
         <div class="calcpro-va-fields calcpro-va-primary-fields">
           <label for="calcpro-va-home-price">Home Price</label>
-          <div class="calcpro-va-control calcpro-va-home-price-control"><span class="calcpro-va-currency">$</span><input id="calcpro-va-home-price" name="home-price" type="text" inputmode="decimal" value="500,000" autocomplete="off" class="calcpro-va-number" aria-label="home price"></div>
+          <div class="calcpro-va-control calcpro-va-home-price-control"><span class="calcpro-va-currency">$</span><input id="calcpro-va-home-price" name="home-price" type="text" inputmode="decimal" value="650,000" autocomplete="off" class="calcpro-va-number" aria-label="home price"></div>
           <label for="calcpro-va-down-payment">Down Payment</label>
           <div class="calcpro-va-control calcpro-va-with-select"><span class="calcpro-va-down-input"><input id="calcpro-va-down-payment" name="down-payment" type="text" inputmode="decimal" value="0" autocomplete="off" class="calcpro-va-number" aria-label="down payment"><span class="calcpro-va-down-suffix" id="calcpro-va-down-suffix">%</span></span><select id="calcpro-va-down-unit" name="down-unit" aria-label="Down payment unit"><option value="pct" selected>%</option><option value="usd">$</option></select></div>
           <label for="calcpro-va-loan-term">Loan Term</label>
-          <div class="calcpro-va-control"><input id="calcpro-va-loan-term" name="loan-term" type="text" inputmode="decimal" value="30" autocomplete="off" class="calcpro-va-number" aria-label="loan term"><span class="calcpro-va-suffix">years</span></div>
+          <div class="calcpro-va-control"><input id="calcpro-va-loan-term" name="loan-term" type="text" inputmode="decimal" value="20" autocomplete="off" class="calcpro-va-number" aria-label="loan term"><span class="calcpro-va-suffix">years</span></div>
           <label for="calcpro-va-interest-rate">Interest Rate</label>
-          <div class="calcpro-va-control"><input id="calcpro-va-interest-rate" name="interest-rate" type="text" inputmode="decimal" value="7.085" autocomplete="off" class="calcpro-va-number" aria-label="interest rate"><span class="calcpro-va-suffix">%</span></div>
+          <div class="calcpro-va-control"><input id="calcpro-va-interest-rate" name="interest-rate" type="text" inputmode="decimal" value="6.085" autocomplete="off" class="calcpro-va-number" aria-label="interest rate"><span class="calcpro-va-suffix">%</span></div>
         </div>
         <fieldset class="calcpro-va-fieldset"><legend>VA Eligibility</legend>
           <div class="calcpro-va-radio-stack"><label class="calcpro-va-radio"><input type="radio" name="eligibility" value="veteran" checked> <span>Active / Veteran</span></label><label class="calcpro-va-radio"><input type="radio" name="eligibility" value="reserve"> <span>Reservist / National Guard</span></label><label class="calcpro-va-radio"><input type="radio" name="eligibility" value="spouse"> <span>Surviving Spouse</span></label></div>
@@ -608,6 +608,6 @@
     annualRows:latest.calc.annual.length,monthlyRows:latest.calc.monthly.length}:null;
 })();
 </script><script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
   <script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
 </body></html>
