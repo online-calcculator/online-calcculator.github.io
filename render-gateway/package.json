@@ -1,0 +1,12 @@
+{
+  "name": "snagbox-render-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CORS-enabled, credential-hiding gateway for Snagbox on Render",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
