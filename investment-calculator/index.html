@@ -1,29 +1,362 @@
 <!DOCTYPE html>
 <html lang="en-US">
 <head>
-<meta charset="utf-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="content-language" content="en">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
-  <link rel="icon" type="image/png" sizes="194x194" href="/favicon.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
-  <meta name="author" content="Commingsoon">
-  <meta name="publisher" content="Commingsoon">
-  <meta name="robots" content="noindex, nofollow, max-image-preview:large">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261117-2" crossorigin="anonymous" data-n-g="">
-  <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1" crossorigin="anonymous" data-n-g="">
-  <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1" crossorigin="anonymous" data-n-g=""> 
-  <!--ogtags-->
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://smartcalculator.io/investment-calculator/#webpage","url":"https://smartcalculator.io/investment-calculator/","name":"Investment Calculator","breadcrumb":{"@id":"https://smartcalculator.io/investment-calculator/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://smartcalculator.io/investment-calculator/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://smartcalculator.io/"},{"@type":"ListItem","position":2,"name":"Financial Calculators","item":"https://smartcalculator.io/financial-calculator/"},{"@type":"ListItem","position":3,"name":"Investment Calculator","item":"https://smartcalculator.io/investment-calculator/"}]}]}</script>
-  <!--style-->
-</head>
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261211-1">
+  <link rel="stylesheet" href="/assets/css/doc_style.css?v=20261117-1">
+  <link rel="stylesheet" href="/assets/css/side_style.css?v=20261208-1">
+  <title>Investment Calculator: Growth, Contributions, Return and Goal Planning</title><meta name="title" content="Investment Calculator: Growth, Contributions, Return and Goal Planning"><meta name="description" content="Estimate investment growth or solve for contributions, starting balance, return rate, or time. Learn to read schedules and account for risk, fees, and inflation."><link rel="canonical" href="https://smartcalculator.io/investment-calculator/"><meta property="og:type" content="website"><meta property="og:url" content="https://smartcalculator.io/investment-calculator/"><meta property="og:title" content="Investment Calculator: Growth, Contributions, Return and Goal Planning"><meta property="og:description" content="Estimate investment growth or solve for contributions, starting balance, return rate, or time. Learn to read schedules and account for risk, fees, and inflation."><meta property="og:site_name" content="Investment Calculator: Growth, Contributions, Return and Goal Planning"><meta name="twitter:card" content="summary"><meta name="twitter:url" content="https://smartcalculator.io/investment-calculator/"><meta name="twitter:title" content="Investment Calculator: Growth, Contributions, Return and Goal Planning"><meta name="twitter:description" content="Estimate investment growth or solve for contributions, starting balance, return rate, or time. Learn to read schedules and account for risk, fees, and inflation.">
 
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://smartcalculator.io/investment-calculator/","url":"https://smartcalculator.io/investment-calculator/","name":"Investment Calculator"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://smartcalculator.io/"},{"@type":"ListItem","position":2,"name":"Financial Calculators","item":"https://smartcalculator.io/financial-calculator/"},{"@type":"ListItem","position":3,"name":"Investment Calculator","item":"https://smartcalculator.io/investment-calculator/"}]}]}</script>
+  <style>
+    .calcpro-investment{width:100%;max-width:728px;font:16px Arial,Helvetica,sans-serif;color:#111}
+    .calcpro-investment *{box-sizing:border-box}
+    .calcpro-investment button,.calcpro-investment input,.calcpro-investment select{font:inherit}
+    .calcpro-investment-top{display:grid;grid-template-columns:326px minmax(0,1fr);gap:22px;align-items:start;background:#eee;border:1px solid #c3c3c3;padding:3px}
+    .calcpro-investment-mode-tabs{display:flex;overflow-x:auto;margin:0 0 -1px;gap:3px;scrollbar-width:thin}
+    .calcpro-investment-mode-tab{flex:1 0 auto;min-height:37px;padding:7px 9px;border:0;border-right:2px solid #fff;background:#125217;color:#fff;font-size:16px!important;font-weight:700;white-space:nowrap;cursor:pointer;border-bottom:0}
+    .calcpro-investment-mode-tab[aria-selected="true"]{background:#eee;color:#111;border:1px solid #c3c3c3;border-bottom:0}
+    .calcpro-investment-mode-tab:focus-visible{outline:2px solid #125217;outline-offset:-3px}
+    .calcpro-investment-form{padding:10px 10px 12px}
+    .calcpro-investment-fields{display:grid;grid-template-columns:1fr;gap:6px}
+    .calcpro-investment-input-row{display:grid;grid-template-columns:minmax(140px,1fr) 155px;gap:8px;align-items:center}
+    .calcpro-investment-input-row[hidden]{display:none}
+    .calcpro-investment-input-row label{font-size:16px;line-height:1.25}
+    .calcpro-investment-control{position:relative;min-width:0}
+    .calcpro-investment-control input,.calcpro-investment-control select{width:100%;height:31px;border:1px solid #125217;border-radius:2px;background:#fff;box-shadow:1px 1px 2px #666;padding:3px 6px;color:#111}
+    .calcpro-investment-control input:focus,.calcpro-investment-control select:focus{outline:2px solid #125217;outline-offset:-2px}
+    .calcpro-investment-unit-input{padding-right:27px!important}
+    .calcpro-investment-unit{position:absolute;right:7px;top:50%;transform:translateY(-50%);color:#555;font-size:14px;pointer-events:none}
+    .calcpro-investment-period{display:flex;align-items:center;justify-content:flex-start;gap:15px;margin:2px 0 3px;font-size:14px}
+    .calcpro-investment-period label{display:inline-flex;align-items:center;gap:4px;cursor:pointer}
+    .calcpro-investment-period input{accent-color:#125217;width:15px;height:15px;margin:0}
+    .calcpro-investment-timing-label{text-align:center;margin-top:4px}
+    .calcpro-investment-timing{display:flex;align-items:center;justify-content:center;gap:12px}
+    .calcpro-investment-timing label{display:inline-flex;align-items:center;gap:4px;cursor:pointer;font-size:14px}
+    .calcpro-investment-timing input{accent-color:#125217;width:15px;height:15px;margin:0}
+    .calcpro-investment-actions{display:flex;justify-content:center;gap:5px;margin-top:10px}
+    .calcpro-investment-actions button{border:0;min-height:39px;padding:8px 13px;color:#fff;cursor:pointer;font-size:19px}
+    .calcpro-investment-calculate{background:#125217!important;font-weight:700}
+    .calcpro-investment-calculate span{display:inline-block;margin-left:8px;color:#fff}
+    .calcpro-investment-clear{background:#aaa!important}
+    .calcpro-investment-error{margin:5px 0 0;color:#9b1717;font-size:13px}
+    .calcpro-investment-results{min-width:0}
+    .calcpro-investment-results h2{display:flex;justify-content:space-between;align-items:center;margin:0 0 7px;padding:6px 8px;background:#125217;color:#fff;font-size:21px;font-weight:400;min-height:38px}
+    .calcpro-investment-table{width:100%;border-collapse:collapse;font-size:16px}
+    .calcpro-investment-table td{padding:4px 3px;border-bottom:1px solid #eee}
+    .calcpro-investment-table td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+    .calcpro-investment-goal{margin:0;text-align:center;font-size:13px;font-weight:700;color:#125217}
+    .calcpro-investment-donut-wrap{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;min-height:145px;margin-top:7px}
+    .calcpro-investment-donut{width:132px;height:132px;flex:none}
+    .calcpro-investment-donut-tooltip{position:absolute;z-index:2;max-width:210px;padding:5px 8px;border-radius:4px;color:#fff;font-size:12px;line-height:1.25;box-shadow:0 2px 6px #0004;pointer-events:none}
+    .calcpro-investment-donut-tooltip[hidden]{display:none}
+    .calcpro-investment-donut-tooltip strong,.calcpro-investment-donut-tooltip span{display:block}
+    .calcpro-investment-legend{display:grid;gap:5px;font-size:14px}
+    .calcpro-investment-legend-row{display:flex;align-items:center;gap:7px}
+    .calcpro-investment-swatch{width:16px;height:12px;display:inline-block}
+    .calcpro-investment-schedule{margin-top:19px}
+    .calcpro-investment-schedule h2{margin:0 0 8px;color:#125217;font-size:22px}
+    .calcpro-investment-detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,1fr);gap:18px;align-items:start}
+    .calcpro-investment-tabs{display:flex;gap:16px;margin-bottom:7px}
+    .calcpro-investment-tab{border:0;background:transparent;color:#125217;padding:2px 0;font-weight:700;font-size:14px;cursor:pointer}
+    .calcpro-investment-tab[aria-selected="true"]{color:#111;cursor:default}
+    .calcpro-investment-table-scroll{max-height:390px;overflow:auto;border:1px solid #d2d2d2}
+    .calcpro-investment-schedule-table{width:100%;border-collapse:collapse;font-size:14px;min-width:390px}
+    .calcpro-investment-schedule-table th{background:#125217;color:#fff;padding:6px 5px;border:1px solid #d2d2d2}
+    .calcpro-investment-schedule-table td{padding:5px;border:1px solid #d2d2d2;text-align:right;white-space:nowrap}
+    .calcpro-investment-schedule-table td:first-child{text-align:center}
+    .calcpro-investment-schedule-table tbody tr:nth-child(even){background:#f1f4f6}
+    .calcpro-investment-chart{min-width:0;padding-top:28px}
+    .calcpro-investment-chart svg{display:block;width:100%;height:auto;max-height:310px}
+    @media(max-width:650px){.calcpro-investment-top{grid-template-columns:1fr}.calcpro-investment-form{max-width:420px;width:100%}.calcpro-investment-results{max-width:460px;width:100%}.calcpro-investment-detail{grid-template-columns:1fr}.calcpro-investment-chart{padding-top:10px}.calcpro-investment-donut-wrap{min-height:125px}}
+    @media(max-width:380px){.calcpro-investment-input-row{grid-template-columns:minmax(120px,1fr) 145px}.calcpro-investment-period{gap:8px}.calcpro-investment-mode-tab{padding-right:7px;padding-left:7px;font-size:13px!important}.calcpro-investment-donut{width:115px;height:115px}}
+    @media print{.calcpro-investment-actions{display:none!important}.calcpro-investment-top{grid-template-columns:326px minmax(0,1fr)}}.info-bar{margin-bottom:5px!important;}
+  </style>
+</head>
 <body>
-<!-- Main-header-page -->
-<script defer src="/assets/js/data.js"></script>
-<script defer src="/assets/js/style.js?v=20261208-1"></script>
+<div class="cp-site">
+  <header class="topbar">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="../"><img src="../favicon.png" alt="" width="50"><strong>Smart<span>Calculator.io</span></strong></a>
+      <div class="navlinks"><a href="../">Home</a><a href="../all-calculators/">All Calculators</a><div class="nav-category-menu" id="navCategoryMenu"><button class="nav-category-trigger" id="navCategoryToggle" type="button" aria-expanded="false" aria-controls="navCategoryPanel">Categories</button><div class="nav-category-panel" id="navCategoryPanel"><a href="../math-calculator/">Math Calculators</a><a href="../financial-calculator/">Financial Calculators</a><a href="../fitness-and-health-calculator/">Fitness &amp; Health Calculators</a><a href="../other-calculator/">Other Calculators</a></div></div><a href="../about-us/">About Us</a><button type="button" class="search-icon" id="searchFocusButton" aria-label="Focus calculator search"></button></div>
+    </nav>
+  </header>
+  <main class="cp-layout">
+    <div class="cp-main">
+      <nav aria-label="Breadcrumb" class="cp-breadcrumbs"><a href="https://smartcalculator.io/">Home</a> / <a href="https://smartcalculator.io/financial-calculator/">Financial</a> / Investment Calculator</nav>
+      <h1 class="cp-page-title">Investment Calculator</h1>
+      <p class="cp-intro">Estimate how a starting investment and regular contributions may grow over time using your expected annual return, compounding schedule, and investment length.</p>
+      <section aria-label="Calculator" class="cp-tool-area">
+        <div class="calcpro-investment" id="calcpro-investment">
+          <div class="calcpro-investment-mode-tabs" role="tablist" aria-label="Choo se the value to calculate">
+            <button class="calcpro-investment-mode-tab" type="button" role="tab" aria-selected="true" data-mode="end">End Amount</button>
+            <button class="calcpro-investment-mode-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-mode="contribution">Additional Contribution</button>
+            <button class="calcpro-investment-mode-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-mode="rate">Return Rate</button>
+            <button class="calcpro-investment-mode-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-mode="starting">Starting Amount</button>
+            <button class="calcpro-investment-mode-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-mode="years">Investment Length</button>
+          </div>
+          <div class="calcpro-investment-top">
+            <form class="calcpro-investment-form" id="calcpro-investment-form" novalidate>
+              <div class="calcpro-investment-fields">
+                <div class="calcpro-investment-input-row" id="targetAmountRow" hidden><label for="endTarget">Your Target</label><div class="calcpro-investment-control"><input id="endTarget" type="text" inputmode="decimal" value="2,000,000"></div></div>
+                <div class="calcpro-investment-input-row"><label for="startingAmount">Starting Amount</label><div class="calcpro-investment-control"><input id="startingAmount" type="text" inputmode="decimal" value="30,000"></div></div>
+                <div class="calcpro-investment-input-row"><label for="investmentYears">After</label><div class="calcpro-investment-control"><input class="calcpro-investment-unit-input" id="investmentYears" type="text" inputmode="decimal" value="10"><span class="calcpro-investment-unit">years</span></div></div>
+                <div class="calcpro-investment-input-row"><label for="returnRate">Return Rate</label><div class="calcpro-investment-control"><input class="calcpro-investment-unit-input" id="returnRate" type="text" inputmode="decimal" value="6"><span class="calcpro-investment-unit">%</span></div></div>
+                <div class="calcpro-investment-input-row"><label for="compoundFrequency">Compound</label><div class="calcpro-investment-control"><select id="compoundFrequency"><option value="1" selected>annually</option><option value="2">semiannually</option><option value="4">quarterly</option><option value="12">monthly</option><option value="24">semimonthly</option><option value="26">biweekly</option><option value="52">weekly</option><option value="365">daily</option><option value="continuous">continuously</option></select></div></div>
+                <div class="calcpro-investment-input-row"><label for="additionalContribution">Additional Contribution</label><div class="calcpro-investment-control"><input id="additionalContribution" type="text" inputmode="decimal" value="1,000"></div></div>
+                <div class="calcpro-investment-period"><span>Contribute at the</span><label><input type="radio" name="contributionTiming" value="begin"> beginning</label><label><input type="radio" name="contributionTiming" value="end" checked> end</label></div>
+                <div class="calcpro-investment-timing-label">of each</div>
+                <div class="calcpro-investment-timing"><label><input type="radio" name="contributionFrequency" value="month" checked> month</label><label><input type="radio" name="contributionFrequency" value="year"> year</label></div>
+              </div>
+              <div class="calcpro-investment-actions"><button class="calcpro-investment-calculate" type="submit">Calculate <span aria-hidden="true">&#9654;</span></button><button class="calcpro-investment-clear" id="calcpro-investment-clear" type="button">Clear</button></div>
+              <p class="calcpro-investment-error" id="calcpro-investment-error" role="alert"></p>
+            </form>
+            <section class="calcpro-investment-results" aria-label="Investment results" data-cp-save-root>
+              <h2>Results <button class="cp-universal-save calcpro-investment-save" type="button" aria-label="Save or export investment results" title="Save or export investment results"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h12l4 4v14H3V3h2zm1 2v5h10V5H6zm6 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><span>Save</span></button></h2>
+              <table class="calcpro-investment-table">
+                <tbody>
+                  <tr><td>End Balance</td><td id="endBalance">$0.00</td></tr>
+                  <tr><td>Starting Amount</td><td id="startingResult">$0.00</td></tr>
+                  <tr><td>Total Contributions</td><td id="totalContributions">$0.00</td></tr>
+                  <tr><td>Total Interest</td><td id="totalInterest">$0.00</td></tr>
+                </tbody>
+              </table>
+              <div class="calcpro-investment-donut-wrap" id="investmentDonut"></div>
+              <p class="calcpro-investment-goal" id="investmentGoalStatus" aria-live="polite"></p>
+            </section>
+          </div>
+          <section class="calcpro-investment-schedule" aria-label="Accumulation schedule">
+            <h2>Accumulation Schedule</h2>
+            <div class="calcpro-investment-detail">
+              <div>
+                <div class="calcpro-investment-tabs" role="tablist">
+                  <button class="calcpro-investment-tab" id="annualTab" type="button" role="tab" aria-selected="true" data-view="annual">Annual Schedule</button>
+                  <button class="calcpro-investment-tab" id="monthlyTab" type="button" role="tab" aria-selected="false" data-view="monthly" tabindex="-1">Monthly Schedule</button>
+                </div>
+                <div class="calcpro-investment-table-scroll" id="investmentSchedule"></div>
+              </div>
+              <div class="calcpro-investment-chart" id="investmentChart" role="img" aria-label="Investment accumulation chart"></div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </div>
+    <aside class="cp-sidebar" aria-label="Advertisement and calculator directory">
+      <div class="cp-ad-area"><div class="cp-ad-slot"><span>Advertisement</span></div></div>
+    </aside><article class="cp-article"><h2><strong>How to use the calculator</strong></h2><p>First choose what you want to solve for. Enter the values you know, including the goal or initial balance, years, annual return rate, compounding setting, and any recurring contribution. Choose whether deposits occur at the beginning or end of each available contribution period. Use the resulting balance and accumulation schedule to check whether the assumptions fit your plan.</p><p>The page’s five target modes are Contribute Amount, End Amount, Return Rate, Starting Amount, and Invest Length. Selecting a target changes which value is unknown; it does not change the underlying idea that the final balance equals all money invested plus modeled growth. Some controls or labels may vary by mode.</p><h2><strong>Understand the inputs before calculating</strong></h2><p><strong>Your Target:</strong> The amount or variable you want the calculation to find. For a future-value calculation, the target is the projected ending balance; for a goal-seeking mode, it can be the future dollar goal.</p><p><strong>Starting Amount:</strong> The money already invested at the start of the projection. It is separate from new recurring deposits. Enter zero if you are beginning without an upfront balance.</p><p><strong>After / Invest Length:</strong> The investment horizon, expressed in years on the inspected form. More years generally allow more periods of compounding, but longer horizons do not remove market risk.</p><p><strong>Return Rate:</strong> The assumed annual percentage used by the model. A smooth 6% return is a mathematical input, not a promise that an investment will earn exactly 6% each year. Use a rate consistent with the compounding convention and any assumed fees.</p><p><strong>Compound:</strong> How often the assumed rate is compounded. The available dropdown sets the timing of crediting growth. When comparing results, change only one assumption at a time; monthly versus annual compounding may produce different balances even with the same quoted annual nominal rate.</p><p><strong>Additional Contribution: </strong>The repeated deposit over the investment period. The inspected form offers beginning or end of the period, as well as month or year contribution timing. A beginning-of-period deposit normally earns one extra period of growth relative to an end-of-period deposit.</p><h2>Five Calculation Modes Explained</h2><h3>1. End Amount: How much will my investment grow?</h3><p>Calculate how much your investment may be worth in the future. Enter your starting amount, expected return rate, investment period, and regular contributions to estimate the final balance.</p><h3>2. Contribute Amount: How much should I invest regularly?</h3><p>Find out how much you need to save or invest regularly to reach your financial goal. Enter your target amount, starting balance, return rate, and investment period.</p><h3>3. Return Rate: What return rate do I need?</h3><p>Calculate the annual return rate needed to reach your financial goal. Enter your starting amount, target amount, regular contributions, and investment period.</p><h3>4. Starting Amount: How much should I invest initially?</h3><p>Find out how much money you need to invest today to reach your future goal. Enter your target amount, expected return rate, regular contributions, and investment period.</p><h3>5. Invest Length: How long will it take to reach my goal?</h3><p class="cp-doc-pro-tip">Estimate how long your investment may take to reach your target. Enter your starting amount, target amount, expected return rate, and regular contributions.</p><h2><strong>How compound investment growth is calculated</strong></h2><p>Compounding means that growth added in earlier periods can itself earn growth in later periods. For example, $1,000 growing by 5% annually becomes $1,050 after one year; with the same assumed rate it becomes $1,102.50 after two years because the second year earns 5% on $1,050 rather than only on the initial $1,000.</p><p>For equal monthly deposits and monthly compounding, a useful end-of-month contribution model is:</p><p class="formula"><strong>FV = P × (1 + i)^n + C × [((1 + i)^n − 1) / i]</strong></p><p>Here FV is the ending value; P is the starting balance; C is the deposit each month; i is the monthly rate as a decimal; and n is the number of monthly periods. With a nominal annual rate r compounded monthly, i = r / 12 and n = 12 × years. The formula assumes all periods have the same rate and that each C payment is made at the END of its month.</p><p>For beginning-of-month deposits, multiply the contribution term, not the original principal term, by (1 + i). If i is exactly zero, use FV = P + nC rather than dividing by zero. If contributions and compounding occur at different frequencies, first convert the rate into an effective rate per contribution period; do not blindly mix monthly deposits with an annual interest-rate denominator.</p><p>A goal-seeking calculation rearranges this future-value relationship. For example, with end-of-period contributions, required contribution C = [FV − P(1 + i)^n] × i / [(1 + i)^n − 1]. When contributions are present, solving for a required return rate is commonly a numerical root-finding problem; different timing conventions can change its answer. With no contributions and positive values, the single-deposit annual effective rate is (FV / P)^(1 / years) − 1.</p><h2><strong>Worked example: a 10-year monthly investment plan</strong></h2><p>Assume $10,000 is invested immediately, another $200 is deposited at the end of every month, the nominal annual return assumption is 6%, and compounding is monthly for 10 years. This is a hypothetical example, not a historical return series or an observation from a brokerage account.</p><p>Monthly rate i = 0.06 / 12 = 0.005. Number of deposits n = 10 × 12 = 120. Substituting into the end-of-month formula gives FV = $10,000 × (1.005)^120 + $200 × [((1.005)^120 − 1) / 0.005] = $50,969.84 (rounded to cents).</p><p>The total money deposited is $10,000 + (120 × $200) = $34,000.00. The remaining $16,969.84 is projected growth. If the same $200 payments occur at the BEGINNING of each month, the projected balance is $51,133.72, about $163.88 more. This timing comparison is only valid when the rest of the assumptions stay unchanged.</p><p>Figure 1 illustrates how the contributed balance rises steadily while compound growth widens the difference between total deposits and the projected value. The chart is built from the stated inputs, not copied from an external calculator.</p><figure class="cp-doc-figure"><img alt="Worked example: a 10-year monthly investment plan" class="cp-doc-image" decoding="async" loading="lazy" src="/assets/images/worked-example-a-10-year-monthly-investment-plan.png" /><figcaption><em>Figure 1. Hypothetical annual projection at 6% nominal interest, compounded monthly, with $200 month-end deposits; before fees, taxes, and inflation.</em></figcaption></figure><h3><strong>Illustrative year-end accumulation schedule</strong></h3><p>The schedule below recomputes the same hypothetical scenario at yearly checkpoints. Each year’s ending balance includes the $2,400 contributed during that year and the modeled investment growth. Minor differences in other software may arise if it rounds interest at every month instead of only for display.</p><div aria-label="APR comparison table 1" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>Year</strong></p></th><th scope="col"><p><strong>Total deposited</strong></p></th><th scope="col"><p><strong>Cumulative modeled growth</strong></p></th><th scope="col"><p><strong>Year-end balance</strong></p></th></tr><tr><td><p>0</p></td><td><p>$10,000.00</p></td><td><p>$0.00</p></td><td><p>$10,000.00</p></td></tr><tr><td><p>1</p></td><td><p>$12,400.00</p></td><td><p>$683.89</p></td><td><p>$13,083.89</p></td></tr><tr><td><p>2</p></td><td><p>$14,800.00</p></td><td><p>$1,557.99</p></td><td><p>$16,357.99</p></td></tr><tr><td><p>3</p></td><td><p>$17,200.00</p></td><td><p>$2,634.03</p></td><td><p>$19,834.03</p></td></tr><tr><td><p>4</p></td><td><p>$19,600.00</p></td><td><p>$3,924.46</p></td><td><p>$23,524.46</p></td></tr><tr><td><p>5</p></td><td><p>$22,000.00</p></td><td><p>$5,442.51</p></td><td><p>$27,442.51</p></td></tr><tr><td><p>6</p></td><td><p>$24,400.00</p></td><td><p>$7,202.21</p></td><td><p>$31,602.21</p></td></tr><tr><td><p>7</p></td><td><p>$26,800.00</p></td><td><p>$9,218.48</p></td><td><p>$36,018.48</p></td></tr><tr><td><p>8</p></td><td><p>$29,200.00</p></td><td><p>$11,507.14</p></td><td><p>$40,707.14</p></td></tr><tr><td><p>9</p></td><td><p>$31,600.00</p></td><td><p>$14,084.97</p></td><td><p>$45,684.97</p></td></tr><tr><td><p>10</p></td><td><p>$34,000.00</p></td><td><p>$16,969.84</p></td><td><p>$50,969.84</p></td></tr></tbody></table></div><h2><strong>Reading the result and accumulation schedule</strong></h2><p>End Balance is the modeled amount at the end of the chosen horizon. Starting Amount is the initial principal. Total Contributions counts deposits made after the start; when reading the total amount invested, add the initial principal to those later deposits. Total Interest (or investment growth) is the residual: end balance minus starting amount minus contributions. For stocks or real estate, that residual represents modeled gain, not necessarily bank interest or spendable cash income.</p><p>The monthly accumulation schedule tracks each period’s deposit, modeled growth, and closing balance. Its yearly summary groups those values into annual totals. An early deposit may appear in the same period’s deposit column and earn growth immediately; an end-of-period deposit typically starts earning from the next period. Check the chosen deposit-timing setting before comparing two schedules.</p><h2><strong>Changing assumptions: return rate, timing, and purchasing power</strong></h2><p>To measure sensitivity, compare the example with lower constant return assumptions, leaving the starting amount and month-end deposits unchanged. This is a scenario comparison, not a fee quote or a probability forecast.</p><div aria-label="APR comparison table 2" class="cp-doc-table-scroll" role="region" tabindex="0"><table class="cp-doc-table"><tbody><tr><th scope="col"><p><strong>Assumed nominal rate</strong></p></th><th scope="col"><p><strong>Projected 10-year balance</strong></p></th><th scope="col"><p><strong>Vs. 6% baseline</strong></p></th></tr><tr><td><p>6% annual, monthly comp.</p></td><td><p>$50,969.84</p></td><td><p>Baseline</p></td></tr><tr><td><p>5% annual, monthly comp.</p></td><td><p>$47,526.55</p></td><td><p>−$3,443.29</p></td></tr><tr><td><p>4% annual, monthly comp.</p></td><td><p>$44,358.29</p></td><td><p>−$6,611.55</p></td></tr></tbody></table></div><p>A one-percentage-point reduction in the modeled annual rate reduces this example’s projected 10-year balance by $3,443.29. Actual annual fund or advisory fees can have more complicated timing and tax consequences; use the rate comparison as a simple stress test, not an exact simulation of a specific fee contract.</p><p>Inflation is separate from the nominal balance. If the illustrative inflation assumption were 3% every year, the example’s $50,969.84 nominal ending value would have the purchasing power of approximately $37,926.35 in today’s dollars: $50,969.84 / (1.03)^10. This does not mean the account statement will show that smaller number; it shows why a future dollar goal must be interpreted in purchasing-power terms.</p><h2><strong>Fees, taxes, and investment risk</strong></h2><p>Transaction charges, fund expense ratios, account fees, and advisory fees can all reduce the amount available to compound. Fees should be modeled as costs or reflected consistently in a net-return assumption; do not silently mix gross historical returns with net future projections. Taxes may apply to interest, dividends, realized gains, or withdrawals depending on the investment and account. Their treatment is outside this basic constant-return model.</p><p>Investment returns also vary. Stocks, bond funds, and real estate can lose value, and the sequence of gains and losses matters when money is being added or withdrawn. A smooth annual projection hides volatility, liquidity constraints, price changes, default risk, and potential loss of principal. Consider more than one return scenario and whether you can withstand unfavorable outcomes.</p><h2><strong>Which investments can this model represent?</strong></h2><h3><strong>Certificates of deposit and savings products</strong></h3><p>A fixed-rate certificate of deposit (CD) is often easier to approximate with a constant-rate model because its stated rate and term are contractual, subject to its actual compounding, early-withdrawal terms, and deposit structure. In the United States, deposits at FDIC-insured banks, including eligible CDs, are insured up to applicable limits; the standard amount is $250,000 per depositor, per insured bank, per ownership category. That protection does not extend to stocks, bond funds, or other nondeposit securities.</p><h3><strong>Bonds and inflation-linked Treasury securities</strong></h3><p>A traditional bond may make scheduled coupon payments and return face value at maturity if the issuer meets its obligations. Market prices can fluctuate with interest rates, credit conditions, and liquidity, particularly if the bond is sold before maturity. A single constant return input can summarize an assumed yield, but it does not model individual coupon dates, reinvestment rates, or default.</p><p>U.S. Treasury Inflation-Protected Securities (TIPS) are a special case: their principal adjusts with a consumer price index, and interest is paid on adjusted principal. At maturity the Treasury pays the greater of adjusted or original principal, but a sale before maturity can produce a different market outcome. A basic fixed-rate calculator cannot reproduce every TIPS cash flow or market price.</p><h3><strong>Individual stocks, mutual funds, and ETFs</strong></h3><p>Stocks provide ownership interests in companies. Returns may come from price changes and dividends, neither of which is fixed. Mutual funds and exchange-traded funds (ETFs) pool investments; their holdings, expense ratios, concentration, and trading mechanics affect actual results. Do not assume every ETF is broadly diversified or that all funds charge a sales load. A fixed-rate projection is useful for planning a range of outcomes, but it cannot reproduce day-to-day volatility, dividend reinvestment details, or taxes.</p><h3><strong>Real estate and REITs</strong></h3><p>Direct property investments can combine rent, expenses, financing, maintenance, taxes, improvements, transaction costs, and changes in property value. Real estate investment trusts (REITs) provide exposure to income-producing real estate through securities or investment vehicles. A simple starting amount plus periodic contributions can illustrate a broad target, but it cannot by itself calculate property cash-on-cash return, mortgage leverage, vacancy, capital expenditures, or net sale proceeds.</p><h3><strong>Commodities and precious metals</strong></h3><p>Gold, silver, energy products, and other commodities have returns affected by market prices rather than a dependable fixed coupon. Futures-based exposure may also involve margin, contract expiration, rollover, and substantial risk. A constant annual rate may be used for a hypothetical what-if analysis, but it is not a commodity-pricing model and should not be presented as a forecast.</p><h2><strong>Practical questions and common mistakes</strong></h2><p>Is this the same as investment ROI? No. Simple return on investment usually compares profit with a defined cost basis, while this tool estimates a time-based, compounded ending value or solves for another variable. For irregular dated inflows and outflows, a cash-flow-based calculation such as money-weighted return or IRR may be more appropriate.</p><p>Should I use an average historical market return? A historical average can be a scenario input, but arithmetic and geometric averages differ, and neither predicts a future annual sequence. Consider conservative, base, and optimistic assumptions and account for the time until the money is needed.</p><p>What if I deposit every year instead of every month? Choose the intended contribution frequency in the tool. A yearly $2,400 contribution generally does not produce exactly the same balance as twelve $200 monthly deposits because the timing of money entering the account differs.</p><p>Why does the answer change when I change compounding? The rate period changes. A quoted 6% nominal annual rate compounded monthly has an effective annual rate of (1 + 0.06/12)^12 − 1, approximately 6.1678%. An effective annual rate of 6% should not be entered as a 6% nominal rate without checking the model’s rate convention.</p><p>Can the tool promise I will reach my goal? No. It answers what would happen under specified assumptions. Liquidity needs, investment losses, fees, taxes, inflation, contribution interruptions, and changing markets can all cause the actual result to differ.</p><section class="cp-accordion-section cp-accordion-sources" aria-label="Sources and methodology"><div class="cp-accordion-list"><div class="cp-accordion-item" data-open="false"><h2 class="cp-accordion-item-heading"><button class="cp-accordion-trigger" id="cp-apr-sources-toggle" type="button" aria-expanded="false" aria-controls="cp-apr-sources-panel"><h2 class="cp-accordion-question-text">Sources and methodology</h2><span class="cp-accordion-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></span></button></h2><div class="cp-accordion-panel" id="cp-apr-sources-panel" role="region" aria-labelledby="cp-apr-sources-toggle" aria-hidden="true" inert><div class="cp-accordion-panel-inner"><div class="cp-accordion-panel-content"><p>Numerical examples and charts in this article were calculated independently from the stated constant-rate formulas. Regulatory explanations and investment-risk guidance were checked against the primary sources below (research review: October 31, 2026). The linked sources provide general U.S. educational context; tax treatment and protections can differ by jurisdiction.</p><p class="cp-doc-source"><a href="https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest">Investor.gov: What Is Compound Interest?</a></p><p class="cp-doc-source"><a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated">Investor.gov: How Fees and Expenses Affect Your Investment Portfolio (July 2025)</a></p><p class="cp-doc-source"><a href="https://www.investor.gov/introduction-investing/getting-started/asset-allocation">Investor.gov: Asset Allocation and Diversification</a></p><p class="cp-doc-source"><a href="https://www.fdic.gov/resources/deposit-insurance/brochures/insured-deposits">FDIC: Your Insured Deposits</a></p><p class="cp-doc-source"><a href="https://www.treasurydirect.gov/marketable-securities/tips/">TreasuryDirect: Treasury Inflation-Protected Securities (TIPS)</a></p></div></div></div></div></div></section></article>
+</main>
+  <footer class="site-footer"><div class="footer-inner"><nav class="footer-links" aria-label="Footer"><a href="/">Home</a><a href="/about-us/">About Us</a><a href="/contact-us/">Contact Us</a><a href="/disclaimer/">Disclaimer</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-and-condtions/">Terms &amp; Conditions</a></nav></div></footer>
+</div>
+<script defer src="/assets/js/data.js?v=20261211-1"></script>
+<script defer src="/assets/js/style.js?v=20261211-1"></script>
+<script defer src="../assets/js/site-navigation.js?v=20261207-2"></script>
+<script>
+(function(){
+  const $=id=>document.getElementById(id);
+  const money=v=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(v);
+  function number(id){const v=($(id).value||'').replace(/[$,\s]/g,'');if(!/^[+-]?(?:\d+\.?\d*|\.\d+)$/.test(v))throw new Error('Please enter valid numbers.');const n=Number(v);if(!Number.isFinite(n))throw new Error('Please enter valid numbers.');return n;}
+  function readParams(mode){
+    const p={target:mode==='end'?0:number('endTarget'),start:number('startingAmount'),years:number('investmentYears'),rate:number('returnRate')/100,contribution:number('additionalContribution'),
+      contributionFrequency:document.querySelector('input[name="contributionFrequency"]:checked').value,
+      timing:document.querySelector('input[name="contributionTiming"]:checked').value,compound:$('compoundFrequency').value};
+    if((mode!=='end'&&p.target<=0)||p.start<0||p.contribution<0||p.years<=0||p.years>100||p.rate<=-1||p.rate>100)
+      throw new Error('Use a positive target and investment length, non-negative amounts, and a return rate above -100% and no more than 10,000%.');
+    return p;
+  }
+  function simulate(p){
+    let monthlyRate;
+    if(p.compound==='continuous')monthlyRate=Math.exp(p.rate/12)-1;
+    else{const n=Number(p.compound);monthlyRate=Math.pow(1+p.rate/n,n/12)-1;}
+    const months=Math.max(1,Math.round(p.years*12)),monthlyRows=[],annualRows=[];
+    let balance=p.start,contributions=0,periodInterest=0,periodDeposit=0,previousAnnualBalance=p.start;
+    for(let m=1;m<=months;m++){
+      let deposit=0,interest=0;
+      if(p.timing==='begin'&&p.contributionFrequency==='month')deposit=p.contribution;
+      if(p.timing==='begin'&&p.contributionFrequency==='year'&&m%12===1)deposit=p.contribution;
+      balance+=deposit;contributions+=deposit;periodDeposit+=deposit;
+      interest=balance*monthlyRate;balance+=interest;periodInterest+=interest;
+      if(p.timing==='end'&&p.contributionFrequency==='month')deposit=p.contribution;
+      if(p.timing==='end'&&p.contributionFrequency==='year'&&m%12===0)deposit=p.contribution;
+      balance+=deposit;contributions+=deposit;periodDeposit+=deposit;
+      if(!Number.isFinite(balance))throw new Error('These values produce a result that is too large to calculate.');
+      monthlyRows.push({period:m,deposit:deposit+(m===1?p.start:0),balance,periodInterest:interest,interest:balance-p.start-contributions});
+      if(m%12===0||m===months){
+        const yearInterest=balance-previousAnnualBalance-periodDeposit;
+        annualRows.push({period:Math.ceil(m/12),deposit:periodDeposit+(annualRows.length===0?p.start:0),balance,periodInterest:yearInterest,interest:balance-p.start-contributions});
+        previousAnnualBalance=balance;periodInterest=0;periodDeposit=0;
+      }
+    }
+    return {start:p.start,contribution:p.contribution,contributions,balance,interest:balance-p.start-contributions,monthlyRows,annualRows};
+  }
+  function solve(p,mode){
+    if(mode==='end')return simulate(p);
+    if(mode==='contribution'||mode==='starting'){
+      const property=mode==='contribution'?'contribution':'start';
+      const original=p[property];
+      p[property]=0;const base=simulate(p).balance;
+      p[property]=1;const unit=simulate(p).balance;
+      const factor=unit-base;
+      if(factor<=0)throw new Error('The target cannot be reached with these settings.');
+      p[property]=(p.target-base)/factor;
+      if(p[property]<0||!Number.isFinite(p[property]))throw new Error('The target cannot be reached with these settings.');
+      $(mode==='contribution'?'additionalContribution':'startingAmount').value=p[property].toLocaleString('en-US',{maximumFractionDigits:2});
+      if(property==='start'&&original<0)throw new Error('Enter a valid starting amount.');
+      return simulate(p);
+    }
+    if(mode==='rate'){
+      const minRate=-0.999999;
+      p.rate=minRate;
+      const minBalance=simulate(p).balance;
+      if(p.target<minBalance)throw new Error('The target is below the lowest balance possible with these contributions.');
+      let low=minRate,high=0.1;
+      while(simulate(Object.assign({},p,{rate:high})).balance<p.target&&high<100){high=high*2+0.01;}
+      if(simulate(Object.assign({},p,{rate:high})).balance<p.target)throw new Error('The return rate needed is beyond the supported range.');
+      for(let i=0;i<60;i++){const mid=(low+high)/2;if(simulate(Object.assign({},p,{rate:mid})).balance<p.target)low=mid;else high=mid;}
+      p.rate=(low+high)/2;
+      $('returnRate').value=(p.rate*100).toLocaleString('en-US',{maximumFractionDigits:4});
+      return simulate(p);
+    }
+    if(mode==='years'){
+      const startBalance=simulate(Object.assign({},p,{years:1/12})).balance;
+      if(p.target<=startBalance)throw new Error('The target is already reached within the first month.');
+      let low=1,high=1200;
+      if(simulate(Object.assign({},p,{years:high/12})).balance<p.target)throw new Error('The target cannot be reached within 100 years.');
+      while(low<high){const mid=Math.floor((low+high)/2);if(simulate(Object.assign({},p,{years:mid/12})).balance>=p.target)high=mid;else low=mid+1;}
+      p.years=low/12;
+      $('investmentYears').value=p.years.toLocaleString('en-US',{maximumFractionDigits:2});
+      return simulate(p);
+    }
+    throw new Error('Select a calculation tab.');
+  }
+  function donut(result){
+    const values=[result.start,result.contributions,result.interest];
+    const total=Math.max(0,values.reduce((a,b)=>a+b,0));
+    const colors=['#4d9cf0','#8bbb20','#b91c22'];
+    let angle=-90,parts='',labels='';
+    values.forEach((v,i)=>{
+      const pct=total?v/total:0,end=angle+pct*360;
+      if(pct>0){
+        const a1=angle*Math.PI/180,a2=end*Math.PI/180,cx=66,cy=66,r=50;
+        const x1=cx+r*Math.cos(a1),y1=cy+r*Math.sin(a1),x2=cx+r*Math.cos(a2),y2=cy+r*Math.sin(a2);
+        const large=pct>.5?1:0;
+        parts+=`<path class="calcpro-investment-slice" d="M ${cx} ${cy} L ${x1} ${y1} A ${r} ${r} 0 ${large} 1 ${x2} ${y2} Z" fill="${colors[i]}" stroke="#fff" stroke-width="2" tabindex="0" role="img" aria-label="${['Starting Amount','Total Contributions','Interest'][i]}: ${money(v)} (${Math.round(pct*100)}%)" data-label="${['Starting Amount','Total Contributions','Interest'][i]}" data-value="${money(v)}" data-percent="${Math.round(pct*100)}" data-color="${colors[i]}"><title>${['Starting Amount','Total Contributions','Interest'][i]}: ${money(v)} (${Math.round(pct*100)}%)</title></path>`;
+        const mid=(angle+end)/2*Math.PI/180,labelX=cx+39*Math.cos(mid),labelY=cy+39*Math.sin(mid);
+        labels+=`<text x="${labelX.toFixed(2)}" y="${labelY.toFixed(2)}" text-anchor="middle" dominant-baseline="central" fill="#fff" font-size="11" font-weight="700" pointer-events="none">${Math.round(pct*100)}%</text>`;
+      }
+      angle=end;
+    });
+    const legend=['Starting Amount','Total Contributions','Interest'].map((label,i)=>`<div class="calcpro-investment-legend-row"><span class="calcpro-investment-swatch" style="background:${colors[i]}"></span><span>${label}</span></div>`).join('');
+    $('investmentDonut').innerHTML=`<svg class="calcpro-investment-donut" viewBox="0 0 132 132" role="group" aria-label="Investment value breakdown">${parts}${labels}<circle cx="66" cy="66" r="29" fill="#fff"/></svg><div class="calcpro-investment-legend">${legend}</div><div class="calcpro-investment-donut-tooltip" id="investmentDonutTooltip" role="status" hidden><strong></strong><span></span></div>`;
+    const wrap=$('investmentDonut'),svg=wrap.querySelector('svg'),tooltip=wrap.querySelector('#investmentDonutTooltip');
+    function showTooltip(slice,x,y){
+      tooltip.querySelector('strong').textContent=slice.dataset.label;
+      tooltip.querySelector('span').textContent=`${slice.dataset.value} (${slice.dataset.percent}%)`;
+      tooltip.style.backgroundColor=slice.dataset.color;
+      tooltip.hidden=false;
+      const rect=wrap.getBoundingClientRect();
+      tooltip.style.left='0px';tooltip.style.top='0px';
+      const left=Math.max(0,Math.min(x-rect.left+10,rect.width-tooltip.offsetWidth));
+      const top=Math.max(0,Math.min(y-rect.top-tooltip.offsetHeight/2,rect.height-tooltip.offsetHeight));
+      tooltip.style.left=`${left}px`;tooltip.style.top=`${top}px`;
+    }
+    svg.addEventListener('pointerover',e=>{const slice=e.target.closest('.calcpro-investment-slice');if(slice)showTooltip(slice,e.clientX,e.clientY);});
+    svg.addEventListener('pointermove',e=>{const slice=e.target.closest('.calcpro-investment-slice');if(slice)showTooltip(slice,e.clientX,e.clientY);});
+    svg.addEventListener('pointerleave',()=>{tooltip.hidden=true;});
+    svg.addEventListener('focusin',e=>{const slice=e.target.closest('.calcpro-investment-slice');if(slice){const rect=slice.getBoundingClientRect();showTooltip(slice,rect.left+rect.width/2,rect.top+rect.height/2);}});
+    svg.addEventListener('focusout',()=>{tooltip.hidden=true;});
+  }
+  let view='annual',state=null;
+  function renderSchedule(){
+    const rows=view==='annual'?state.annualRows:state.monthlyRows;
+    const isAnnual=view==='annual';
+    let html='<table class="calcpro-investment-schedule-table"><thead><tr><th>'+ (isAnnual?'Year':'Month')+'</th><th>Deposit</th><th>Interest</th><th>Ending balance</th></tr></thead><tbody>';
+    rows.forEach(r=>{
+      html+=`<tr><td>${r.period}</td><td>${money(r.deposit)}</td><td>${money(r.periodInterest)}</td><td>${money(r.balance)}</td></tr>`;
+    });
+    $('investmentSchedule').innerHTML=html+'</tbody></table>';
+  }
+  function chart(){
+    const rows=state.annualRows,w=520,h=290,left=50,right=100,top=18,bottom=38,gw=w-left-right,gh=h-top-bottom;
+    const max=Math.max(state.balance,1000)*1.08,min=0;
+    const y=v=>top+gh-(v-min)/(max-min)*gh;
+    let svg=`<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" aria-label="Investment accumulation by year">`;
+    for(let i=0;i<=4;i++){const val=max*i/4,yy=y(val);svg+=`<line x1="${left}" y1="${yy}" x2="${left+gw}" y2="${yy}" stroke="#ddd" stroke-width="1"/><text x="${left-8}" y="${yy+4}" text-anchor="end" font-size="11" fill="#555">${val>=1000?'$'+Math.round(val/1000)+'K':'$'+Math.round(val)}</text>`;}
+    const slot=gw/Math.max(rows.length,1),barW=Math.min(slot*.72,30);
+    rows.forEach((r,i)=>{
+      const x=left+(i+.5)*slot-barW/2;
+      const interest=Math.max(0,r.interest);
+      const deposits=Math.max(0,r.balance-interest-state.start);
+      const components=[state.start, deposits, interest],colors=['#4d9cf0','#8bbb20','#b91c22'];
+      let base=0;
+      components.forEach((v,j)=>{
+        if(v<=0)return;
+        const yy=y(base+v),hh=y(base)-y(base+v);
+        svg+=`<rect x="${x}" y="${yy}" width="${barW}" height="${hh}" fill="${colors[j]}"><title>Year ${r.period}: ${money(r.balance)}</title></rect>`;base+=v;
+      });
+      const periodLabel=rows.length<=12?1:rows.length<=25?Math.ceil(rows.length/8):Math.ceil(rows.length/10);
+      if(i===0||i===rows.length-1||(i+1)%periodLabel===0)svg+=`<text x="${x+barW/2}" y="${h-18}" text-anchor="middle" font-size="11" fill="#555">${r.period}</text>`;
+    });
+    const legend=[['Starting Amount','#4d9cf0'],['Total Contributions','#8bbb20'],['Interest','#b91c22']];
+    legend.forEach((item,i)=>{const yy=top+10+i*24;svg+=`<rect x="${left+gw+10}" y="${yy-8}" width="17" height="12" fill="${item[1]}"/><text x="${left+gw+32}" y="${yy+2}" font-size="12" fill="#111">${item[0]}</text>`;});
+    svg+='<text x="'+(left+gw/2)+'" y="'+(h-3)+'" text-anchor="middle" font-size="12" fill="#111">Year</text></svg>';
+    $('investmentChart').innerHTML=svg;
+  }
+  let mode='end';
+  function recalculate(){
+    $('calcpro-investment-error').textContent='';
+    try{
+      const params=readParams(mode);
+      state=solve(params,mode);
+      $('endBalance').textContent=money(state.balance);
+      $('startingResult').textContent=money(state.start);
+      $('totalContributions').textContent=money(state.contributions);
+      $('totalInterest').textContent=money(state.interest);
+      $('investmentGoalStatus').textContent=mode==='contribution'?'Required contribution: '+money(state.contribution):mode==='rate'?'Required return rate: '+$('returnRate').value+'%':mode==='starting'?'Required starting amount: '+money(state.start):mode==='years'?'Time to reach target: '+$('investmentYears').value+' years':'';
+      donut(state);renderSchedule();chart();
+    }catch(e){
+      state=null;
+      $('calcpro-investment-error').textContent=e.message;
+      $('endBalance').textContent='—';$('startingResult').textContent='—';$('totalContributions').textContent='—';$('totalInterest').textContent='—';
+      $('investmentGoalStatus').textContent='';$('investmentDonut').innerHTML='';$('investmentSchedule').innerHTML='';$('investmentChart').innerHTML='';
+    }
+  }
+  $('calcpro-investment-form').addEventListener('submit',e=>{e.preventDefault();recalculate();});
+  $('calcpro-investment-clear').addEventListener('click',()=>{
+    ['endTarget','startingAmount','investmentYears','returnRate','additionalContribution'].forEach(id=>$(id).value='');
+    $('compoundFrequency').value='1';
+    document.querySelector('input[name="contributionTiming"][value="end"]').checked=true;
+    document.querySelector('input[name="contributionFrequency"][value="month"]').checked=true;
+    $('calcpro-investment-error').textContent='';$('investmentGoalStatus').textContent='';
+    $('endBalance').textContent='—';$('startingResult').textContent='—';$('totalContributions').textContent='—';$('totalInterest').textContent='—';
+    $('investmentDonut').innerHTML='';$('investmentSchedule').innerHTML='';$('investmentChart').innerHTML='';state=null;$('endTarget').focus();
+  });
+  document.querySelectorAll('.calcpro-investment-mode-tab').forEach(tab=>tab.addEventListener('click',()=>{
+    mode=tab.dataset.mode;
+    document.querySelectorAll('.calcpro-investment-mode-tab').forEach(t=>{const active=t===tab;t.setAttribute('aria-selected',active?'true':'false');t.tabIndex=active?0:-1;});
+    $('targetAmountRow').hidden=mode==='end';
+    recalculate();
+  }));
+  document.querySelectorAll('.calcpro-investment-mode-tab').forEach(tab=>tab.addEventListener('keydown',e=>{
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+      e.preventDefault();
+      const tabs=Array.from(document.querySelectorAll('.calcpro-investment-mode-tab'));
+      const index=tabs.indexOf(tab),next=tabs[(index+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];
+      next.focus();next.click();
+    }
+  }));
+  document.querySelectorAll('.calcpro-investment-tab').forEach(tab=>tab.addEventListener('click',()=>{
+    view=tab.dataset.view;
+    document.querySelectorAll('.calcpro-investment-tab').forEach(t=>{const active=t===tab;t.setAttribute('aria-selected',active?'true':'false');t.tabIndex=active?0:-1;});
+    if(state)renderSchedule();
+  }));
+  $('targetAmountRow').hidden=true;
+  recalculate();
+})();
+</script>
 </body>
 </html>

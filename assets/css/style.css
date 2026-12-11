@@ -172,3 +172,13 @@ body{margin:0;padding:0;background:#fff}
   .cp-print-export-host th,.cp-print-export-host td{padding:6px;border:1px solid #aaa}
   .cp-print-export-host svg{max-width:100%}
 }
+.cp-wheel-tooltip{
+  position:fixed;z-index:10000;display:flex;align-items:flex-start;gap:9px;max-width:min(280px,calc(100vw - 24px));
+  padding:10px 12px;border:1px solid var(--cp-wheel-color,#245a89);border-radius:8px;background:#fff;color:#17212b;
+  box-shadow:0 5px 18px rgba(0,0,0,.2);font:13px/1.4 Arial,Helvetica,sans-serif;pointer-events:none
+}
+.cp-wheel-tooltip[hidden]{display:none!important}
+.cp-wheel-tooltip-swatch{flex:0 0 11px;width:11px;height:11px;margin-top:3px;border-radius:50%;background:var(--cp-wheel-color,#245a89)}
+.cp-wheel-tooltip-content{display:block;min-width:0}
+.cp-wheel-tooltip-label{display:block;font-weight:700}
+.cp-wheel-tooltip-detail{display:block;margin-top:2px;overflow-wrap:anywhere}

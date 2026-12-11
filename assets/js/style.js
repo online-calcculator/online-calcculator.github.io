@@ -1039,3 +1039,452 @@
     });
   });
 })();
+
+(function () {
+  var wheelSelector = [
+    '[id*="donut" i]', '[class*="donut" i]',
+    '[id*="pie" i]', '[class*="pie" i]',
+    '[id*="ring" i]', '[class*="ring" i]',
+    '[id*="wheel" i]', '[class*="wheel" i]',
+    'svg[role="img"][aria-label*="share" i]',
+    'svg[role="img"][aria-label*="breakdown" i]',
+    'svg[role="img"][aria-label*="composition" i]',
+    'svg[role="img"][aria-label*="proportion" i]',
+    'svg[role="img"][aria-label*="distribution" i]',
+    'svg[role="img"][aria-label*="allocation" i]'
+  ].join(',');
+  var tooltip;
+
+  function getWheel(target) {
+    if (!target || !target.closest) return null;
+    var node = target;
+    while (node && node !== document) {
+      if (node.matches && node.matches(wheelSelector)) {
+        var name = (node.id || '') + ' ' + (node.getAttribute('class') || '');
+        var excluded = /legend|label|hole|wrap|row|flex|caption|title|text|swatch/i.test(name);
+        var image = window.getComputedStyle(node).backgroundImage;
+        var svgElement = node.namespaceURI === 'http://www.w3.org/2000/svg';
+        var chartElement = (svgElement && node.tagName.toLowerCase() === 'svg') ||
+          (!svgElement && (node.getAttribute('role') === 'img' || image.indexOf('conic-gradient(') !== -1));
+        if (!excluded && chartElement && !node.closest('.calcpro-investment')) return node;
+      }
+      var backgroundImage = window.getComputedStyle(node).backgroundImage;
+      var nodeName = (node.id || '') + ' ' + (node.getAttribute('class') || '');
+      if (node.namespaceURI !== 'http://www.w3.org/2000/svg' && backgroundImage.indexOf('conic-gradient(') !== -1 &&
+        !/legend|label|hole|wrap|row|flex|caption|title|text|swatch/i.test(nodeName) &&
+        !node.closest('.calcpro-investment')) return node;
+      node = node.parentElement;
+    }
+    return null;
+  }
+
+  function getSegment(target, wheel, event) {
+    var segment = target.closest('path,circle,ellipse,polygon');
+    if ((!segment || !wheel.contains(segment)) && event && document.elementsFromPoint) {
+      var stack = document.elementsFromPoint(event.clientX, event.clientY);
+      for (var i = 0; i < stack.length; i++) {
+        var candidate = stack[i].closest && stack[i].closest('path,circle,ellipse,polygon');
+        if (candidate && wheel.contains(candidate)) {
+          segment = candidate;
+          break;
+        }
+      }
+    }
+    if (!segment || !wheel.contains(segment)) return null;
+    var details = segment.querySelector('title');
+    var attributes = segment.dataset;
+    var className = typeof segment.className === 'string' ? segment.className : segment.getAttribute('class') || '';
+    if (details || segment.getAttribute('title') || segment.getAttribute('aria-label') ||
+      attributes.label || attributes.value || attributes.percent ||
+      segment.hasAttribute('stroke-dasharray') || /slice|segment|sector|arc/i.test(className + ' ' + segment.id)) {
+      return segment;
+    }
+    var color = getNodeColor(segment);
+    if (color && getLegendText(wheel, color)) return segment;
+    if (wheel.namespaceURI === 'http://www.w3.org/2000/svg' && color) {
+      var explicitColor = segment.hasAttribute('fill') || segment.hasAttribute('stroke') ||
+        segment.style.fill || segment.style.stroke;
+      var rgb = color.match(/^rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/i);
+      var lightTrack = rgb && Math.min(Number(rgb[1]), Number(rgb[2]), Number(rgb[3])) > 215 &&
+        Math.max(Number(rgb[1]), Number(rgb[2]), Number(rgb[3])) - Math.min(Number(rgb[1]), Number(rgb[2]), Number(rgb[3])) < 35;
+      if (explicitColor && !lightTrack && colorKey(color) !== '255,255,255') return segment;
+    }
+    return null;
+  }
+
+  function getNodeColor(node) {
+    if (!node) return '';
+    var style = window.getComputedStyle(node);
+    var svgElement = node.namespaceURI === 'http://www.w3.org/2000/svg';
+    var fill = svgElement ? (node.getAttribute('fill') || style.fill) : '';
+    var stroke = svgElement ? (node.getAttribute('stroke') || style.stroke) : '';
+    var background = style.backgroundColor;
+    if (fill && fill !== 'none' && fill !== 'transparent' && fill !== 'rgba(0, 0, 0, 0)') return fill;
+    if (stroke && stroke !== 'none' && stroke !== 'transparent' && stroke !== 'rgba(0, 0, 0, 0)') return stroke;
+    if (background && background !== 'transparent' && background !== 'rgba(0, 0, 0, 0)') return background;
+    return '';
+  }
+
+  function splitGradientStops(value) {
+    var parts = [];
+    var depth = 0;
+    var start = 0;
+    for (var i = 0; i < value.length; i++) {
+      if (value[i] === '(') depth++;
+      else if (value[i] === ')') depth--;
+      else if (value[i] === ',' && depth === 0) {
+        parts.push(value.slice(start, i).trim());
+        start = i + 1;
+      }
+    }
+    parts.push(value.slice(start).trim());
+    return parts;
+  }
+
+  function angleDegrees(value, unit) {
+    var angle = Number(value);
+    if (unit === 'turn') return angle * 360;
+    if (unit === 'rad') return angle * 180 / Math.PI;
+    if (unit === '%') return angle * 3.6;
+    return angle;
+  }
+
+  function gradientSegmentAt(wheel, event) {
+    var image = window.getComputedStyle(wheel).backgroundImage;
+    if (!image || image.indexOf('conic-gradient(') === -1) return '';
+    var match = image.match(/conic-gradient\((.*)\)/i);
+    if (!match) return '';
+    var bounds = wheel.getBoundingClientRect();
+    var dx = event.clientX - (bounds.left + bounds.width / 2);
+    var dy = event.clientY - (bounds.top + bounds.height / 2);
+    var radius = Math.sqrt(dx * dx + dy * dy);
+    if (/(donut|ring)/i.test((wheel.id || '') + ' ' + (wheel.getAttribute('class') || '')) &&
+      radius < Math.min(bounds.width, bounds.height) * 0.2) return '';
+    var pointerAngle = (Math.atan2(dx, -dy) * 180 / Math.PI + 360) % 360;
+    var rotationMatch = match[1].match(/\bfrom\s+(-?\d*\.?\d+)(deg|turn|rad)?/i);
+    var rotation = rotationMatch ? angleDegrees(rotationMatch[1], (rotationMatch[2] || 'deg').toLowerCase()) : 0;
+    var transform = window.getComputedStyle(wheel).transform;
+    var matrix = transform.match(/^matrix\(([^)]+)\)$/);
+    if (matrix) {
+      var transformValues = matrix[1].split(',').map(Number);
+      rotation += Math.atan2(transformValues[1], transformValues[0]) * 180 / Math.PI;
+    }
+    var angle = (pointerAngle - rotation + 360) % 360;
+    var stops = [];
+    splitGradientStops(match[1]).forEach(function (part) {
+      var colorMatch = part.match(/(#[\da-f]{3,8}\b|rgba?\([^)]*\)|hsla?\([^)]*\)|[a-z]+)\s*/i);
+      if (!colorMatch || /^(from|at)$/i.test(colorMatch[1])) return;
+      var positions = [];
+      var positionPattern = /(-?\d*\.?\d+)(deg|turn|rad|%)?/ig;
+      var remainder = part.slice(colorMatch.index + colorMatch[0].length);
+      var position;
+      while ((position = positionPattern.exec(remainder))) {
+        positions.push(angleDegrees(position[1], (position[2] || 'deg').toLowerCase()));
+      }
+      if (positions.length) {
+        var stopAngle = ((positions[0] % 360) + 360) % 360;
+        if (stopAngle === 0 && positions[0] > 0) stopAngle = 360;
+        stops.push({ color: colorMatch[1], angle: stopAngle });
+      }
+    });
+    if (!stops.length) return '';
+    stops.sort(function (a, b) { return a.angle - b.angle; });
+    for (var i = 0; i < stops.length - 1; i++) {
+      var start = stops[i].angle;
+      var end = stops[i + 1].angle;
+      if (end > start && angle >= start && angle < end) {
+        var colors = [];
+        stops.forEach(function (stop) {
+          if (colors.map(colorKey).indexOf(colorKey(stop.color)) === -1) colors.push(stop.color);
+        });
+        return {
+          color: stops[i].color,
+          percent: (end - start) / 3.6,
+          index: colors.map(colorKey).indexOf(colorKey(stops[i].color))
+        };
+      }
+    }
+    return '';
+  }
+
+  function getText(node) {
+    if (!node) return '';
+    var title = node.querySelector && node.querySelector('title');
+    return (node.getAttribute('title') || (title && title.textContent) ||
+      node.getAttribute('aria-label') || '').trim();
+  }
+
+  function getSegmentLabel(segment, wheel) {
+    if (!segment) return '';
+    var segmentName = segment.id || segment.getAttribute('class') || '';
+    var wheelName = (wheel.id || '') + ' ' + (wheel.getAttribute('class') || '');
+    var wheelWords = wheelName.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+    var ignored = /^(?:calcpro|donut|pie|ring|slice|segment|sector|arc|chart|series|track|background|path)$/;
+    var words = segmentName.toLowerCase().split(/[^a-z0-9]+/).filter(function (word) {
+      return word && wheelWords.indexOf(word) === -1 && !ignored.test(word);
+    });
+    return words.map(function (word) { return word.charAt(0).toUpperCase() + word.slice(1); }).join(' ');
+  }
+
+  function colorKey(color) {
+    var match = color.match(/^rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/i);
+    if (match) return [match[1], match[2], match[3]].join(',');
+    match = color.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
+    if (match) {
+      var hex = match[1];
+      if (hex.length === 3) hex = hex.replace(/(.)/g, '$1$1');
+      return [0, 2, 4].map(function (index) { return parseInt(hex.slice(index, index + 2), 16); }).join(',');
+    }
+    return color.toLowerCase();
+  }
+
+  function getLegendScope(wheel) {
+    var node = wheel.parentElement;
+    while (node && node !== document.body && !node.classList.contains('cp-tool-area')) {
+      if (node.querySelector('[class*="legend" i],[class*="key" i]')) return node;
+      node = node.parentElement;
+    }
+    return node && node.classList.contains('cp-tool-area') ? node : wheel.parentElement || document.body;
+  }
+
+  function getLegendText(wheel, color) {
+    var scope = getLegendScope(wheel);
+    var entries = Array.prototype.slice.call(scope.querySelectorAll(
+      '[class*="legend" i] li,[class*="legend" i] > div,[class*="legend" i] > span,[class*="legend" i] [role="listitem"],' +
+      '[class*="key" i] li,[class*="key" i] > div,[class*="key" i] > span,[class*="key" i] [role="listitem"]'
+    ));
+    entries.sort(function (a, b) { return a.textContent.length - b.textContent.length; });
+    var expected = colorKey(color);
+    for (var i = 0; i < entries.length; i++) {
+      var entry = entries[i];
+      var text = entry.textContent.trim();
+      if (!text || text.length > 110) continue;
+      var swatches = [entry].concat(Array.prototype.slice.call(entry.querySelectorAll('span,i,b,svg path,svg circle,svg rect')));
+      for (var j = 0; j < swatches.length; j++) {
+        var swatchColor = getNodeColor(swatches[j]);
+        if (swatchColor && colorKey(swatchColor) === expected) return text;
+      }
+    }
+    return '';
+  }
+
+  function getPercentFromLegendValues(wheel, label) {
+    var scope = getLegendScope(wheel);
+    var entries = Array.prototype.slice.call(scope.querySelectorAll(
+      '[class*="legend" i] li,[class*="legend" i] > div,[class*="legend" i] > span,[class*="legend" i] [role="listitem"],' +
+      '[class*="key" i] li,[class*="key" i] > div,[class*="key" i] > span,[class*="key" i] [role="listitem"]'
+    ));
+    var parts = [];
+    var seen = {};
+    entries.forEach(function (entry) {
+      var text = entry.textContent.trim();
+      if (!text || text.length > 110 || seen[text]) return;
+      seen[text] = true;
+      var partLabel = getLabelFromText(text);
+      var amount = text.match(/[$€£]\s*-?\d[\d,]*(?:\.\d+)?/);
+      var value = amount ? amount[0] : getResultValue(wheel, partLabel);
+      var number = Number(value.replace(/[^0-9.-]/g, ''));
+      if (partLabel && isFinite(number) && number >= 0) parts.push({ label: partLabel, value: number });
+    });
+    var total = parts.reduce(function (sum, part) { return sum + part.value; }, 0);
+    var selected = parts.filter(function (part) { return part.label.toLowerCase() === label.toLowerCase(); });
+    if (!selected.length || total <= 0) return '';
+    return (selected[0].value / total * 100).toFixed(1).replace(/\.0$/, '') + '%';
+  }
+
+  function getResultValue(wheel, label) {
+    if (!label) return '';
+    var scope = wheel.closest('.cp-tool-area') || wheel.parentElement && wheel.parentElement.parentElement || document.body;
+    var labels = [label];
+    if (/^(?:principal|loan amount|loan principal)$/i.test(label)) {
+      labels.push('Loan amount', 'Principal', 'Loan principal', 'Total loan amount', 'Total debt principal');
+    }
+    if (/^(?:initial deposit|starting amount)$/i.test(label)) labels.push('Initial deposit', 'Starting amount');
+    if (/^interest$/i.test(label)) labels.push('Total interest', 'Total loan interest');
+    var normalizedLabels = labels.map(function (item) { return item.toLowerCase(); });
+    var titles = wheel.querySelectorAll('title');
+    for (var titleIndex = 0; titleIndex < titles.length; titleIndex++) {
+      var titleText = titles[titleIndex].textContent.trim();
+      var titleLabel = getLabelFromText(titleText);
+      var titleAmount = titleText.match(/[$€£]\s*-?\d[\d,]*(?:\.\d+)?/);
+      if (titleAmount && normalizedLabels.indexOf(titleLabel.toLowerCase()) !== -1) return titleAmount[0];
+    }
+    var inputs = scope.querySelectorAll('input');
+    for (var inputIndex = 0; inputIndex < inputs.length; inputIndex++) {
+      var input = inputs[inputIndex];
+      var inputLabel = input.getAttribute('aria-label') || '';
+      var associated = input.id && scope.querySelector('label[for="' + input.id.replace(/"/g, '\\"') + '"]');
+      if (associated) inputLabel = associated.textContent.trim();
+      if (normalizedLabels.indexOf(inputLabel.toLowerCase().trim()) !== -1 && input.value.trim()) return input.value.trim();
+    }
+    var candidates = scope.querySelectorAll('tr,dt,dd,li,[class*="metric"],[class*="result"],[class*="summary"],[class*="stat"]');
+    var matches = [];
+    for (var i = 0; i < candidates.length; i++) {
+      var candidate = candidates[i];
+      var first = candidate.querySelector('th,td,dt,dd') || candidate.firstElementChild;
+      var candidateLabel = first ? first.textContent.trim() : candidate.textContent.trim();
+      if (normalizedLabels.indexOf(candidateLabel.toLowerCase().trim()) === -1) continue;
+      var text = candidate.textContent.trim();
+      var amount = text.match(/[$€£]\s*-?\d[\d,]*(?:\.\d+)?/);
+      if (amount) matches.push({ text: text, amount: amount[0] });
+    }
+    matches.sort(function (a, b) { return a.text.length - b.text.length; });
+    if (matches.length) return matches[0].amount;
+    if (/^fees?$/i.test(label)) {
+      var combinedAmount = '';
+      for (var candidateIndex = 0; candidateIndex < candidates.length; candidateIndex++) {
+        var row = candidates[candidateIndex];
+        var rowLabel = row.querySelector('th,td,dt,dd') || row.firstElementChild;
+        if (!rowLabel || !/^interest\s*\+\s*fee$/i.test(rowLabel.textContent.trim())) continue;
+        combinedAmount = row.textContent.match(/[$€£]\s*-?\d[\d,]*(?:\.\d+)?/);
+        if (combinedAmount) break;
+      }
+      var interestAmount = getResultValue(wheel, 'Interest');
+      if (combinedAmount && interestAmount) {
+        var total = Number(combinedAmount[0].replace(/[^0-9.-]/g, ''));
+        var interest = Number(interestAmount.replace(/[^0-9.-]/g, ''));
+        var symbol = combinedAmount[0].match(/[$€£]/);
+        var fee = Math.max(0, total - interest).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+        return (symbol ? symbol[0] : '') + fee;
+      }
+    }
+    return '';
+  }
+
+  function getLabelFromText(text) {
+    var separator = text.search(/[:\n]/);
+    var label;
+    if (separator !== -1) {
+      label = text.slice(0, separator).trim();
+    } else {
+      var percent = text.match(/-?\d+(?:\.\d+)?\s*(?:%|percent)/i);
+      var prefix = percent ? text.slice(0, percent.index) : text;
+      var amount = prefix.match(/[$€£]\s*-?\d[\d,]*(?:\.\d+)?/);
+      if (amount) {
+        label = prefix.slice(0, amount.index).trim();
+      } else if (percent && !prefix.trim()) {
+        label = text.slice(percent.index + percent[0].length).replace(/\b(?:of total|of the total|share of|chart)\b.*$/i, '').trim();
+      } else {
+        label = prefix.trim();
+      }
+    }
+    return label.slice(0, 90);
+  }
+
+  function getTooltip() {
+    if (tooltip) return tooltip;
+    tooltip = document.createElement('div');
+    tooltip.className = 'cp-wheel-tooltip';
+    tooltip.setAttribute('role', 'status');
+    tooltip.setAttribute('aria-live', 'polite');
+    tooltip.hidden = true;
+    tooltip.innerHTML = '<span class="cp-wheel-tooltip-swatch"></span><span class="cp-wheel-tooltip-content"><span class="cp-wheel-tooltip-label"></span><span class="cp-wheel-tooltip-detail"></span></span>';
+    document.body.appendChild(tooltip);
+    return tooltip;
+  }
+
+  function showTooltip(wheel, segment, event, gradientData) {
+    var text = getText(segment);
+    var data = segment ? segment.dataset : {};
+    var color = (segment && getNodeColor(segment)) || (gradientData && gradientData.color) || getNodeColor(wheel) || '#245a89';
+    var legend = getLegendText(wheel, color);
+    if (!text && legend) text = legend;
+    var label = data.label || (text && getLabelFromText(text)) || getSegmentLabel(segment, wheel);
+    var value = data.value || '';
+    var percent = data.percent || '';
+    if (text) {
+      var percentMatch = text.match(/-?\d+(?:\.\d+)?\s*(?:%|percent)/i);
+      var valueMatch = text.match(/[$€£]\s*-?\d[\d,]*(?:\.\d+)?/);
+      if (!valueMatch) {
+        var bareValue = text.match(/-?\d[\d,]*(?:\.\d+)?/);
+        if (bareValue && (!percentMatch || bareValue.index < percentMatch.index)) valueMatch = bareValue;
+      }
+      if (!value && valueMatch) value = valueMatch[0].trim();
+      if (!percent && percentMatch) percent = percentMatch[0].replace(/\s+/g, ' ').replace(/percent/i, '%');
+    }
+    if (!value && !text) {
+      var fraction = (wheel.getAttribute('aria-label') || '').match(/\d+\s*\/\s*\d+/);
+      if (fraction) value = fraction[0].replace(/\s/g, '');
+    }
+    if (!value && label) {
+      var ariaClauses = (wheel.getAttribute('aria-label') || '').split(/[,;]|\band\b/i);
+      for (var clauseIndex = 0; clauseIndex < ariaClauses.length; clauseIndex++) {
+        if (ariaClauses[clauseIndex].toLowerCase().indexOf(label.toLowerCase()) === -1) continue;
+        var ariaAmount = ariaClauses[clauseIndex].match(/[$€£]\s*-?\d[\d,]*(?:\.\d+)?/);
+        if (ariaAmount) {
+          value = ariaAmount[0];
+          break;
+        }
+      }
+    }
+    if (!value) value = getResultValue(wheel, label);
+    if (!percent && gradientData) percent = gradientData.percent.toFixed(1).replace(/\.0$/, '') + '%';
+    if (!percent && label) {
+      var clauses = (wheel.getAttribute('aria-label') || '').split(/[,;]|\band\b/i);
+      for (var i = 0; i < clauses.length; i++) {
+        if (clauses[i].toLowerCase().indexOf(label.toLowerCase()) === -1) continue;
+        var chartPercent = clauses[i].match(/(\d+(?:\.\d+)?)\s*(?:%|percent)/i);
+        if (chartPercent) {
+          percent = chartPercent[1] + '%';
+          break;
+        }
+      }
+    }
+    if (!percent) percent = getPercentFromLegendValues(wheel, label);
+    if (!percent && gradientData) percent = gradientData.percent.toFixed(1).replace(/\.0$/, '') + '%';
+    var detail = [value, percent].filter(Boolean).join(' · ');
+    if (!detail && text && text !== label) detail = text.slice(label.length).replace(/^[\s:,-]+/, '').trim();
+    if (!label) {
+      var aria = wheel.getAttribute('aria-label') || '';
+      var ariaParts = aria.split(/[,;]|\b(?:versus|vs\.?|and)\b/i).map(function (part) { return part.trim(); }).filter(Boolean);
+      var separator = aria.indexOf(':');
+      if (gradientData && ariaParts[gradientData.index]) label = getLabelFromText(ariaParts[gradientData.index]);
+      if (!label && separator > 0) label = aria.slice(0, separator).trim();
+      var identifier = segment && (segment.id || segment.getAttribute('class'));
+      if (!label) label = identifier ? identifier.replace(/^(calcpro[-_])/, '').replace(/[-_]+/g, ' ') : 'Chart segment';
+    }
+    if (!detail) {
+      var chartLabel = wheel.getAttribute('aria-label') || '';
+      detail = chartLabel && chartLabel !== label ? chartLabel : '';
+    }
+    var popup = getTooltip();
+    popup.style.setProperty('--cp-wheel-color', color);
+    popup.querySelector('.cp-wheel-tooltip-label').textContent = label;
+    popup.querySelector('.cp-wheel-tooltip-detail').textContent = detail;
+    popup.querySelector('.cp-wheel-tooltip-detail').hidden = !detail;
+    popup.hidden = false;
+    var left = event.clientX + 14;
+    var top = event.clientY + 14;
+    var rect = popup.getBoundingClientRect();
+    if (left + rect.width > window.innerWidth - 8) left = event.clientX - rect.width - 14;
+    if (top + rect.height > window.innerHeight - 8) top = event.clientY - rect.height - 14;
+    popup.style.left = Math.max(8, left) + 'px';
+    popup.style.top = Math.max(8, top) + 'px';
+  }
+
+  function hideTooltip() {
+    if (tooltip) tooltip.hidden = true;
+  }
+
+  document.addEventListener('pointermove', function (event) {
+    var wheel = getWheel(event.target);
+    if (!wheel) return;
+    var segment = getSegment(event.target, wheel, event);
+    var gradient = window.getComputedStyle(wheel).backgroundImage.indexOf('conic-gradient(') !== -1;
+    if (!segment && !gradient) {
+      hideTooltip();
+      return;
+    }
+    var gradientData = gradient ? gradientSegmentAt(wheel, event) : '';
+    if (gradient && !gradientData && !segment) {
+      hideTooltip();
+      return;
+    }
+    showTooltip(wheel, segment, event, gradientData || null);
+  });
+
+  document.addEventListener('pointerout', function (event) {
+    var wheel = getWheel(event.target);
+    if (wheel && (!event.relatedTarget || !wheel.contains(event.relatedTarget))) hideTooltip();
+  });
+})();
