@@ -41,7 +41,7 @@
     "@prisma/adapter-pg": "^7.10.0",
     "@prisma/client": "^7.10.0",
     "@snagbox/shared": "file:./packages/shared",
-    "better-auth": "^1.6.25",
+    "better-auth": "^1.7.30",
     "bullmq": "^6.3.15",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.15.1",
