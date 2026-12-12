@@ -18,7 +18,7 @@ export class AppConfigService {
   }
 
   get port(): number {
-    return this.config.get("PORT", { infer: true });
+    return this.config.get("API_INTERNAL_PORT", { infer: true });
   }
 
   get allowedOrigins(): string[] {

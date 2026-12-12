@@ -17,10 +17,6 @@
   <a href="https://github.com/fabwaseem/snagbox/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/fabwaseem/snagbox?style=social"></a>
 </p>
 
-<p align="center">
-  <a href="https://railway.com/new/template?template=https://github.com/fabwaseem/snagbox"><img alt="Deploy on Railway" src="https://railway.com/button.svg"></a>
-</p>
-
 Snagbox turns a public URL into a file. It is a NestJS API: you queue a job, watch progress over server-sent events, and download the result from a signed link. yt-dlp and ffmpeg are resolved for you. Storage can stay on disk or move to any S3-compatible bucket.
 
 Colors and the arrow-into-tray mark live in [`assets/brand/`](assets/brand/palette.md).
@@ -220,7 +216,7 @@ docker compose --profile minio up --build
 
 With MinIO, set `MINIO_ROOT_USER` and `MINIO_ROOT_PASSWORD`, then point Snagbox at the bucket with `STORAGE_DRIVER=r2` and `R2_ENDPOINT=http://minio:9000`.
 
-**Railway.** Use the button at the top. The service health check is `GET /api/health` (`railway.toml`). `GET /v2/health` is the deeper engine check. Set `DATABASE_URL`, `BETTER_AUTH_SECRET`, and unset `AUTH_DISABLED` on any deploy that is not only yours.
+**SnapDeploy.** Use the single-container deployment package and follow [`SNAPDEPLOY_DEPLOYMENT.md`](SNAPDEPLOY_DEPLOYMENT.md). The free tier requires external PostgreSQL and does not provide persistent container storage.
 
 **Elsewhere.** `pnpm install`, `pnpm prisma:deploy`, `pnpm build`, `node dist/main`. On a read-only filesystem set `YTDLP_PATH` and `FFMPEG_PATH`.
 
@@ -252,3 +248,8 @@ Releases are tagged manually (`git tag vX.Y.Z` on main), which triggers the GHCR
 Snagbox downloads media you already have the right to access. You are responsible for complying with the terms of each site and with copyright law. The authors do not grant any license to third-party content.
 
 MIT
+
+
+## SnapDeploy deployment
+
+For the single-container SnapDeploy layout, external PostgreSQL, and required runtime variables, see [SNAPDEPLOY_DEPLOYMENT.md](./SNAPDEPLOY_DEPLOYMENT.md).

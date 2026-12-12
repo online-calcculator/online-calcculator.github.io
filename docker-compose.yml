@@ -3,6 +3,7 @@ name: snagbox
 services:
   snagbox:
     build: .
+    command: ["sh", "-c", "./node_modules/.bin/prisma migrate deploy && exec node dist/main"]
     ports:
       - "3001:3001"
     environment:
@@ -12,6 +13,7 @@ services:
       AUTH_DISABLED: "true"
       ALLOWED_ORIGINS: ${ALLOWED_ORIGINS}
       NODE_ENV: production
+      API_INTERNAL_PORT: 3001
       # Production boot refuses an empty signing secret. Compose reads .env.
       BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET:?Set BETTER_AUTH_SECRET in .env before docker compose up (openssl rand -base64 32). See .env.example.}
       # Uncomment with the bgutil profile:

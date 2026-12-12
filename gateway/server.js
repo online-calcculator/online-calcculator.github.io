@@ -12,6 +12,7 @@ const ALLOWED_ORIGINS = (process.env.ALLOWED_ORIGIN || "")
 
 const MAX_BODY_BYTES = 1024 * 1024;
 const ALLOWED_PATHS = [
+  /^\/api\/health$/i,
   /^\/v2\/media\/(?:info|playlist|collection|platforms)$/,
   /^\/v2\/downloads$/,
   /^\/v2\/downloads\/batch$/,
@@ -66,9 +67,11 @@ const server = http.createServer(async (req, res) => {
     return sendJson(res, 405, { error: "Method not allowed" });
   }
 
-  const apiPath = requestUrl.pathname.startsWith("/api/")
-    ? requestUrl.pathname.slice(4)
-    : "";
+  const apiPath = requestUrl.pathname === "/api/health"
+    ? "/api/health"
+    : requestUrl.pathname.startsWith("/api/")
+      ? requestUrl.pathname.slice(4)
+      : "";
   if (!apiPath || !ALLOWED_PATHS.some((pattern) => pattern.test(apiPath))) {
     return sendJson(res, 404, { error: "API route not found" });
   }

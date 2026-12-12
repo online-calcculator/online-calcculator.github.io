@@ -9,7 +9,8 @@ const booleanish = (defaultValue: "true" | "false") =>
 
 export const envSchema = z.object({
   NODE_ENV: z.enum(["development", "test", "production"]).default("development"),
-  PORT: z.coerce.number().int().positive().default(3001),
+  // Internal NestJS API port. SnapDeploy's public PORT is reserved for the gateway.
+  API_INTERNAL_PORT: z.coerce.number().int().positive().default(3001),
   /**
    * How long to keep accepting traffic after SIGTERM/SIGINT before the
    * listener closes. Probes return 503 during this window. The process
@@ -23,7 +24,7 @@ export const envSchema = z.object({
   DATABASE_URL: z.string().min(1),
   ALLOWED_ORIGINS: z.string().optional().default(""),
   /**
-   * Shared secret between the Next.js proxy and this API. The web app injects
+   * Shared secret between the server-side frontend gateway and this API. The web app injects
    * it as X-Frontend-Key on every proxied request; requests that carry neither
    * this secret nor a valid API key are rejected in production.
    */

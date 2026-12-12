@@ -1,8 +1,8 @@
 {
-  "name": "snagbox-render-gateway",
+  "name": "snagbox-gateway",
   "version": "1.0.0",
   "private": true,
-  "description": "CORS-enabled, credential-hiding gateway for Snagbox on Render",
+  "description": "CORS-enabled, credential-hiding gateway for Snagbox on a single-container host",
   "scripts": {
     "start": "node server.js"
   },

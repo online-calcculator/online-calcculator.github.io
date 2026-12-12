@@ -22,8 +22,8 @@ async function bootstrap(): Promise<void> {
   app.useLogger(new PinoNestLogger(createLogger(config.logLevel)));
   app.useStaticAssets(join(process.cwd(), "assets"), { prefix: "/assets" });
 
-  // All real traffic arrives via the Next.js proxy (and often a platform LB in
-  // front of that). Without trust proxy, req.ip is the proxy's address and
+  // All real traffic arrives via the server-side frontend gateway (and often a platform LB
+  // in front of that). Without trust proxy, req.ip is the proxy's address and
   // per-IP rate limiting would throttle every visitor as one client.
   app.set("trust proxy", true);
 

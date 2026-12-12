@@ -14,7 +14,7 @@ export type AuthedRequest = Request & { apiKey?: ValidatedKey };
  * Gatekeeper for every route. A request is allowed in when it satisfies any of:
  *
  *  1. It carries a valid API key (X-API-Key or Bearer) — per-key rate limits apply.
- *  2. It carries the frontend proxy secret (X-Frontend-Key). The Next.js server
+ *  2. It carries the frontend proxy secret (X-Frontend-Key). The server-side gateway
  *     injects this header on every proxied /api request; browsers never see it,
  *     so unlike Origin it cannot be spoofed by third-party clients.
  *  3. The route is marked @Public (health, admin — the latter has its own guard).
