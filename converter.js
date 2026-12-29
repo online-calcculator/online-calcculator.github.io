@@ -27,6 +27,27 @@
     const query = value === "" ? "" : `?value=${encodeURIComponent(value)}`;
     window.location.href = `${pageFor(source, target)}${query}`;
   };
+  const sidebarIconShapes = {
+    grid: '<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/>',
+    length: '<path d="M3 8h18v8H3z"/><path d="M7 8v4m4-4v3m4-3v4m4-4v3"/>',
+    weight: '<path d="M9 5a3 3 0 0 1 6 0v2h3l2 13H4L6 7h3z"/><path d="M9 7h6m-3 4v4"/>',
+    volume: '<path d="M7 4h10l-1 16H8L7 4z"/><path d="M8 9h8"/>',
+    temperature: '<path d="M10 14.5V5a2 2 0 0 1 4 0v9.5a4 4 0 1 1-4 0z"/><path d="M12 8v8"/>',
+    area: '<rect x="4" y="4" width="16" height="16" rx="1"/><path d="M4 10h6V4m4 16v-6h6"/>',
+    pressure: '<circle cx="12" cy="13" r="8"/><path d="M12 13l4-4M8 4l1 2m7-2-1 2M4 13h2m12 0h2"/>',
+    speed: '<path d="M4 18a9 9 0 1 1 16 0"/><path d="m12 13 4-5m-9 8h10"/>',
+    time: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    engineering: '<path d="m14 4 2-1 2 2-1 2 2 2 2 1v3l-2 1-1 3-2 1-2-1-2 1-2-1-1-3-2-1v-3l2-1 1-3 2-1z"/><circle cx="13" cy="11" r="2.5"/>',
+    torque: '<path d="m14 6 4-3 3 3-3 4-3-1-8 9a2 2 0 0 1-3-3l9-8z"/>',
+    density: '<path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/>',
+    heat: '<path d="M12 3c1 4-3 5-2 8 1-1 2-2 2-3 4 3 5 6 3 9a5 5 0 0 1-9-3c0-4 4-6 6-11z"/><path d="M14 14c1 2 0 4-2 4"/>',
+    fuel: '<path d="M6 20V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v15z"/><path d="M8 6h7v5H8zm9 2h2l2 3v6a2 2 0 0 1-4 0"/>',
+    flow: '<path d="M3 7h12l-3-3m3 3-3 3M21 17H9l3-3m-3 3 3 3"/>',
+    viscosity: '<path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/>',
+    charge: '<rect x="4" y="7" width="16" height="11" rx="2"/><path d="M20 10h1v5h-1M8 12h3m-1.5-1.5v3"/>',
+    current: '<path d="M13 2 5 13h6l-1 9 9-12h-6l1-8z"/>'
+  };
+  const sidebarIcon = name => `<svg class="sidebar-icon" viewBox="0 0 24 24" aria-hidden="true">${sidebarIconShapes[name]}</svg>`;
 
   document.title = `Convert ${title}`;
   document.body.innerHTML = `
@@ -109,13 +130,18 @@
         </article>
       </main>
       <aside aria-label="All converters">
-        <p>All converters</p>
-        <details open id="category-common"><summary>Common converters</summary>
-          <ul><li><a href="#">Length</a></li><li><a href="#">Weight</a></li><li><a href="#">Volume</a></li><li><a href="#">Temperature</a></li><li><a href="#">Area</a></li><li><a href="#">Pressure</a></li><li><a href="#">Speed</a></li><li><a href="#">Time</a></li></ul></details>
-        <details id="category-engineering"><summary>Engineering converters</summary><ul><li><a href="#">Torque</a></li><li><a href="#">Density</a></li></ul></details>
-        <details id="category-heat"><summary>Heat converters</summary><ul><li><a href="#">Heat flux</a></li><li><a href="#">Fuel efficiency</a></li></ul></details>
-        <details id="category-fluid"><summary>Fluid converters</summary><ul><li><a href="#">Flow</a></li><li><a href="#">Viscosity</a></li></ul></details>
-        <details id="category-electricity"><summary>Electricity converters</summary><ul><li><a href="#">Charge</a></li><li><a href="#">Current</a></li></ul></details>
+        <p>${sidebarIcon("grid")}All converters</p>
+        <details open id="category-common"><summary>${sidebarIcon("grid")}Common converters</summary>
+          <ul>
+            <li><a href="#">${sidebarIcon("length")}Length</a></li><li><a href="#">${sidebarIcon("weight")}Weight</a></li>
+            <li><a href="#">${sidebarIcon("volume")}Volume</a></li><li><a href="#">${sidebarIcon("temperature")}Temperature</a></li>
+            <li><a href="#">${sidebarIcon("area")}Area</a></li><li><a href="#">${sidebarIcon("pressure")}Pressure</a></li>
+            <li><a href="#">${sidebarIcon("speed")}Speed</a></li><li><a href="#">${sidebarIcon("time")}Time</a></li>
+          </ul></details>
+        <details id="category-engineering"><summary>${sidebarIcon("engineering")}Engineering converters</summary><ul><li><a href="#">${sidebarIcon("torque")}Torque</a></li><li><a href="#">${sidebarIcon("density")}Density</a></li></ul></details>
+        <details id="category-heat"><summary>${sidebarIcon("heat")}Heat converters</summary><ul><li><a href="#">${sidebarIcon("heat")}Heat flux</a></li><li><a href="#">${sidebarIcon("fuel")}Fuel efficiency</a></li></ul></details>
+        <details id="category-fluid"><summary>${sidebarIcon("volume")}Fluid converters</summary><ul><li><a href="#">${sidebarIcon("flow")}Flow</a></li><li><a href="#">${sidebarIcon("viscosity")}Viscosity</a></li></ul></details>
+        <details id="category-electricity"><summary>${sidebarIcon("current")}Electricity converters</summary><ul><li><a href="#">${sidebarIcon("charge")}Charge</a></li><li><a href="#">${sidebarIcon("current")}Current</a></li></ul></details>
       </aside>
     </div>
     <footer>© 2026 UnitConverters</footer>`;

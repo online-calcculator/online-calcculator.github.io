@@ -60,9 +60,12 @@ button{width:auto;cursor:pointer;font-weight:700}
 .tool .primary:hover{background:white;color:var(--main);border-color:var(--main)}
 :focus-visible{outline:2px solid var(--main);outline-offset:-2px}
 aside{border:1px solid var(--main);border-radius:10px;overflow:hidden}
-aside>p{background:var(--main);color:#fff;font-weight:700;padding:.7rem 1rem}
+aside>p{display:flex;align-items:center;gap:.55rem;background:var(--main);color:#fff;font-weight:700;padding:.7rem 1rem}
 summary{padding:.55rem 1rem;cursor:pointer;color:var(--main);font-weight:700;background:var(--soft);border-top:1px solid #fff}
 aside ul{display:grid;grid-template-columns:1fr 1fr;list-style:none;padding:.5rem 1rem;gap:.2rem .8rem;font-size:.88rem}
+aside summary .sidebar-icon{width:17px;height:17px;margin-right:.45rem;vertical-align:middle}
+aside ul a{display:flex;align-items:center;gap:.4rem;min-width:0;padding:.1rem 0}
+.sidebar-icon{display:inline-block;width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
 aside a,.popular a{text-decoration:none}
 a:hover{text-decoration:underline!important}
 .popular{background:var(--soft);border-radius:12px;padding:var(--gap);margin-top:var(--gap)}
