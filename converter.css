@@ -35,8 +35,8 @@ h1{color:var(--dark);font-size:clamp(1.5rem,1rem + 2.2vw,2.3rem);line-height:1.2
 h2{color:var(--dark);font-size:clamp(1.2rem,1rem + .8vw,1.5rem);margin:clamp(1.5rem,4vw,2.5rem) 0 .6rem}
 h3{color:var(--dark);margin:1rem 0 .3rem}
 .title svg{flex:none;width:clamp(26px,4vw,36px);fill:var(--main)}
-.unit-finder{margin-top:.8rem;padding:1rem;border:1px solid var(--line);background:var(--soft)}
-.unit-finder h2{margin:0 0 .75rem;color:var(--dark);font-size:1.25rem}
+.unit-finder{margin-top:.8rem;padding:1rem;border:1px solid var(--line);background:#d1f6d8}
+.unit-finder h2{margin:0 0 .75rem;color:#005028;font-size:1.25rem}
 .finder-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
 .finder-field{display:grid;gap:.15rem;font-weight:700}
 .finder-field input{min-width:0;min-height:2.6rem;padding:.35rem .55rem;font-weight:400}
