@@ -48,6 +48,109 @@
     current: '<path d="M13 2 5 13h6l-1 9 9-12h-6l1-8z"/>'
   };
   const sidebarIcon = name => `<svg class="sidebar-icon" viewBox="0 0 24 24" aria-hidden="true">${sidebarIconShapes[name]}</svg>`;
+  const sidebarCategories = [
+    {
+      id: "category-common",
+      title: "Common Converters",
+      icon: "grid",
+      items: [
+        ["Length", "length"], ["Weight and Mass", "weight"], ["Volume", "volume"], ["Temperature", "temperature"],
+        ["Area", "area"], ["Pressure", "pressure"], ["Energy", "heat"], ["Power", "current"],
+        ["Force", "engineering"], ["Time", "time"], ["Speed", "speed"], ["Angle", "area"],
+        ["Fuel Consumption", "fuel"], ["Numbers", "grid"], ["Data Storage", "grid"],
+        ["Volume - Dry", "volume"], ["Currency", "grid"], ["Case", "grid"]
+      ]
+    },
+    {
+      id: "category-engineering",
+      title: "Engineering Converters",
+      icon: "engineering",
+      items: [
+        ["Volume", "volume"], ["Temperature", "temperature"], ["Area", "area"], ["Pressure", "pressure"],
+        ["Energy", "heat"], ["Power", "current"], ["Force", "engineering"], ["Time", "time"],
+        ["Speed", "speed"], ["Angle", "area"], ["Fuel Consumption", "fuel"], ["Numbers", "grid"],
+        ["Data Storage", "grid"], ["Volume - Dry", "volume"], ["Velocity - Angular", "speed"],
+        ["Currency", "grid"], ["Acceleration - Angular", "speed"], ["Acceleration", "speed"],
+        ["Density", "density"], ["Specific Volume", "volume"], ["Moment of Inertia", "engineering"],
+        ["Moment of Force", "torque"], ["Torque", "torque"]
+      ]
+    },
+    {
+      id: "category-heat",
+      title: "Heat Converters",
+      icon: "heat",
+      items: [
+        ["Fuel Efficiency - Mass", "fuel"], ["Fuel Efficiency - Volume", "fuel"],
+        ["Temperature Interval", "temperature"], ["Thermal Expansion", "heat"],
+        ["Thermal Resistance", "heat"], ["Thermal Conductivity", "heat"],
+        ["Specific Heat Capacity", "heat"], ["Heat Density", "heat"],
+        ["Heat Flux Density", "heat"], ["Heat Transfer Coefficient", "heat"]
+      ]
+    },
+    {
+      id: "category-fluid",
+      title: "Fluids Converters",
+      icon: "flow",
+      items: [
+        ["Flow", "flow"], ["Flow - Mass", "flow"], ["Flow - Molar", "flow"],
+        ["Mass Flux Density", "flow"], ["Concentration - Molar", "volume"],
+        ["Concentration - Solution", "volume"], ["Viscosity - Dynamic", "viscosity"],
+        ["Viscosity - Kinematic", "viscosity"], ["Surface Tension", "viscosity"],
+        ["Permeability", "volume"]
+      ]
+    },
+    {
+      id: "category-light",
+      title: "Light Converters",
+      icon: "area",
+      items: [
+        ["Luminance", "area"], ["Luminous Intensity", "area"], ["Illumination", "area"],
+        ["Digital Image Resolution", "grid"], ["Frequency Wavelength", "speed"]
+      ]
+    },
+    {
+      id: "category-electricity",
+      title: "Electricity Converters",
+      icon: "current",
+      items: [
+        ["Charge", "charge"], ["Linear Charge Density", "charge"], ["Surface Charge Density", "charge"],
+        ["Volume Charge Density", "charge"], ["Current", "current"], ["Linear Current Density", "current"],
+        ["Surface Current Density", "current"], ["Electric Field Strength", "current"],
+        ["Electric Potential", "charge"], ["Electric Resistance", "charge"], ["Electric Resistivity", "charge"],
+        ["Electric Conductance", "charge"], ["Electric Conductivity", "charge"],
+        ["Electrostatic Capacitance", "charge"], ["Inductance", "engineering"]
+      ]
+    },
+    {
+      id: "category-magnetism",
+      title: "Magnetism Converters",
+      icon: "engineering",
+      items: [
+        ["Magnetomotive Force", "engineering"], ["Magnetic Field Strength", "engineering"],
+        ["Magnetic Flux", "flow"], ["Magnetic Flux Density", "density"]
+      ]
+    },
+    {
+      id: "category-radiology",
+      title: "Radiology Converters",
+      icon: "heat",
+      items: [
+        ["Radiation", "heat"], ["Radiation-Activity", "heat"],
+        ["Radiation-Exposure", "heat"], ["Radiation-Absorbed Dose", "heat"]
+      ]
+    },
+    {
+      id: "category-systems",
+      title: "Common Unit Systems",
+      icon: "grid",
+      items: []
+    }
+  ];
+  const renderSidebarCategory = ({ id, title, icon, items }) => `
+    <details ${id === "category-common" ? "open" : ""} id="${id}">
+      <summary>${sidebarIcon(icon)}${title}</summary>
+      ${items.length ? `<ul>${items.map(([name, itemIcon]) => `<li><a href="#">${sidebarIcon(itemIcon)}${name}</a></li>`).join("")}</ul>` : ""}
+    </details>`;
 
   document.title = `Convert ${title}`;
   document.body.innerHTML = `
@@ -65,11 +168,7 @@
         <details class="header-categories" id="header-categories">
           <summary>Categories</summary>
           <nav class="category-menu" aria-label="Converter categories">
-            <a href="#category-common">Common converters</a>
-            <a href="#category-engineering">Engineering</a>
-            <a href="#category-heat">Heat</a>
-            <a href="#category-fluid">Fluid</a>
-            <a href="#category-electricity">Electricity</a>
+            ${sidebarCategories.map(({ id, title }) => `<a href="#${id}">${title}</a>`).join("")}
           </nav>
         </details>
       </div>
@@ -136,17 +235,7 @@
       </main>
       <aside aria-label="All converters">
         <p>${sidebarIcon("grid")}All converters</p>
-        <details open id="category-common"><summary>${sidebarIcon("grid")}Common converters</summary>
-          <ul>
-            <li><a href="#">${sidebarIcon("length")}Length</a></li><li><a href="#">${sidebarIcon("weight")}Weight</a></li>
-            <li><a href="#">${sidebarIcon("volume")}Volume</a></li><li><a href="#">${sidebarIcon("temperature")}Temperature</a></li>
-            <li><a href="#">${sidebarIcon("area")}Area</a></li><li><a href="#">${sidebarIcon("pressure")}Pressure</a></li>
-            <li><a href="#">${sidebarIcon("speed")}Speed</a></li><li><a href="#">${sidebarIcon("time")}Time</a></li>
-          </ul></details>
-        <details id="category-engineering"><summary>${sidebarIcon("engineering")}Engineering converters</summary><ul><li><a href="#">${sidebarIcon("torque")}Torque</a></li><li><a href="#">${sidebarIcon("density")}Density</a></li></ul></details>
-        <details id="category-heat"><summary>${sidebarIcon("heat")}Heat converters</summary><ul><li><a href="#">${sidebarIcon("heat")}Heat flux</a></li><li><a href="#">${sidebarIcon("fuel")}Fuel efficiency</a></li></ul></details>
-        <details id="category-fluid"><summary>${sidebarIcon("volume")}Fluid converters</summary><ul><li><a href="#">${sidebarIcon("flow")}Flow</a></li><li><a href="#">${sidebarIcon("viscosity")}Viscosity</a></li></ul></details>
-        <details id="category-electricity"><summary>${sidebarIcon("current")}Electricity converters</summary><ul><li><a href="#">${sidebarIcon("charge")}Charge</a></li><li><a href="#">${sidebarIcon("current")}Current</a></li></ul></details>
+        ${sidebarCategories.map(renderSidebarCategory).join("")}
       </aside>
     </div>
     <footer>© 2026 UnitConverters</footer>`;
@@ -241,10 +330,27 @@
     }
   });
 
+  const sidebar = document.querySelector("aside");
+  const openSidebarCategory = category => {
+    for (const openCategory of sidebar.querySelectorAll("details[open]")) {
+      if (openCategory !== category) openCategory.open = false;
+    }
+    category.open = true;
+  };
+  for (const category of sidebar.querySelectorAll("details")) {
+    category.querySelector("summary").addEventListener("click", () => {
+      if (!category.open) {
+        for (const openCategory of sidebar.querySelectorAll("details[open]")) {
+          if (openCategory !== category) openCategory.open = false;
+        }
+      }
+    });
+  }
+
   for (const link of document.querySelectorAll(".category-menu a")) {
     link.addEventListener("click", () => {
       const category = document.querySelector(link.getAttribute("href"));
-      if (category) category.open = true;
+      if (category) openSidebarCategory(category);
       categoriesPinned = false;
       categories.open = false;
     });

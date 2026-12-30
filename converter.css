@@ -73,9 +73,12 @@ button{width:auto;cursor:pointer;font-weight:700}
 :focus-visible{outline:2px solid var(--main);outline-offset:-2px}
 aside{border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 4px 14px #101d3a12}
 aside>p{display:flex;align-items:center;gap:.55rem;background:var(--blue-gradient);color:#fff;font-weight:700;padding:.7rem 1rem}
-summary{padding:.55rem 1rem;cursor:pointer;color:var(--dark);font-weight:700;background:linear-gradient(90deg,#EAF2FF,#F5F8FF);border-top:1px solid #fff}
+aside>details>summary{display:flex;align-items:center;gap:.5rem;list-style:none;padding:.55rem 1rem;cursor:pointer;color:var(--dark);font-weight:700;background:linear-gradient(90deg,#EAF2FF,#F5F8FF);border-top:1px solid #fff}
+aside>details>summary::-webkit-details-marker{display:none}
+aside>details>summary::after{content:"";width:.48rem;height:.48rem;flex:none;margin-left:auto;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+aside>details[open]>summary::after{transform:rotate(225deg) translate(-2px,-1px)}
 aside ul{display:grid;grid-template-columns:1fr 1fr;list-style:none;padding:.5rem 1rem;gap:.2rem .8rem;font-size:.88rem}
-aside summary .sidebar-icon{width:17px;height:17px;margin-right:.45rem;vertical-align:middle}
+aside summary .sidebar-icon{width:17px;height:17px;vertical-align:middle}
 aside ul a{display:flex;align-items:center;gap:.4rem;min-width:0;padding:.1rem 0}
 .sidebar-icon{display:inline-block;width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
 aside a,.popular a{text-decoration:none}
