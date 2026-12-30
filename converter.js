@@ -53,7 +53,7 @@
   document.body.innerHTML = `
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="brand" href="index.html">UnitConverters</a>
+        <a class="brand" href="index.html">Unit<span>Converters</span></a>
         <form class="header-search" id="converter-search" role="search">
           <label class="visually-hidden" for="converter-query">Search converters</label>
           <input id="converter-query" type="search" placeholder="Click to find units (e.g. cm to inches)" title="Click to jump to the unit finder" autocomplete="off">
@@ -105,14 +105,19 @@
           </div>
         </section>
         <section class="popular">
-          <h2>Popular length conversions</h2>
+          <h2>
+            <span class="popular-heading"><span>Popular Length Conversions</span><small>Quick access to commonly used conversions.</small></span>
+            <span class="popular-badge">Popular</span>
+          </h2>
           <ul>
             <li><a href="${pageFor("cm", "in")}">cm to inches</a></li>
+            <li><a href="${pageFor("in", "cm")}">inches to cm</a></li>
             <li><a href="${pageFor("ft", "m")}">feet to meters</a></li>
             <li><a href="${pageFor("m", "ft")}">meters to feet</a></li>
             <li><a href="${pageFor("mm", "in")}">mm to inches</a></li>
             <li><a href="${pageFor("in", "mm")}">inches to mm</a></li>
             <li><a href="${pageFor("cm", "m")}">cm to meters</a></li>
+            <li><a href="${pageFor("m", "cm")}">meters to cm</a></li>
           </ul>
         </section>
         <article>
