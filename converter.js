@@ -66,8 +66,26 @@
 
   $("finder-from").addEventListener("input", updateUnitFinder);
   $("finder-to").addEventListener("input", updateUnitFinder);
+  const finderSwap = $("finder-swap");
+  if (finderSwap) {
+    finderSwap.addEventListener("click", () => {
+      const fromInput = $("finder-from");
+      const toInput = $("finder-to");
+      [fromInput.value, toInput.value] = [toInput.value, fromInput.value];
+      updateUnitFinder();
+    });
+  }
   $("header-finder-from").addEventListener("input", updateHeaderFinder);
   $("header-finder-to").addEventListener("input", updateHeaderFinder);
+  const headerFinderSwap = $("header-finder-swap");
+  if (headerFinderSwap) {
+    headerFinderSwap.addEventListener("click", () => {
+      const fromInput = $("header-finder-from");
+      const toInput = $("header-finder-to");
+      [fromInput.value, toInput.value] = [toInput.value, fromInput.value];
+      updateHeaderFinder();
+    });
+  }
   $("converter-query").addEventListener("focus", () => {
     setHeaderFinderOpen(true);
     updateHeaderFinder();
